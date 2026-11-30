@@ -47,9 +47,14 @@ export type RigProps = {
   look: number;         // -1..1 which way to turn the head
   swap: number;         // frames since the pose changed
   mood?: number;        // 0..1 extra droop
+  flat?: boolean;       // one-piece drawing (props across the neck): whole body moves, no head split
+  shake?: number;       // 0..1 rage tremble
+  chew?: number;        // 0..1 chewing pulse
 };
 
-export const Rig: React.FC<RigProps> = ({pose, p, v, blink, t, f, phase, talk, look, swap, mood = 0}) => {
+export const Rig: React.FC<RigProps> = (props) => {
+  if (props.flat) return <FlatRig {...props} />;
+  const {pose, p, v, blink, t, f, phase, talk, look, swap, mood = 0} = props;
   const j = J[pose];
   const s = p.s, A = anchorOf(p);
   const W = 1024 * s, H = 1536 * s;
@@ -100,3 +105,31 @@ export const Rig: React.FC<RigProps> = ({pose, p, v, blink, t, f, phase, talk, l
 export const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 export const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 export {interpolate};
+
+/** a single-layer pose: sways from the feet, squashes on a cut, trembles when screaming, chews */
+export const FlatRig: React.FC<RigProps> = ({pose, p, v, blink, t, phase, talk, swap, shake = 0, chew = 0}) => {
+  const s = p.s, A = anchorOf(p);
+  const W = 1024 * s, H = 1536 * s;
+  const sw = spring({frame: swap, fps: FPS, config: {damping: 11, stiffness: 240}});
+  const pop = 1 - (1 - sw) * 0.05;
+  const lean = Math.sin(t * 0.85 + phase) * 0.8 + Math.sin(t * 6.1 + phase * 2) * 1.1 * talk;
+  const tx = (Math.sin(t * 71) + Math.sin(t * 53 + 1)) * 5 * shake, ty = Math.sin(t * 64 + 2) * 4 * shake;
+  const ch = 1 + Math.max(0, Math.sin(t * 2 * Math.PI * 2.6)) * 0.012 * chew;
+  const breathe = 1 + Math.sin(t * 2.0 + phase) * 0.008;
+  const img = (n: string) => <Img src={staticFile(`ai/${n}.png`)} style={{position: 'absolute', left: 0, top: 0, width: 1024, height: 1536}} />;
+  return (
+    <>
+      {p.sh !== false && (
+        <div style={{position: 'absolute', left: p.x - 250 * s, top: p.y - 26, width: 500 * s, height: 46,
+          borderRadius: '50%', background: 'rgba(0,0,0,0.34)', filter: 'blur(8px)'}} />
+      )}
+      <div style={{position: 'absolute', left: p.x - W / 2 + tx, top: p.y - A * s + ty, width: W, height: H}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: 1024, height: 1536, transformOrigin: '0 0',
+          transform: `scale(${s}) translate(512px, ${A}px) rotate(${lean}deg) scale(${(2 - pop) / ch}, ${pop * breathe * ch}) translate(-512px, ${-A}px)`, filter: 'contrast(1.04) saturate(1.04)'}}>
+          {img(`${pose}_${v}`)}
+          {blink && img(`${pose}_blink`)}
+        </div>
+      </div>
+    </>
+  );
+};

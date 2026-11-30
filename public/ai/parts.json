@@ -78,5 +78,37 @@
   "bottom": 1529,
   "neckx": 428,
   "waistx": 515
+ },
+ "lou_chips": {
+  "neck": 753,
+  "waist": 1109,
+  "top": 10,
+  "bottom": 1511,
+  "neckx": 491,
+  "waistx": 499
+ },
+ "fast_chips": {
+  "neck": 475,
+  "waist": 964,
+  "top": 17,
+  "bottom": 1516,
+  "neckx": 424,
+  "waistx": 566
+ },
+ "boss_door": {
+  "neck": 470,
+  "waist": 1060,
+  "top": 0,
+  "bottom": 1521,
+  "neckx": 602,
+  "waistx": 634
+ },
+ "fast_point": {
+  "neck": 682,
+  "waist": 1081,
+  "top": 3,
+  "bottom": 1532,
+  "neckx": 605,
+  "waistx": 586
  }
 }

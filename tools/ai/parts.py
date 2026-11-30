@@ -28,7 +28,7 @@ def row_width(m):
     return out
 
 
-FIX = {'fast_hype': (430, 1010), 'boss_cross': (585, 1060)}   # arms up / crossed break the width scan
+FIX = {'fast_hype': (430, 1010), 'boss_cross': (585, 1060), 'boss_door': (470, 1060)}   # arms up / crossed break the width scan
 
 
 def joints(name, mouth_y):
@@ -96,7 +96,8 @@ def run(poses, mouths):
 
 
 MOUTH = {'lou_wide': 368, 'lou_sweat': 399, 'fast_menu': 348, 'fast_talk': 309, 'fast_hype': 338,
-         'dre_cross': 294, 'dre_ask': 312, 'boss_talk': 590, 'boss_cross': 518, 'lou_lean': 397}
+         'dre_cross': 294, 'dre_ask': 312, 'boss_talk': 590, 'boss_cross': 518, 'lou_lean': 397,
+         'lou_chips': 415, 'fast_chips': 352, 'boss_door': 366, 'fast_point': 370}
 if __name__ == '__main__':
     names = sys.argv[1:] or list(MOUTH)
     run(names, MOUTH)

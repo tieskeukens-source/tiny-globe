@@ -1,7 +1,7 @@
 # Build lip-sync frames from ChatGPT art: for each pose, paste each mouth from the 3x3 head sheet onto the pose's face
 # (scaled, rotated, mirrored if needed, colour-matched and clipped to the face), plus a blink overlay per pose.
 # usage: python3 tools/ai/rig.py   (reads assets/ai, writes public/ai)
-import json, numpy as np
+import json, sys, os, numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 from scipy import ndimage
 A = 'assets/ai'; O = 'public/ai'
@@ -26,6 +26,9 @@ POSES = {
   'lou_wide': ('lou', (517, 368), 150, -8.8, False), 'lou_sweat': ('lou', (528, 399), 146, -4.6, False),
   'fast_menu': ('fast', (567, 348), 209, 6.9, False),
   'boss_talk': ('boss', (518, 590), 248, 0.0, False), 'boss_cross': ('boss', (517, 518), 238, 0.0, False),
+  # episode 3
+  'lou_chips': ('lou', (505, 415), 150, -3.0, False), 'fast_chips': ('fast', (517, 352), 135, 4.0, False),
+  'boss_door': ('boss', (460, 366), 190, -8.0, False),
 }
 CELLS = {}
 for who, (cs, rs, (cw, ch), *_r) in SHEETS.items():
@@ -49,7 +52,9 @@ def patch(who, k):
     return p, (cx0 - x0, cy0 - y0)
 
 meta = {}
+ONLY = sys.argv[1:]
 for name, (who, mc, mw, ang, mirror) in POSES.items():
+    if ONLY and name not in ONLY: continue
     pose = Image.open(f'{A}/{name}.png').convert('RGBA')
     SRC_W, src_ang = SHEETS[who][4], SHEETS[who][5]
     sheet_skin = skin_median(CELLS[who][0], (SHEETS[who][3][0] - 70, SHEETS[who][3][1] + 15, SHEETS[who][3][0] + 70, SHEETS[who][3][1] + 60))
@@ -97,4 +102,5 @@ for name, (who, mc, mw, ang, mirror) in POSES.items():
     pose.save(f'{O}/{name}_X.png', optimize=True)
     meta[name] = {'mouth': mc, 'eyes': len(keep)}
     print(name, 'skin', pskin.round(), 'eyes', len(keep), flush=True)
-json.dump(meta, open(f'{O}/meta.json', 'w'))
+old = json.load(open(f'{O}/meta.json')) if os.path.exists(f'{O}/meta.json') else {}
+old.update(meta); json.dump(old, open(f'{O}/meta.json', 'w'))
