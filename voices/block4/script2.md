@@ -2,6 +2,7 @@
 
 LOU: Every night. Eleven o'clock. He just disappears.
 FAST: He's got a girl. Hundred percent.
+LOU: Then why's he got bags under his eyes?
 DRE: Laters.
 LOU: Follow him.
 SFX: 0.9
@@ -10,7 +11,7 @@ LOU: Shh!
 SFX: 1.0
 FAST: The chicken shop? At night?
 LOU: Bruv. He's robbing Boss Man.
-SFX: 1.2
+SFX: 1.4
 DRE: Mum's rent's due Friday.
 LOU: Why didn't you say?
 DRE: 'Cause you'd do something stupid.
