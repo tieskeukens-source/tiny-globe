@@ -1,0 +1,493 @@
+{
+ "total": 27.2,
+ "lines": [
+  {
+   "i": 0,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Every night. Eleven o'clock. He just disappears.",
+   "start": 0.05,
+   "dur": 3.02,
+   "words": [
+    [
+     -0.15,
+     0.31,
+     "Every"
+    ],
+    [
+     0.31,
+     0.63,
+     "night"
+    ],
+    [
+     0.63,
+     1.27,
+     "11"
+    ],
+    [
+     1.27,
+     1.41,
+     "o"
+    ],
+    [
+     1.41,
+     1.69,
+     "'clock."
+    ],
+    [
+     1.69,
+     2.07,
+     "He"
+    ],
+    [
+     2.07,
+     2.31,
+     "just"
+    ],
+    [
+     2.31,
+     2.81,
+     "disappears"
+    ]
+   ],
+   "heard": "Every night 11 o 'clock. He just disappears"
+  },
+  {
+   "i": 1,
+   "who": "fast",
+   "chapter": 0,
+   "text": "He's got a girl. Hundred percent.",
+   "start": 3.21,
+   "dur": 1.68,
+   "words": [
+    [
+     3.04,
+     3.4,
+     "He's"
+    ],
+    [
+     3.4,
+     3.54,
+     "got"
+    ],
+    [
+     3.54,
+     3.68,
+     "a"
+    ],
+    [
+     3.68,
+     3.96,
+     "girl,"
+    ],
+    [
+     4.3,
+     4.48,
+     "100"
+    ],
+    [
+     4.48,
+     4.74,
+     "%"
+    ]
+   ],
+   "heard": "He's got a girl, 100 %"
+  },
+  {
+   "i": 2,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Then why's he got bags under his eyes?",
+   "start": 5.08,
+   "dur": 1.7,
+   "words": [
+    [
+     4.61,
+     5.23,
+     "Then"
+    ],
+    [
+     5.23,
+     5.49,
+     "why's"
+    ],
+    [
+     5.49,
+     5.57,
+     "he"
+    ],
+    [
+     5.57,
+     5.75,
+     "got"
+    ],
+    [
+     5.75,
+     5.99,
+     "bags"
+    ],
+    [
+     5.99,
+     6.21,
+     "under"
+    ],
+    [
+     6.21,
+     6.39,
+     "his"
+    ],
+    [
+     6.39,
+     6.65,
+     "eyes?"
+    ]
+   ],
+   "heard": "Then why's he got bags under his eyes?"
+  },
+  {
+   "i": 3,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Laters.",
+   "start": 7.02,
+   "dur": 0.43,
+   "words": [
+    [
+     6.91,
+     7.55,
+     "Laters"
+    ]
+   ],
+   "heard": "Laters"
+  },
+  {
+   "i": 4,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Follow him.",
+   "start": 7.59,
+   "dur": 0.67,
+   "words": [
+    [
+     7.33,
+     7.83,
+     "Follow"
+    ],
+    [
+     7.83,
+     8.09,
+     "him!"
+    ]
+   ],
+   "heard": "Follow him!"
+  },
+  {
+   "i": 5,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 8.4,
+   "dur": 0.9,
+   "words": []
+  },
+  {
+   "i": 6,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Why are we hiding behind a bin?",
+   "start": 9.3,
+   "dur": 1.46,
+   "words": [
+    [
+     9.12,
+     9.5,
+     "Why"
+    ],
+    [
+     9.5,
+     9.64,
+     "are"
+    ],
+    [
+     9.64,
+     9.78,
+     "we"
+    ],
+    [
+     9.78,
+     10.04,
+     "hiding"
+    ],
+    [
+     10.04,
+     10.36,
+     "behind"
+    ],
+    [
+     10.36,
+     10.52,
+     "a"
+    ],
+    [
+     10.52,
+     10.7,
+     "bin?"
+    ]
+   ],
+   "heard": "Why are we hiding behind a bin?"
+  },
+  {
+   "i": 7,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Shh!",
+   "start": 10.9,
+   "dur": 0.26,
+   "words": [],
+   "heard": ""
+  },
+  {
+   "i": 8,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 11.3,
+   "dur": 1.0,
+   "words": []
+  },
+  {
+   "i": 9,
+   "who": "fast",
+   "chapter": 0,
+   "text": "The chicken shop? At night?",
+   "start": 12.3,
+   "dur": 1.37,
+   "words": [
+    [
+     12.25,
+     12.43,
+     "The"
+    ],
+    [
+     12.43,
+     12.65,
+     "Chicken"
+    ],
+    [
+     12.65,
+     13.03,
+     "Shop"
+    ],
+    [
+     13.03,
+     13.37,
+     "at"
+    ],
+    [
+     13.37,
+     13.61,
+     "night?"
+    ]
+   ],
+   "heard": "The Chicken Shop at night?"
+  },
+  {
+   "i": 10,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Bruv. He's robbing Boss Man.",
+   "start": 13.86,
+   "dur": 1.65,
+   "words": [
+    [
+     13.72,
+     14.32,
+     "bruv,"
+    ],
+    [
+     14.4,
+     14.58,
+     "he's"
+    ],
+    [
+     14.58,
+     14.88,
+     "robbing"
+    ],
+    [
+     14.88,
+     15.42,
+     "bossman"
+    ]
+   ],
+   "heard": "bruv, he's robbing bossman"
+  },
+  {
+   "i": 11,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 15.65,
+   "dur": 1.4,
+   "words": []
+  },
+  {
+   "i": 12,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Mum's rent's due Friday.",
+   "start": 17.55,
+   "dur": 1.37,
+   "words": [
+    [
+     17.4,
+     17.86,
+     "Mums"
+    ],
+    [
+     17.86,
+     18.12,
+     "rents"
+    ],
+    [
+     18.12,
+     18.38,
+     "due"
+    ],
+    [
+     18.38,
+     18.76,
+     "Friday."
+    ]
+   ],
+   "heard": "Mums rents due Friday."
+  },
+  {
+   "i": 13,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Why didn't you say?",
+   "start": 19.41,
+   "dur": 0.91,
+   "words": [
+    [
+     19.21,
+     19.57,
+     "Why"
+    ],
+    [
+     19.57,
+     19.81,
+     "didn't"
+    ],
+    [
+     19.81,
+     19.93,
+     "you"
+    ],
+    [
+     19.93,
+     20.23,
+     "say?"
+    ]
+   ],
+   "heard": "Why didn't you say?"
+  },
+  {
+   "i": 14,
+   "who": "dre",
+   "chapter": 0,
+   "text": "'Cause you'd do something stupid.",
+   "start": 20.61,
+   "dur": 1.19,
+   "words": [
+    [
+     19.82,
+     20.7,
+     "Because"
+    ],
+    [
+     20.7,
+     20.82,
+     "you"
+    ],
+    [
+     20.82,
+     20.98,
+     "do"
+    ],
+    [
+     20.98,
+     21.28,
+     "something"
+    ],
+    [
+     21.28,
+     21.64,
+     "stupid."
+    ]
+   ],
+   "heard": "Because you do something stupid."
+  },
+  {
+   "i": 15,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 21.94,
+   "dur": 0.8,
+   "words": []
+  },
+  {
+   "i": 16,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Like this?",
+   "start": 22.84,
+   "dur": 0.62,
+   "words": [
+    [
+     22.8,
+     23.02,
+     "Like"
+    ],
+    [
+     23.02,
+     23.3,
+     "this?"
+    ]
+   ],
+   "heard": "Like this?"
+  },
+  {
+   "i": 17,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 23.6,
+   "dur": 1.0,
+   "words": []
+  },
+  {
+   "i": 18,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Get out.",
+   "start": 24.95,
+   "dur": 0.35,
+   "words": [
+    [
+     24.79,
+     25.09,
+     "Get"
+    ],
+    [
+     25.09,
+     25.31,
+     "out."
+    ]
+   ],
+   "heard": "Get out."
+  }
+ ]
+}

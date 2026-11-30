@@ -97,7 +97,7 @@ def run(poses, mouths):
 
 MOUTH = {'lou_wide': 368, 'lou_sweat': 399, 'fast_menu': 348, 'fast_talk': 309, 'fast_hype': 338,
          'dre_cross': 294, 'dre_ask': 312, 'boss_talk': 590, 'boss_cross': 518, 'lou_lean': 397,
-         'lou_chips': 415, 'fast_chips': 352, 'boss_door': 366, 'fast_point': 370}
+         'lou_chips': 415, 'fast_chips': 352, 'boss_door': 366, 'fast_point': 370, 'dre_tired': 294}
 if __name__ == '__main__':
     names = sys.argv[1:] or list(MOUTH)
     run(names, MOUTH)

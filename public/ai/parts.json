@@ -110,5 +110,13 @@
   "bottom": 1532,
   "neckx": 605,
   "waistx": 586
+ },
+ "dre_tired": {
+  "neck": 418,
+  "waist": 940,
+  "top": 9,
+  "bottom": 1529,
+  "neckx": 482,
+  "waistx": 533
  }
 }

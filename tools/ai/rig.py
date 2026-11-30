@@ -29,6 +29,9 @@ POSES = {
   # episode 3
   'lou_chips': ('lou', (505, 415), 150, -3.0, False), 'fast_chips': ('fast', (517, 352), 135, 4.0, False),
   'boss_door': ('boss', (460, 366), 190, -8.0, False),
+  # episode 4
+  'lou_crouch': ('lou', (510, 650), 98, -9.0, False), 'fast_crouch': ('fast', (787, 487), 128, -14.0, False),
+  'dre_scrub': ('dre', (618, 604), 120, 4.0, False), 'dre_tired': ('dre', (544, 294), 175, -11.8, False), 'lou_mop': ('lou', (474, 467), 112, -6.0, False),
 }
 CELLS = {}
 for who, (cs, rs, (cw, ch), *_r) in SHEETS.items():
