@@ -1,0 +1,28 @@
+name: wananimate
+on:
+  workflow_dispatch:
+    inputs:
+      ref: {description: "reference image path in repo"}
+      drv: {description: "driving video path in repo, or space:examples/mov/1/1.mp4"}
+      out: {description: "output name (anim/out/<name>.mp4)"}
+      mode: {description: "wan2.2-animate-move or wan2.2-animate-mix", default: "wan2.2-animate-move"}
+      quality: {description: "wan-pro or wan-std", default: "wan-pro"}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -U gradio_client huggingface_hub
+      - run: python tools/anim/wan_space.py "${{ inputs.ref }}" "${{ inputs.drv }}" "anim/out/${{ inputs.out }}.mp4" "${{ inputs.mode }}" "${{ inputs.quality }}"
+      - run: |
+          git config user.name anim-bot; git config user.email anim@bot
+          cp anim/out/${{ inputs.out }}.mp4 /tmp/o.mp4
+          git fetch origin anim-out || true
+          git checkout -B anim-out origin/anim-out 2>/dev/null || git checkout --orphan anim-out
+          git rm -rq --cached . 2>/dev/null || true; git clean -fdq -e /tmp
+          mkdir -p anim/out && cp /tmp/o.mp4 anim/out/${{ inputs.out }}.mp4
+          git add -f anim/out/${{ inputs.out }}.mp4 && git commit -qm "anim ${{ inputs.out }}" && git push -f origin anim-out
