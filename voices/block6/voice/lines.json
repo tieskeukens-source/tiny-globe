@@ -1,0 +1,278 @@
+{
+ "total": 14.38,
+ "lines": [
+  {
+   "i": 0,
+   "who": "lou",
+   "chapter": 0,
+   "text": "WHO ATE MY WING?!",
+   "start": 0.9,
+   "dur": 1.28,
+   "words": [
+    [
+     0.9,
+     1.26,
+     "Who"
+    ],
+    [
+     1.26,
+     1.42,
+     "ate"
+    ],
+    [
+     1.42,
+     1.64,
+     "my"
+    ],
+    [
+     1.64,
+     1.88,
+     "wing?"
+    ]
+   ],
+   "heard": "Who ate my wing?"
+  },
+  {
+   "i": 1,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Was it you?",
+   "start": 2.24,
+   "dur": 0.96,
+   "words": [
+    [
+     2.24,
+     2.54,
+     "Was"
+    ],
+    [
+     2.54,
+     2.66,
+     "it"
+    ],
+    [
+     2.66,
+     2.9,
+     "you?"
+    ]
+   ],
+   "heard": "Was it you?"
+  },
+  {
+   "i": 2,
+   "who": "dre",
+   "chapter": 0,
+   "text": "I don't even eat wings, fam.",
+   "start": 3.26,
+   "dur": 2.48,
+   "words": [
+    [
+     3.26,
+     4.14,
+     "I"
+    ],
+    [
+     4.14,
+     4.28,
+     "don't"
+    ],
+    [
+     4.28,
+     4.42,
+     "even"
+    ],
+    [
+     4.42,
+     4.62,
+     "eat"
+    ],
+    [
+     4.62,
+     4.96,
+     "wings,"
+    ],
+    [
+     5.24,
+     5.28,
+     "fam."
+    ]
+   ],
+   "heard": "I don't even eat wings, fam."
+  },
+  {
+   "i": 3,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Then it was you!",
+   "start": 5.8,
+   "dur": 1.04,
+   "words": [
+    [
+     5.8,
+     6.04,
+     "Then"
+    ],
+    [
+     6.04,
+     6.16,
+     "it"
+    ],
+    [
+     6.16,
+     6.3,
+     "was"
+    ],
+    [
+     6.3,
+     6.64,
+     "you."
+    ]
+   ],
+   "heard": "Then it was you."
+  },
+  {
+   "i": 4,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Bruv, I've been filming you the whole time.",
+   "start": 6.9,
+   "dur": 2.08,
+   "words": [
+    [
+     6.9,
+     7.38,
+     "Bruv,"
+    ],
+    [
+     7.5,
+     7.6,
+     "I've"
+    ],
+    [
+     7.6,
+     7.72,
+     "been"
+    ],
+    [
+     7.72,
+     7.94,
+     "filming"
+    ],
+    [
+     7.94,
+     8.16,
+     "you"
+    ],
+    [
+     8.16,
+     8.28,
+     "the"
+    ],
+    [
+     8.28,
+     8.46,
+     "whole"
+    ],
+    [
+     8.46,
+     8.82,
+     "time."
+    ]
+   ],
+   "heard": "Bruv, I've been filming you the whole time."
+  },
+  {
+   "i": 5,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Whoever took my wing is dead, bruv!",
+   "start": 9.04,
+   "dur": 2.32,
+   "words": [
+    [
+     9.04,
+     9.44,
+     "Whoever"
+    ],
+    [
+     9.44,
+     9.68,
+     "took"
+    ],
+    [
+     9.68,
+     9.9,
+     "my"
+    ],
+    [
+     9.9,
+     10.1,
+     "wing"
+    ],
+    [
+     10.1,
+     10.32,
+     "is"
+    ],
+    [
+     10.32,
+     10.6,
+     "dead,"
+    ],
+    [
+     11.1,
+     11.28,
+     "bruv."
+    ]
+   ],
+   "heard": "Whoever took my wing is dead, bruv."
+  },
+  {
+   "i": 6,
+   "who": "lou",
+   "chapter": 0,
+   "text": "...That's a different wing.",
+   "start": 11.42,
+   "dur": 1.52,
+   "words": [
+    [
+     11.42,
+     11.9,
+     "That's"
+    ],
+    [
+     11.9,
+     12.0,
+     "a"
+    ],
+    [
+     12.0,
+     12.36,
+     "different"
+    ],
+    [
+     12.36,
+     12.68,
+     "wing!"
+    ]
+   ],
+   "heard": "That's a different wing!"
+  },
+  {
+   "i": 7,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Bruv.",
+   "start": 13.0,
+   "dur": 0.72,
+   "words": [
+    [
+     13.0,
+     13.64,
+     "bruv"
+    ]
+   ],
+   "heard": "bruv"
+  }
+ ]
+}
