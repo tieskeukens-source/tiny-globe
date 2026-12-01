@@ -32,6 +32,10 @@ const P: Record<string, PF> = {
   fast_talk: {x: 330, y: FEET - 40, s: 0.76, m: [517, 309]},
   fast_film: {x: 360, y: FEET - 40, s: 0.76, m: [446, 288]},
   dre_step: {x: 950, y: FEET + 10, s: 0.8, m: [517, 354]},
+  kane_run: {x: 1430, y: FEET, s: 0.8, m: [230, 480], f: true},
+  lou_shoe: {x: 640, y: FEET, s: 0.8, m: [520, 400]},
+  fast_laugh: {x: 330, y: FEET - 40, s: 0.76, m: [517, 309]},
+  dre_laugh: {x: 1260, y: FEET + 10, s: 0.8, m: [517, 354]},
 };
 const mx = (p: PF, px: number) => (p.f ? 1024 - px : px);
 const wpt = (key: string, px: number, py: number) => { const p = P[key]; return pt(p, mx(p, px), py); };
@@ -44,7 +48,8 @@ const mouth = (who: string, t: number) => {
   let v = 'X'; for (const [ts, sh] of vis[String(l.i)] ?? []) if (t - l.start >= ts) v = sh; return v;
 };
 const talk = (who: string, t: number) => { const l = speaking(t); return l && l.who === who ? clamp01(Math.min(t - l.start, l.start + l.dur - t) / 0.12) : 0; };
-const NOBLINK = new Set(['lou_broken', 'lou_bead', 'kane_shock', 'kane_back']);
+const NOBLINK = new Set(['lou_broken', 'lou_bead', 'kane_shock', 'kane_back', 'kane_run', 'lou_shoe']);
+const POSE_OF: Record<string, string> = {fast_laugh: 'fast_talk', dre_laugh: 'dre_step'};
 const Figure: React.FC<{fig: Fig; t: number; f: number}> = ({fig, t, f}) => {
   const base = P[fig.key];
   const p: PL = {x: base.x + (fig.dx ?? 0), y: base.y + (fig.dy ?? 0), s: base.s * (fig.ds ?? 1), m: base.m, sh: fig.ds ? false : true};
@@ -53,7 +58,7 @@ const Figure: React.FC<{fig: Fig; t: number; f: number}> = ({fig, t, f}) => {
   return (
     <div style={{position: 'absolute', inset: 0, opacity: fig.op ?? 1, filter: `brightness(0.9) saturate(0.95)${fig.blur ? ` blur(${fig.blur}px)` : ''}`,
       transformOrigin: `${p.x}px ${p.y}px`, transform: `rotate(${fig.rot ?? 0}deg) scaleX(${base.f ? -1 : 1})`}}>
-      <Rig pose={fig.key} p={p} v={v} blink={blink} t={t} f={f} phase={fig.who.length * 1.9 + fig.key.length} flat
+      <Rig pose={POSE_OF[fig.key] ?? fig.key} p={p} v={v} blink={blink} t={t} f={f} phase={fig.who.length * 1.9 + fig.key.length} flat
         talk={talk(fig.who, t)} look={0} swap={999} shake={fig.shake ?? 0} />
     </div>
   );
@@ -65,7 +70,8 @@ const fc = (key: string, z: number, dy = 0, rot = 0, dx = 0): Cam => { const [x,
 const T_YANK = 0.05;                     // the chain goes at the very first frames
 const T_BITE = S(3) - 0.38;              // Kane brings the bead to his teeth before "It's plastic"
 const T_DRE = S(7) - 0.55;               // Dre steps in; the beat dies here
-const T_LIFT = S(11) - 0.2;              // Fast lifts his phone; the beat drops back in
+const T_LIFT = S(10) - 0.2;              // Fast lifts his phone; the beat drops back in
+const T_RUN = S(13);                     // Kane bolts, a trainer flies off
 const SH: Record<string, Shot> = {
   // 0 cold open: the yank, extreme close on Kane and the fist, chain whipping
   yank: {a: fc('kane_rip', 2.6, 40, -4, -120), b: fc('kane_rip', 2.25, 90, 1.5, -80),
@@ -93,15 +99,24 @@ const SH: Record<string, Shot> = {
   // 8 Kane: "What?" — the smirk is gone
   what: {a: fc('kane_shock', 2.7, 100, 0), b: fc('kane_shock', 2.9, 90, 0), figs: () => [{who: 'kane', key: 'kane_shock'}]},
   shoes: {a: {cx: 1024, cy: 2200, z: 1, rot: 0}, b: {cx: 1024, cy: 2200, z: 1, rot: 0}, insert: 'shoes', figs: () => []},
-  // 10 Dre spells it out; a punch-in on every letter
-  spell: {a: fc('dre_step', 2.1, 140, 0), b: fc('dre_step', 2.1, 140, 0), figs: () => [{who: 'dre', key: 'dre_step'}]},
-  // 11 Fast, phone up, turning it on Kane
+  // 10 Fast, phone up, turning it on Kane
   turn: {whip: -1, a: fc('fast_film', 1.7, 200, -2.0, -40), b: fc('fast_film', 2.0, 160, 0, -20), figs: () => [{who: 'fast', key: 'fast_film'}]},
-  // 12 Kane backing off: "Delete that."
+  // 11 Kane backing off: "Delete that."
   back: {whip: 1, a: fc('kane_back', 1.6, 230, 1.5), b: fc('kane_back', 1.5, 250, 3.0, 120),
     figs: (t, k) => [{who: 'kane', key: 'kane_back', dx: ease(k) * 200, shake: 0.35}]},
-  // 13 the end: Lou picks up one bead and smiles
-  end: {a: fc('lou_bead', 1.5, 250, 0), b: fc('lou_bead', 2.1, 130, 0), figs: () => [{who: 'lou', key: 'lou_bead'}]},
+  // 12 Fast taps post: "Too late, bruv. Posted." — tight, the phone glows on the tap
+  posted: {a: fc('fast_film', 2.2, 170, 0, -10), b: fc('fast_film', 2.45, 150, 1.0, -10), figs: () => [{who: 'fast', key: 'fast_film'}]},
+  // 13 wide: Kane bolts off to the right, a trainer pops off and lands at Lou's feet
+  run: {a: {cx: 1320, cy: 2150, z: 0.9, rot: 0}, b: {cx: 980, cy: 2230, z: 1.0, rot: 0},
+    figs: (t) => { const d = t - T_RUN; const sp = d < 0.25 ? 0 : (d - 0.25) * (d - 0.25) * 260 + (d - 0.25) * 380;
+      return [{who: 'lou', key: 'lou_bead', silent: true}, {who: 'kane', key: d < 0.25 ? 'kane_back' : 'kane_run', dx: d < 0.25 ? 50 : sp, dy: d < 0.25 ? 0 : -Math.abs(Math.sin(d * Math.PI * 3.6)) * 40, silent: true}]; }},
+  // 14 Lou: "Oi! You dropped your Nkies!" — low angle, shoe held high
+  shout: {a: fc('lou_shoe', 1.35, 260, -1.5, -40), b: fc('lou_shoe', 1.6, 210, 0.8, -30), figs: () => [{who: 'lou', key: 'lou_shoe'}]},
+  // 15 the crew falls about laughing, Lou in front with the shoe
+  laugh: {a: {cx: 790, cy: 2180, z: 0.8, rot: 0}, b: {cx: 790, cy: 2120, z: 0.88, rot: 0},
+    figs: (t) => { const b = (ph: number) => -Math.abs(Math.sin(t * Math.PI * 4.2 + ph)) * 16;
+      return [{who: 'fast', key: 'fast_laugh', dy: b(0), rot: Math.sin(t * 13) * 1.5}, {who: 'dre', key: 'dre_laugh', dy: b(1), rot: Math.sin(t * 11 + 1) * 1.2},
+        {who: 'lou', key: 'lou_shoe', dx: 160, dy: 40 + b(2) * 0.5}]; }},
 };
 const shotAt = (t: number): {sh: Shot; k: number; t0: number} => {
   const seg = (sh: Shot, a: number, b: number) => ({sh, k: clamp01((t - a) / Math.max(0.3, b - a)), t0: a});
@@ -115,18 +130,24 @@ const shotAt = (t: number): {sh: Shot; k: number; t0: number} => {
   if (t < S(7)) return seg(SH.enter, T_DRE, S(7) + 0.1);
   if (t < S(8)) return seg(SH.dre, S(7), S(8));
   if (t < S(9)) return seg(SH.what, S(8), S(9));
-  if (t < S(10)) return seg(SH.shoes, S(9), S(10));
-  if (t < T_LIFT) return seg(SH.spell, S(10), T_LIFT);
-  if (t < S(12)) return seg(SH.turn, T_LIFT, S(12));
-  if (t < S(13)) return seg(SH.back, S(12), S(13));
-  return seg(SH.end, S(13), TL.total);
+  if (t < T_LIFT) return seg(SH.shoes, S(9), T_LIFT);
+  if (t < S(11)) return seg(SH.turn, T_LIFT, S(11));
+  if (t < S(12)) return seg(SH.back, S(11), S(12));
+  if (t < T_RUN) return seg(SH.posted, S(12), T_RUN);
+  if (t < S(14)) return seg(SH.run, T_RUN, S(14));
+  if (t < S(15)) return seg(SH.shout, S(14), S(15));
+  return seg(SH.laugh, S(15), TL.total);
 };
 
-// letter onsets in "N. K. I. E." (from the words, fall back to an even split)
-const SPELL = (() => {
-  const l = L(10); const w = (l.words as unknown as [number, number, string][]).map((x) => x[0]);
-  return w.length >= 4 ? w.slice(-4) : [0, 1, 2, 3].map((k) => l.start + 0.1 + k * (l.dur / 4));
-})();
+// the flying trainer: pops off Kane's foot, tumbles back over the pavement and lands at Lou's feet
+const Shoe: React.FC<{t: number}> = ({t}) => {
+  const d = t - T_RUN - 0.35; if (d < 0) return null;
+  const T = 0.85, u = clamp01(d / T);
+  const x0 = P.kane_run.x + 120, y0 = FEET - 120, x1 = P.lou_bead.x + 200, y1 = FEET - 60;
+  const x = lerp(x0, x1, u), y = lerp(y0, y1, u) - Math.sin(Math.PI * u) * 700 + (u >= 1 ? -Math.abs(Math.sin((d - T) * 14)) * 30 * Math.exp(-(d - T) * 6) : 0);
+  const r = u < 1 ? -u * 720 : -720 - Math.sin((d - T) * 20) * 8 * Math.exp(-(d - T) * 5);
+  return <Img src={staticFile('ai/shoe_fly_X.png')} style={{position: 'absolute', left: x - 170, top: y - 255, width: 340, height: 510, transformOrigin: '170px 255px', transform: `rotate(${r}deg)`}} />;
+};
 
 // beads: flying out of the fist on the yank, then lying on the pavement for the rest of the night
 const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -178,7 +199,6 @@ const View: React.FC<{t: number; f: number; at: {sh: Shot; k: number; t0: number
   const {sh, k, t0} = at;
   if (sh.insert) return <Insert kind={sh.insert} t={t} t0={t0} k={k} />;
   let kick = 1 + 0.05 * Math.exp(-(t - t0) * 14);
-  if (sh === SH.spell) for (const s of SPELL) if (t >= s) kick += 0.07 * Math.exp(-(t - s) * 9);
   const raw = mixCam(sh.a, sh.b, ease(clamp01(k)));
   const jolt = t < 0.8 ? Math.exp(-Math.max(0, t - T_YANK) * 6) * 26 : 0;
   const c = clampCam({...raw, z: raw.z * kick, cx: raw.cx + Math.sin(t * 61) * jolt + Math.sin(t * 1.3) * 6, cy: raw.cy + Math.cos(t * 47) * jolt + Math.sin(t * 1.7 + 2) * 5}, WW, WH);
@@ -187,7 +207,7 @@ const View: React.FC<{t: number; f: number; at: {sh: Shot; k: number; t0: number
   const figs = sh.figs(t, clamp01(k));
   const w = sh.whip ? clamp01((t - t0) / 0.16) : 1;
   const whipX = sh.whip ? (1 - ease(w)) * 520 * sh.whip : 0;
-  const warm = sh === SH.end ? ease(clamp01(k * 1.5)) : 0;
+  const warm = sh === SH.laugh ? ease(clamp01(k * 1.5)) : 0;
   return (
     <AbsoluteFill style={{overflow: 'hidden', transform: `translateX(${whipX}px)`, filter: w < 1 ? `blur(${(1 - w) * 14}px)` : undefined}}>
       <div style={{position: 'absolute', transformOrigin: '0 0', transform: camTransform(far), filter: `blur(${close ? 5 : 1.4}px) brightness(0.92)`}}>
@@ -197,6 +217,8 @@ const View: React.FC<{t: number; f: number; at: {sh: Shot; k: number; t0: number
         {sh !== SH.yank && <Beads t={99} />}
         {figs.map((fg, n) => <Figure key={n} fig={fg} t={t} f={f} />)}
         {sh === SH.yank && <Beads t={t} />}
+        {(sh === SH.run) && <Shoe t={t} />}
+        {sh === SH.posted && t > S(12) + L(12).dur - 0.25 && (() => { const [x, y] = wpt('fast_film', 715, 150); return <div style={{position: 'absolute', left: x - 140, top: y - 140, width: 280, height: 280, borderRadius: '50%', background: 'radial-gradient(circle, rgba(200,230,255,0.9) 0%, rgba(120,180,255,0.3) 40%, rgba(0,0,0,0) 70%)', mixBlendMode: 'screen', opacity: Math.exp(-(t - (S(12) + L(12).dur - 0.25)) * 3)}} />; })()}
       </div>
       {/* shop neon from the right, night blue from above */}
       <div style={{position: 'absolute', inset: 0, mixBlendMode: 'soft-light', background:
@@ -217,4 +239,4 @@ export const Episode5: React.FC = () => {
     </AbsoluteFill>
   );
 };
-export {T_DRE, T_LIFT, T_BITE, SPELL};
+export {T_DRE, T_LIFT, T_BITE, T_RUN};

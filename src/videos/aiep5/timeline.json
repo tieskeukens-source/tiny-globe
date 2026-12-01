@@ -1,5 +1,5 @@
 {
- "total": 18.3,
+ "total": 24.06,
  "lines": [
   {
    "i": 0,
@@ -202,99 +202,221 @@
    "chapter": 0,
    "text": "(sfx)",
    "start": 11.29,
-   "dur": 1.4,
+   "dur": 1.5,
    "words": []
   },
   {
    "i": 10,
-   "who": "dre",
-   "chapter": 0,
-   "text": "N. K. I. E.",
-   "start": 12.69,
-   "dur": 1.15,
-   "words": [
-    [
-     12.72,
-     12.92,
-     "N"
-    ],
-    [
-     13.06,
-     13.26,
-     "K"
-    ],
-    [
-     13.45,
-     13.65,
-     "I"
-    ],
-    [
-     13.75,
-     13.95,
-     "E"
-    ]
-   ],
-   "heard": "K -I -E -E"
-  },
-  {
-   "i": 11,
    "who": "fast",
    "chapter": 0,
    "text": "Everyone's gonna see THIS.",
-   "start": 14.16,
+   "start": 12.94,
    "dur": 1.25,
    "words": [
     [
-     14.07,
-     14.87,
+     12.85,
+     13.65,
      "Everyone's"
     ],
     [
-     14.87,
-     14.95,
+     13.65,
+     13.73,
      "gonna"
     ],
     [
-     14.95,
-     15.19,
+     13.73,
+     13.97,
      "see"
     ],
     [
-     15.19,
-     15.49,
+     13.97,
+     14.27,
      "this."
     ]
    ],
    "heard": "Everyone's gonna see this."
   },
   {
-   "i": 12,
+   "i": 11,
    "who": "kane",
    "chapter": 0,
    "text": "Delete that.",
-   "start": 15.48,
+   "start": 14.26,
    "dur": 0.52,
    "words": [
     [
-     15.45,
-     15.71,
+     14.23,
+     14.49,
      "Delete"
     ],
     [
-     15.71,
-     16.03,
+     14.49,
+     14.81,
      "that."
     ]
    ],
    "heard": "Delete that."
   },
   {
+   "i": 12,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Too late, bruv. Posted.",
+   "start": 14.95,
+   "dur": 1.55,
+   "words": [
+    [
+     14.83,
+     15.05,
+     "Too"
+    ],
+    [
+     15.05,
+     15.31,
+     "late,"
+    ],
+    [
+     15.57,
+     15.85,
+     "bruv."
+    ],
+    [
+     16.03,
+     16.17,
+     "Post"
+    ],
+    [
+     16.17,
+     16.45,
+     "it."
+    ]
+   ],
+   "heard": "Too late, bruv. Post it."
+  },
+  {
    "i": 13,
    "who": "sfx",
    "chapter": 0,
    "text": "(sfx)",
-   "start": 16.12,
-   "dur": 2.0,
+   "start": 16.62,
+   "dur": 2.3,
+   "words": []
+  },
+  {
+   "i": 14,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Oi! You dropped your Nkies!",
+   "start": 18.92,
+   "dur": 1.85,
+   "words": [
+    [
+     18.85,
+     19.45,
+     "Oi!"
+    ],
+    [
+     19.83,
+     20.05,
+     "You"
+    ],
+    [
+     20.05,
+     20.27,
+     "dropped"
+    ],
+    [
+     20.27,
+     20.45,
+     "your"
+    ],
+    [
+     20.45,
+     20.57,
+     "own"
+    ],
+    [
+     20.57,
+     20.89,
+     "keys!"
+    ]
+   ],
+   "heard": "Oi! You dropped your own keys!"
+  },
+  {
+   "i": 15,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Ha ha ha ha ha!",
+   "start": 20.74,
+   "dur": 1.0,
+   "words": [
+    [
+     20.68,
+     20.96,
+     "Ha"
+    ],
+    [
+     20.96,
+     21.24,
+     "ha"
+    ],
+    [
+     21.24,
+     21.4,
+     "ha"
+    ],
+    [
+     21.4,
+     21.54,
+     "ha"
+    ],
+    [
+     21.54,
+     21.86,
+     "ha!"
+    ]
+   ],
+   "heard": "Ha ha ha ha ha!"
+  },
+  {
+   "i": 16,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Ha ha! Allow it.",
+   "start": 21.16,
+   "dur": 1.6,
+   "words": [
+    [
+     20.87,
+     21.31,
+     "Ha"
+    ],
+    [
+     21.31,
+     21.67,
+     "ha."
+    ],
+    [
+     22.25,
+     22.61,
+     "Allow"
+    ],
+    [
+     22.61,
+     22.85,
+     "it."
+    ]
+   ],
+   "heard": "Ha ha. Allow it."
+  },
+  {
+   "i": 17,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 22.88,
+   "dur": 1.0,
    "words": []
   }
  ]

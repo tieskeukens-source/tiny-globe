@@ -24,7 +24,7 @@ hp = lambda x, lo: lfilter(*butter(2, lo / (SR / 2), 'high'), x)
 X = lambda d: np.arange(int(d * SR)) / SR
 S = lambda i: L[i]['start']
 tt = np.arange(N) / SR
-T_BITE, T_DRE, T_LIFT = S(3) - 0.38, S(7) - 0.55, S(11) - 0.2
+T_BITE, T_DRE, T_LIFT, T_RUN = S(3) - 0.38, S(7) - 0.55, S(10) - 0.2, S(13)
 
 # ---------- voices ----------
 voice = np.zeros(N)
@@ -63,10 +63,18 @@ for k, o in enumerate((0.05, 0.3, 0.55)):                                     # 
 put(sfx, S(9) + 0.0, fx('impact-sounds/impactPunch_heavy_002.ogg'), 0.55)    # crash zoom on the trainers
 put(sfx, S(9) + 0.05, fx('impact-sounds/impactBell_heavy_003.ogg'), 0.22)    # the ping
 put(sfx, T_LIFT - 0.04, whoosh(0.2), 0.14)
-put(sfx, S(12) - 0.04, whoosh(0.2), 0.12)
-for k, o in enumerate((0.55, 0.85)):                                          # Kane backing off
-    put(sfx, S(12) + o, fx(f'impact-sounds/footstep_concrete_00{k + 2}.ogg'), 0.2)
-put(sfx, S(13) + 0.35, click(3800, 0.05), 0.18)                               # Lou picks up the bead
+put(sfx, S(11) - 0.04, whoosh(0.2), 0.12)
+put(sfx, S(11) + 0.3, fx('impact-sounds/footstep_concrete_002.ogg'), 0.2)    # Kane backing off
+x = X(0.25); ping = (np.sin(2 * np.pi * 1320 * x) + 0.5 * np.sin(2 * np.pi * 1980 * x)) * np.exp(-x * 14)
+put(sfx, S(12) + L[12]['dur'] - 0.25, click(4000, 0.02), 0.25); put(sfx, S(12) + L[12]['dur'] - 0.2, ping, 0.12)   # tap... posted
+put(sfx, T_RUN + 0.2, whoosh(0.25), 0.2)                                     # Kane spins and bolts
+for k in range(8):                                                            # trainer + sock, fading away
+    f = 'footstep_concrete_00%d.ogg' % (k % 5) if k % 2 == 0 else 'footstep_carpet_00%d.ogg' % (k % 5)
+    put(sfx, T_RUN + 0.3 + k * 0.15, fx('impact-sounds/' + f), 0.3 * (1 - k / 9))
+put(sfx, T_RUN + 0.35, fx('impact-sounds/impactSoft_medium_002.ogg'), 0.25)  # the shoe pops off
+put(sfx, T_RUN + 0.4, whoosh(0.8), 0.1)
+put(sfx, T_RUN + 1.2, fx('impact-sounds/impactSoft_heavy_001.ogg'), 0.4)     # it lands at Lou's feet
+put(sfx, T_RUN + 1.32, fx('impact-sounds/impactSoft_medium_004.ogg'), 0.18)
 
 # ---------- music ----------
 m = beat(TL['total'] + 1, seed=11)[:N]; m = np.tanh(m * 1.1); m /= np.abs(m).max() + 1e-9
