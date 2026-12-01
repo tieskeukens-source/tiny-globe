@@ -28,7 +28,7 @@ else:
                     extra or 'A 2D cartoon character in a comic illustration style, thick black outlines, flat colours. Same exact background',
                     'Same exact natural pose and smooth motion and movements',
                     'blurry, distorted, morphed limbs, extra fingers, text, realistic photo, 3d render, deformation, flickering, artifacts, low quality, jerky motion, ghosting',
-                    '480p (Higher Quality)', api_name='/process_video')
+                    os.environ.get('RES', '360p (Faster Generation)'), api_name='/process_video')
     vid = res['video'] if isinstance(res, dict) else res
 print('result', res, flush=True)
 os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
