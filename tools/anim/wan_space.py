@@ -10,7 +10,15 @@ extra = sys.argv[5] if len(sys.argv) > 5 else ''
 if drv.startswith('hf:'):
     _, repo, path = drv.split(':', 2); drv = hf_hub_download(repo, path, repo_type='space')
 elif drv.startswith('http'):
-    urllib.request.urlretrieve(drv, '/tmp/drv.mp4'); drv = '/tmp/drv.mp4'
+    req = urllib.request.Request(drv.split('#')[0], headers={'User-Agent': 'Mozilla/5.0'})
+    open('/tmp/drv_full.mp4', 'wb').write(urllib.request.urlopen(req).read()); drv = '/tmp/drv_full.mp4'
+# optional trim: <path>#start,dur
+import subprocess, imageio_ffmpeg
+span = sys.argv[3].split('#')[1] if '#' in sys.argv[3] else '0,4'
+a, d = span.split(',')
+subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-y', '-ss', a, '-t', d, '-i', drv.split('#')[0], '-an', '-r', '24',
+                '-vf', 'scale=480:-2', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '/tmp/drv.mp4'], check=True)
+drv = '/tmp/drv.mp4'
 c = Client(space)
 if space.startswith('epg900'):
     res = c.predict(handle_file(ref), {'video': handle_file(drv)}, 'wan2.2-animate-move', 'wan-pro', api_name='/predict')

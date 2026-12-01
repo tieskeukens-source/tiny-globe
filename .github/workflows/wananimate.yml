@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -U gradio_client huggingface_hub
+      - run: pip install -U gradio_client huggingface_hub imageio-ffmpeg
       - run: python tools/anim/wan_space.py "${{ inputs.space }}" "${{ inputs.ref }}" "${{ inputs.drv }}" "anim/out/${{ inputs.out }}.mp4" "${{ inputs.extra }}"
       - run: |
           git config user.name anim-bot; git config user.email anim@bot
