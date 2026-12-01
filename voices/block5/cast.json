@@ -1,0 +1,24 @@
+{
+ "dre": {
+  "ref": "voices/common/crew/dre_uk.wav",
+  "text": "Listen, yeah. Man's been on this block from time, ya get me. Nuffin shocks me no more. I just stay calm, innit."
+ },
+ "lou": {
+  "ref": "voices/common/crew/lou_uk2.wav",
+  "text": "Bruv, you lot ain't ready for this one, ya know! Man was there, innit, I saw it with my own eyes. Allow it, fam, that's mad!"
+ },
+ "fast": {
+  "ref": "voices/common/crew/fast_uk.wav",
+  "text": "Yo, wagwan fam! Bruv, you lot will not believe what just happened, ya know! Man's gone mad, innit, listen, listen!"
+ },
+ "kane": {
+  "ref": "voices/common/crew/kane_uk.wav",
+  "edge": "en-GB-ThomasNeural",
+  "text": "Look at you lot, man. Nah, nah, nah, you're not serious, are you? Everyone round here knows I'm the realest. Proper designer, fam, no fakes."
+ },
+ "_say": {
+  "N. K. I. E.": "En. Kay. Eye. Ee.",
+  "THAT'S FAKE!": "That's FAKE!",
+  "THIS": "this"
+ }
+}
