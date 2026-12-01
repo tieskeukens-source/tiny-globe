@@ -90,7 +90,7 @@ const SH: Record<number, Shot> = {
   2: {scene: 'shopDark', a: fc('lou_sneak', 2.0, 170, 1.5, 20), b: fc('lou_sneak', 2.7, 120, -1.0, 10),
     figs: (t) => [{who: 'lou', key: 'lou_sneak', dy: sneakBob(t, 0)}]},
   3: {scene: 'shopDark', a: {cx: 1400, cy: 2300, z: 1.05, rot: 0}, b: {cx: 1380, cy: 2280, z: 1.12, rot: -2.5},
-    figs: () => [{who: 'lou', key: 'lou_sneak', sq: 0.97}, {who: 'fast', key: 'fast_sneak', sq: 0.97}]},
+    figs: (t) => { const j = -Math.sin(Math.PI * clamp01((t - S(3) - 0.05) / 0.32)) * 70; return [{who: 'lou', key: 'lou_sneak', dy: j, rot: j * 0.04}, {who: 'fast', key: 'fast_sneak', dy: j * 1.2, rot: -j * 0.05}]; }},
   4: {scene: 'shopDark', a: fc('fast_sneak', 2.6, 130, -1.5), b: fc('fast_sneak', 2.9, 120, 0.5),
     figs: () => [{who: 'fast', key: 'fast_sneak'}]},
   5: {scene: 'shopDark', a: {cx: 1100, cy: 2250, z: 0.82, rot: 0}, b: {cx: 1080, cy: 2280, z: 0.9, rot: 0},
