@@ -30,8 +30,14 @@ p = b.create_voice_clone_prompt(ref_audio=CAST[WHO]["ref"], ref_text=CAST[WHO]["
 for i, (who, text) in enumerate(L):
     if who != WHO: continue
     t0 = time.time(); cap = int(14 * (len(text.split()) * 0.55 + 2.5))
-    for seed in (1, 2, 3):
+    TAKES = int(os.environ.get('TAKES', '1')); got = 0
+    for seed in range(1, 3 * TAKES + 1):
         torch.manual_seed(seed); w, sr = b.generate_voice_clone(text=text, language="English", voice_clone_prompt=p, max_new_tokens=cap)
         d = len(w[0]) / sr
-        if d < len(text.split()) * 0.6 + 2.5: break
-    sf.write(f"{OUT}/{i:03d}.wav", w[0], sr); print(i, who, round(time.time() - t0), "s ->", round(d, 2), flush=True)
+        if d >= len(text.split()) * 0.6 + 2.5: continue           # ran on: skip this take
+        got += 1
+        if got == 1: sf.write(f"{OUT}/{i:03d}.wav", w[0], sr)
+        if TAKES > 1: sf.write(f"{OUT}/{i:03d}_t{got}.wav", w[0], sr)
+        print(i, who, 'take', got, round(time.time() - t0), "s ->", round(d, 2), flush=True)
+        if got >= TAKES: break
+    if got == 0: sf.write(f"{OUT}/{i:03d}.wav", w[0], sr); print(i, who, 'fallback', round(d, 2), flush=True)
