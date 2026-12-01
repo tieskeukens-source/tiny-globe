@@ -2,11 +2,11 @@ name: wananimate
 on:
   workflow_dispatch:
     inputs:
+      space: {description: "HF space", default: "epg900/Wan-Animate"}
       ref: {description: "reference image path in repo"}
       drv: {description: "driving video path in repo, or space:examples/mov/1/1.mp4"}
       out: {description: "output name (anim/out/<name>.mp4)"}
-      mode: {description: "wan2.2-animate-move or wan2.2-animate-mix", default: "wan2.2-animate-move"}
-      quality: {description: "wan-pro or wan-std", default: "wan-pro"}
+      extra: {description: "prompt (V2V space only)", default: ""}
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -U gradio_client huggingface_hub
-      - run: python tools/anim/wan_space.py "${{ inputs.ref }}" "${{ inputs.drv }}" "anim/out/${{ inputs.out }}.mp4" "${{ inputs.mode }}" "${{ inputs.quality }}"
+      - run: python tools/anim/wan_space.py "${{ inputs.space }}" "${{ inputs.ref }}" "${{ inputs.drv }}" "anim/out/${{ inputs.out }}.mp4" "${{ inputs.extra }}"
       - run: |
           git config user.name anim-bot; git config user.email anim@bot
           cp anim/out/${{ inputs.out }}.mp4 /tmp/o.mp4
