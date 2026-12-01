@@ -1,0 +1,14 @@
+name: spaceprobe
+on:
+  workflow_dispatch:
+    inputs:
+      spaces: {description: "space ids separated by spaces"}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -U gradio_client
+      - run: python tools/anim/space_probe.py ${{ inputs.spaces }}
