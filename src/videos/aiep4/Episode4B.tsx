@@ -38,6 +38,7 @@ const P: Record<string, PL> = {
   dre_back_k: {x: 1470, y: 2880, s: 0.84, m: [512, 400]},
   // Friday, the front door
   mum_env: {x: 700, y: 2060, s: 0.66, m: [495, 296]},
+  mum_stand: {x: 660, y: 2060, s: 0.66, m: [600, 313]},
   dre_give: {x: 1180, y: 2620, s: 0.8, m: [591, 330]},
   dre_cross_d: {x: 1180, y: 2620, s: 0.8, m: [544, 294]},
   lou_wave: {x: 1430, y: 2900, s: 0.72, m: [476, 378]},
@@ -127,8 +128,9 @@ const SH: Record<number, Shot> = {
 };
 // Friday opens on the handover (before Mum's line): Dre holding the envelope out
 const HAND_T = S(20) - 1.5;
-const HANDOVER: Shot = {scene: 'door', a: {cx: 960, cy: 2000, z: 0.95, rot: 0}, b: {cx: 900, cy: 1900, z: 1.1, rot: 0},
-  figs: () => [{who: 'mum', key: 'mum_env', op: 0}, {who: 'dre', key: 'dre_give'}]};
+// two-shot: Mum in the doorway, Dre holds the envelope out to her; it ends on her hands taking it
+const HANDOVER: Shot = {scene: 'door', a: {cx: 940, cy: 1950, z: 0.92, rot: 0}, b: {cx: 900, cy: 1900, z: 1.05, rot: 0},
+  figs: (t, k) => [{who: 'mum', key: 'mum_stand', dx: -40}, {who: 'dre', key: 'dre_give', dx: -60 - ease(clamp01((k - 0.2) / 0.5)) * 120}]};
 // the scene changes dip through black
 const DIPS = [S(10) - 0.45, S(15) - 0.3, HAND_T];
 

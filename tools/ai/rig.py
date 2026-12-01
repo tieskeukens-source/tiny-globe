@@ -34,7 +34,7 @@ POSES = {
   'boss_door': ('boss', (460, 366), 190, -8.0, False),
   # episode 4
   # episode 4 v2
-  'mum_letter': ('mum', (411, 361), 76, 4.0, False), 'mum_env': ('mum', (495, 296), 90, 0.0, False),
+  'mum_letter': ('mum', (411, 361), 76, 4.0, False), 'mum_stand': ('mum', (600, 313), 100, 0.0, False), 'mum_env': ('mum', (495, 296), 90, 0.0, False),
   'dre_caught': ('dre', (556, 507), 128, 0.0, False), 'dre_give': ('dre', (591, 330), 128, -6.0, False),
   'lou_sneak': ('lou', (431, 484), 118, -3.0, False), 'fast_sneak': ('fast', (381, 374), 128, -6.0, False),
   'fast_kneel': ('fast', (568, 439), 135, 0.0, False), 'lou_wave': ('lou', (476, 378), 122, -4.0, False),
