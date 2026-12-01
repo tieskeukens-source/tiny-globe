@@ -1,0 +1,670 @@
+{
+ "total": 43.93,
+ "lines": [
+  {
+   "i": 0,
+   "who": "lou",
+   "chapter": 0,
+   "text": "He comes in here every night. Eleven o'clock.",
+   "start": 0.35,
+   "dur": 2.74,
+   "words": [
+    [
+     0.23,
+     0.55,
+     "He"
+    ],
+    [
+     0.55,
+     0.77,
+     "comes"
+    ],
+    [
+     0.77,
+     0.97,
+     "in"
+    ],
+    [
+     0.97,
+     1.21,
+     "here"
+    ],
+    [
+     1.21,
+     1.63,
+     "every"
+    ],
+    [
+     1.63,
+     2.01,
+     "night."
+    ],
+    [
+     2.57,
+     2.67,
+     "11"
+    ],
+    [
+     2.67,
+     2.79,
+     "o"
+    ],
+    [
+     2.79,
+     2.99,
+     "'clock"
+    ]
+   ],
+   "heard": "He comes in here every night. 11 o 'clock"
+  },
+  {
+   "i": 1,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Is that why he's always so tired?",
+   "start": 3.35,
+   "dur": 1.5,
+   "words": [
+    [
+     3.29,
+     3.41,
+     "Is"
+    ],
+    [
+     3.41,
+     3.53,
+     "that"
+    ],
+    [
+     3.53,
+     3.69,
+     "why"
+    ],
+    [
+     3.69,
+     3.91,
+     "he's"
+    ],
+    [
+     3.91,
+     4.11,
+     "always"
+    ],
+    [
+     4.11,
+     4.33,
+     "so"
+    ],
+    [
+     4.33,
+     4.65,
+     "tired?"
+    ]
+   ],
+   "heard": "Is that why he's always so tired?"
+  },
+  {
+   "i": 2,
+   "who": "lou",
+   "chapter": 0,
+   "text": "No. He's robbing Boss Man.",
+   "start": 4.96,
+   "dur": 2.08,
+   "words": [
+    [
+     4.86,
+     5.3,
+     "No!"
+    ],
+    [
+     5.76,
+     6.02,
+     "He's"
+    ],
+    [
+     6.02,
+     6.36,
+     "robbing"
+    ],
+    [
+     6.36,
+     6.96,
+     "Bossman!"
+    ]
+   ],
+   "heard": "No! He's robbing Bossman!"
+  },
+  {
+   "i": 3,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 7.2,
+   "dur": 1.1,
+   "words": []
+  },
+  {
+   "i": 4,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Dre?",
+   "start": 8.45,
+   "dur": 0.47,
+   "words": [
+    [
+     8.36,
+     8.98,
+     "Dre?!"
+    ]
+   ],
+   "heard": "Dre?!"
+  },
+  {
+   "i": 5,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 9.08,
+   "dur": 0.9,
+   "words": []
+  },
+  {
+   "i": 6,
+   "who": "dre",
+   "chapter": 0,
+   "text": "What are you lot doing here?",
+   "start": 10.08,
+   "dur": 1.01,
+   "words": [
+    [
+     10.47,
+     10.87,
+     "What"
+    ],
+    [
+     10.87,
+     10.99,
+     "are"
+    ],
+    [
+     10.99,
+     11.13,
+     "you"
+    ],
+    [
+     11.13,
+     11.33,
+     "lot"
+    ],
+    [
+     11.33,
+     11.57,
+     "doing"
+    ],
+    [
+     11.57,
+     11.85,
+     "here?"
+    ]
+   ],
+   "heard": "What are you lot doing here?"
+  },
+  {
+   "i": 7,
+   "who": "lou",
+   "chapter": 0,
+   "text": "What are YOU doing here?",
+   "start": 11.15,
+   "dur": 0.96,
+   "words": [
+    [
+     11.1,
+     11.42,
+     "What"
+    ],
+    [
+     11.42,
+     11.5,
+     "are"
+    ],
+    [
+     11.5,
+     11.64,
+     "you"
+    ],
+    [
+     11.64,
+     11.88,
+     "doing"
+    ],
+    [
+     11.88,
+     12.12,
+     "here?"
+    ]
+   ],
+   "heard": "What are you doing here?"
+  },
+  {
+   "i": 8,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Mum's rent's due Friday.",
+   "start": 12.72,
+   "dur": 1.33,
+   "words": [
+    [
+     12.31,
+     12.77,
+     "Mums"
+    ],
+    [
+     12.77,
+     13.01,
+     "rents"
+    ],
+    [
+     13.01,
+     13.29,
+     "due"
+    ],
+    [
+     13.29,
+     13.65,
+     "Friday."
+    ]
+   ],
+   "heard": "Mums rents due Friday."
+  },
+  {
+   "i": 9,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 14.21,
+   "dur": 1.8,
+   "words": []
+  },
+  {
+   "i": 10,
+   "who": "mum",
+   "chapter": 0,
+   "text": "Andre? You going out again?",
+   "start": 16.31,
+   "dur": 1.86,
+   "words": [
+    [
+     16.31,
+     16.71,
+     "Andre,"
+    ],
+    [
+     17.09,
+     17.31,
+     "you"
+    ],
+    [
+     17.31,
+     17.53,
+     "going"
+    ],
+    [
+     17.53,
+     17.73,
+     "out"
+    ],
+    [
+     17.73,
+     18.01,
+     "again?"
+    ]
+   ],
+   "heard": "Andre, you going out again?"
+  },
+  {
+   "i": 11,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Just seeing the boys, Mum.",
+   "start": 18.43,
+   "dur": 1.41,
+   "words": [
+    [
+     18.22,
+     18.62,
+     "Just"
+    ],
+    [
+     18.62,
+     18.94,
+     "seeing"
+    ],
+    [
+     18.94,
+     19.14,
+     "the"
+    ],
+    [
+     19.14,
+     19.42,
+     "boys,"
+    ],
+    [
+     19.74,
+     19.74,
+     "Mum."
+    ]
+   ],
+   "heard": "Just seeing the boys, Mum."
+  },
+  {
+   "i": 12,
+   "who": "mum",
+   "chapter": 0,
+   "text": "Since my back went, I can't even...",
+   "start": 20.25,
+   "dur": 2.25,
+   "words": [
+    [
+     20.24,
+     20.5,
+     "Since"
+    ],
+    [
+     20.5,
+     20.7,
+     "my"
+    ],
+    [
+     20.7,
+     21.02,
+     "back"
+    ],
+    [
+     21.02,
+     21.28,
+     "went,"
+    ],
+    [
+     21.7,
+     21.8,
+     "I"
+    ],
+    [
+     21.8,
+     22.12,
+     "can't"
+    ],
+    [
+     22.12,
+     22.34,
+     "even."
+    ]
+   ],
+   "heard": "Since my back went, I can't even."
+  },
+  {
+   "i": 13,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Mum. I've got it.",
+   "start": 23.26,
+   "dur": 1.05,
+   "words": [
+    [
+     22.85,
+     23.27,
+     "Mom,"
+    ],
+    [
+     23.55,
+     23.71,
+     "I've"
+    ],
+    [
+     23.71,
+     23.91,
+     "got"
+    ],
+    [
+     23.91,
+     24.07,
+     "it."
+    ]
+   ],
+   "heard": "Mom, I've got it."
+  },
+  {
+   "i": 14,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 24.47,
+   "dur": 1.9,
+   "words": []
+  },
+  {
+   "i": 15,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Why didn't you tell us?",
+   "start": 26.87,
+   "dur": 1.04,
+   "words": [
+    [
+     26.64,
+     26.98,
+     "Why"
+    ],
+    [
+     26.98,
+     27.16,
+     "didn't"
+    ],
+    [
+     27.16,
+     27.28,
+     "you"
+    ],
+    [
+     27.28,
+     27.46,
+     "tell"
+    ],
+    [
+     27.46,
+     27.66,
+     "us?"
+    ]
+   ],
+   "heard": "Why didn't you tell us?"
+  },
+  {
+   "i": 16,
+   "who": "dre",
+   "chapter": 0,
+   "text": "'Cause it's not your problem.",
+   "start": 28.37,
+   "dur": 1.02,
+   "words": [
+    [
+     28.37,
+     28.77,
+     "Because"
+    ],
+    [
+     28.77,
+     28.99,
+     "it's"
+    ],
+    [
+     28.99,
+     29.13,
+     "not"
+    ],
+    [
+     29.13,
+     29.31,
+     "your"
+    ],
+    [
+     29.31,
+     29.71,
+     "problem."
+    ]
+   ],
+   "heard": "Because it's not your problem."
+  },
+  {
+   "i": 17,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 29.55,
+   "dur": 1.1,
+   "words": []
+  },
+  {
+   "i": 18,
+   "who": "fast",
+   "chapter": 0,
+   "text": "It is now.",
+   "start": 31.15,
+   "dur": 0.59,
+   "words": [
+    [
+     31.09,
+     31.25,
+     "It"
+    ],
+    [
+     31.25,
+     31.37,
+     "is"
+    ],
+    [
+     31.37,
+     31.69,
+     "now!"
+    ]
+   ],
+   "heard": "It is now!"
+  },
+  {
+   "i": 19,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 31.9,
+   "dur": 2.6,
+   "words": []
+  },
+  {
+   "i": 20,
+   "who": "mum",
+   "chapter": 0,
+   "text": "Andre... this is too much.",
+   "start": 36.1,
+   "dur": 1.89,
+   "words": [
+    [
+     36.1,
+     36.52,
+     "Andre,"
+    ],
+    [
+     36.92,
+     37.12,
+     "this"
+    ],
+    [
+     37.12,
+     37.32,
+     "is"
+    ],
+    [
+     37.32,
+     37.52,
+     "too"
+    ],
+    [
+     37.52,
+     37.84,
+     "much."
+    ]
+   ],
+   "heard": "Andre, this is too much."
+  },
+  {
+   "i": 21,
+   "who": "dre",
+   "chapter": 0,
+   "text": "It's not just from me.",
+   "start": 38.5,
+   "dur": 0.9,
+   "words": [
+    [
+     37.92,
+     38.32,
+     "It's"
+    ],
+    [
+     38.32,
+     38.46,
+     "not"
+    ],
+    [
+     38.46,
+     38.64,
+     "just"
+    ],
+    [
+     38.64,
+     38.84,
+     "for"
+    ],
+    [
+     38.84,
+     39.06,
+     "me."
+    ]
+   ],
+   "heard": "It's not just for me."
+  },
+  {
+   "i": 22,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 39.56,
+   "dur": 1.2,
+   "words": []
+  },
+  {
+   "i": 23,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Hi, Mrs J!",
+   "start": 40.91,
+   "dur": 1.02,
+   "words": [
+    [
+     40.79,
+     41.61,
+     "Hi,"
+    ],
+    [
+     41.69,
+     41.91,
+     "Mrs."
+    ],
+    [
+     42.21,
+     42.25,
+     "J."
+    ]
+   ],
+   "heard": "Hi, Mrs. J."
+  }
+ ]
+}
