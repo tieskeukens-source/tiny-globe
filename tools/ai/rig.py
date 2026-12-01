@@ -46,9 +46,11 @@ POSES.update({  # episode 5
   'kane_rip': ('kane', (540, 306), 112, -16.0, False), 'kane_bead': ('kane', (467, 270), 100, -12.0, False),
   'kane_film': ('kane', (532, 254), 95, -8.0, False), 'kane_shock': ('kane', (505, 400), 58, 0.0, False),
   'kane_back': ('kane', (367, 326), 64, 0.0, False), 'lou_shock': ('lou', (442, 404), 80, -7.0, False),
-  'dre_step': ('dre', (517, 354), 105, -12.0, False), 'fast_film': ('fast', (417, 286), 120, -8.0, False),
+  'dre_step': ('dre', (517, 354), 105, -12.0, False), 'fast_film': ('fast', (446, 288), 128, -8.0, False),
 })
 FEATHER = {'kane': 0.55}
+# poses whose drawn closed mouth is wider than the pasted mouths: paint it out (ellipse cx, cy, rx, ry, deg) on the talking frames
+CLEAN = {'fast_film': (452, 285, 104, 26, -9.0)}
 SKIN_ABOVE = {'kane_shock', 'kane_back', 'lou_shock'}   # collar/hand right under the mouth: sample cheek skin above it
 CELLS = {}
 for who, (cs, rs, (cw, ch), *_r) in SHEETS.items():
@@ -91,10 +93,20 @@ for name, (who, mc, mw, ang, mirror) in POSES.items():
     face = ndimage.binary_dilation(face, iterations=6) & (P[:, :, 3] > 200)
     face = ndimage.binary_erosion(face, iterations=2)
     fmask = Image.fromarray((face * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5))
+    talkbase = pose
+    if name in CLEAN:
+        cx_, cy_, rx_, ry_, dg = CLEAN[name]; yy_, xx_ = np.mgrid[0:P.shape[0], 0:P.shape[1]]; r_ = np.radians(dg)
+        u_ = ((xx_ - cx_) * np.cos(r_) + (yy_ - cy_) * np.sin(r_)) / rx_; w_ = (-(xx_ - cx_) * np.sin(r_) + (yy_ - cy_) * np.cos(r_)) / ry_
+        Q = P.copy(); m_ = (u_ ** 2 + w_ ** 2 < 1) & (P[:, :, :3].mean(2) < 110)
+        m_ = ndimage.binary_dilation(m_, iterations=3) & (u_ ** 2 + w_ ** 2 < 1.4); Q[m_, :3] = pskin
+        talkbase = Image.fromarray(Q.astype(np.uint8), 'RGBA')
     s = mw / SRC_W
     for v, k in VIS.items():
         p, (cx, cy) = patch(who, ORDER[who][k] if who in ORDER else k)
         p[:, :, :3] = np.clip(p[:, :, :3] + (pskin - sheet_skin) * (p[:, :, :3].mean(2, keepdims=True) > 60), 0, 255)
+        if name in CLEAN:   # flat skin round the pasted mouth (no stubble halo) and nothing from above the lip
+            lu = p[:, :, :3].mean(2); sk = (p[:, :, 0] > p[:, :, 1] + 25) & (lu > 45) & (p[:, :, 0] < 215) & (p[:, :, 1] > 25)
+            p[sk, :3] = pskin; p[:max(0, int(cy) - 30), :, 3] = 0
         im = Image.fromarray(p.astype(np.uint8), 'RGBA')
         if mirror: im = im.transpose(Image.FLIP_LEFT_RIGHT); cx = im.width - cx
         im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS); cx *= s; cy *= s
@@ -103,7 +115,7 @@ for name, (who, mc, mw, ang, mirror) in POSES.items():
         layer = Image.new('RGBA', pose.size, (0, 0, 0, 0))
         layer.paste(big, (int(mc[0] - (im.width + cx)), int(mc[1] - (im.height + cy))), big)
         la = np.array(layer).astype(float); la[:, :, 3] *= np.array(fmask).astype(float) / 255
-        out = pose.copy(); out.alpha_composite(Image.fromarray(la.astype(np.uint8)))
+        out = talkbase.copy(); out.alpha_composite(Image.fromarray(la.astype(np.uint8)))
         out.save(f'{O}/{name}_{v}.png', optimize=True)
     # blink: fill the eye whites above the mouth with skin and draw a closed-lid line
     white = (P[:, :, :3].min(2) > 205) & (P[:, :, 3] > 200)

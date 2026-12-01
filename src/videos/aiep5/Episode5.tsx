@@ -30,7 +30,7 @@ const P: Record<string, PF> = {
   lou_broken: {x: 640, y: FEET, s: 0.8, m: [560, 470]},
   lou_bead: {x: 640, y: FEET, s: 0.8, m: [520, 440]},
   fast_talk: {x: 330, y: FEET - 40, s: 0.76, m: [517, 309]},
-  fast_film: {x: 360, y: FEET - 40, s: 0.76, m: [417, 286]},
+  fast_film: {x: 360, y: FEET - 40, s: 0.76, m: [446, 288]},
   dre_step: {x: 950, y: FEET + 10, s: 0.8, m: [517, 354]},
 };
 const mx = (p: PF, px: number) => (p.f ? 1024 - px : px);
