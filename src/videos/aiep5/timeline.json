@@ -1,0 +1,301 @@
+{
+ "total": 18.96,
+ "lines": [
+  {
+   "i": 0,
+   "who": "kane",
+   "chapter": 0,
+   "text": "THAT'S FAKE!",
+   "start": 0.2,
+   "dur": 0.48,
+   "words": [
+    [
+     0.18,
+     0.48,
+     "That's"
+    ],
+    [
+     0.48,
+     0.66,
+     "fake."
+    ]
+   ],
+   "heard": "That's fake."
+  },
+  {
+   "i": 1,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 0.8,
+   "dur": 1.1,
+   "words": []
+  },
+  {
+   "i": 2,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Bruv! That's real gold!",
+   "start": 1.9,
+   "dur": 1.46,
+   "words": [
+    [
+     1.69,
+     2.25,
+     "Bruv,"
+    ],
+    [
+     2.39,
+     2.77,
+     "that's"
+    ],
+    [
+     2.77,
+     2.91,
+     "real"
+    ],
+    [
+     2.91,
+     3.31,
+     "gold!"
+    ]
+   ],
+   "heard": "Bruv, that's real gold!"
+  },
+  {
+   "i": 3,
+   "who": "kane",
+   "chapter": 0,
+   "text": "It's plastic, fam.",
+   "start": 3.88,
+   "dur": 1.25,
+   "words": [
+    [
+     3.84,
+     4.1,
+     "It's"
+    ],
+    [
+     4.1,
+     4.48,
+     "plastic"
+    ],
+    [
+     4.48,
+     4.8,
+     "fan."
+    ]
+   ],
+   "heard": "It's plastic fan."
+  },
+  {
+   "i": 4,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Oi, allow it\u2014",
+   "start": 5.25,
+   "dur": 0.94,
+   "words": [
+    [
+     4.99,
+     5.57,
+     "Oi,"
+    ],
+    [
+     5.99,
+     5.99,
+     "allow"
+    ],
+    [
+     5.99,
+     6.21,
+     "it!"
+    ]
+   ],
+   "heard": "Oi, allow it!"
+  },
+  {
+   "i": 5,
+   "who": "kane",
+   "chapter": 0,
+   "text": "Nah. Everyone's gonna see this.",
+   "start": 6.09,
+   "dur": 1.79,
+   "words": [
+    [
+     6.05,
+     6.27,
+     "Now,"
+    ],
+    [
+     6.63,
+     7.11,
+     "everyone's"
+    ],
+    [
+     7.11,
+     7.23,
+     "gonna"
+    ],
+    [
+     7.23,
+     7.49,
+     "see"
+    ],
+    [
+     7.49,
+     7.73,
+     "this."
+    ]
+   ],
+   "heard": "Now, everyone's gonna see this."
+  },
+  {
+   "i": 6,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 8.0,
+   "dur": 1.9,
+   "words": []
+  },
+  {
+   "i": 7,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Nice Nikes.",
+   "start": 9.9,
+   "dur": 0.77,
+   "words": [
+    [
+     9.76,
+     10.2,
+     "Nice"
+    ],
+    [
+     10.2,
+     10.56,
+     "Nikes."
+    ]
+   ],
+   "heard": "Nice Nikes."
+  },
+  {
+   "i": 8,
+   "who": "kane",
+   "chapter": 0,
+   "text": "What?",
+   "start": 10.89,
+   "dur": 0.28,
+   "words": [
+    [
+     10.86,
+     11.12,
+     "What?"
+    ]
+   ],
+   "heard": "What?"
+  },
+  {
+   "i": 9,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 11.29,
+   "dur": 1.4,
+   "words": []
+  },
+  {
+   "i": 10,
+   "who": "dre",
+   "chapter": 0,
+   "text": "N. K. I. E.",
+   "start": 12.69,
+   "dur": 1.81,
+   "words": [
+    [
+     12.19,
+     12.99,
+     "K"
+    ],
+    [
+     12.99,
+     13.75,
+     "-I"
+    ],
+    [
+     13.75,
+     14.23,
+     "-E"
+    ],
+    [
+     14.23,
+     14.59,
+     "-E"
+    ]
+   ],
+   "heard": "K -I -E -E"
+  },
+  {
+   "i": 11,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Everyone's gonna see THIS.",
+   "start": 14.82,
+   "dur": 1.25,
+   "words": [
+    [
+     14.73,
+     15.53,
+     "Everyone's"
+    ],
+    [
+     15.53,
+     15.61,
+     "gonna"
+    ],
+    [
+     15.61,
+     15.85,
+     "see"
+    ],
+    [
+     15.85,
+     16.15,
+     "this."
+    ]
+   ],
+   "heard": "Everyone's gonna see this."
+  },
+  {
+   "i": 12,
+   "who": "kane",
+   "chapter": 0,
+   "text": "Delete that.",
+   "start": 16.14,
+   "dur": 0.52,
+   "words": [
+    [
+     16.11,
+     16.37,
+     "Delete"
+    ],
+    [
+     16.37,
+     16.69,
+     "that."
+    ]
+   ],
+   "heard": "Delete that."
+  },
+  {
+   "i": 13,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 16.78,
+   "dur": 2.0,
+   "words": []
+  }
+ ]
+}

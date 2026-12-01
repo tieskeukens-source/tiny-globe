@@ -6,7 +6,7 @@ from PIL import Image, ImageFilter, ImageDraw
 from scipy import ndimage
 A = 'assets/ai'; O = 'public/ai'
 VIS = {'A': 0, 'B': 1, 'C': 2, 'D': 3, 'E': 4, 'F': 5, 'G': 6, 'H': 7}
-ORDER = {'mum': [1, 5, 2, 8, 3, 4, 6, 7]}   # rhubarb shape -> sheet cell, for sheets not drawn in A..H order
+ORDER = {'mum': [1, 5, 2, 8, 3, 4, 6, 7], 'kane': [8, 6, 2, 3, 4, 7, 1, 1]}   # rhubarb shape -> sheet cell, for sheets not drawn in A..H order
 # mouth sheets: column starts, row starts, cell size, closed-mouth centre/width/angle inside a cell,
 # and (optional) the patch window around that centre: up, down, left, right, ellipse rx, ry, dy
 SHEETS = {
@@ -17,6 +17,7 @@ SHEETS = {
   'mum': ([71, 460, 849], [7, 424, 842], (330, 400), (194, 270), 83.0, 0.0, (40, 92, 78, 78, 74, 70, 22)),
   # Boss Man has a moustache right on top of the mouth: the patch carries it, and the scale
   # reference (SRC_W) is the moustache width, not the small closed mouth.
+  'kane': ([78, 470, 862], [17, 435, 853], (314, 380), (155, 281), 124.0, 0.0, (34, 84, 96, 96, 90, 66, 20)),
   'boss': ([51, 443, 861], [6, 424, 842], (346, 405), (178, 266), 135.0, 0.0, (84, 104, 118, 118, 112, 104, 18)),
 }
 PATCH = (62, 94, 122, 126, 120, 74, 22)   # default window: up, down, left, right, ellipse rx, ry, dy
@@ -41,6 +42,14 @@ POSES = {
   'lou_crouch': ('lou', (510, 650), 98, -9.0, False), 'fast_crouch': ('fast', (787, 487), 128, -14.0, False),
   'dre_scrub': ('dre', (618, 604), 120, 4.0, False), 'dre_tired': ('dre', (544, 294), 175, -11.8, False), 'lou_mop': ('lou', (474, 467), 112, -6.0, False),
 }
+POSES.update({  # episode 5
+  'kane_rip': ('kane', (540, 306), 112, -16.0, False), 'kane_bead': ('kane', (467, 270), 100, -12.0, False),
+  'kane_film': ('kane', (532, 254), 95, -8.0, False), 'kane_shock': ('kane', (505, 400), 58, 0.0, False),
+  'kane_back': ('kane', (367, 326), 64, 0.0, False), 'lou_shock': ('lou', (442, 404), 80, -7.0, False),
+  'dre_step': ('dre', (517, 354), 105, -12.0, False), 'fast_film': ('fast', (417, 286), 120, -8.0, False),
+})
+FEATHER = {'kane': 0.55}
+SKIN_ABOVE = {'kane_shock', 'kane_back', 'lou_shock'}   # collar/hand right under the mouth: sample cheek skin above it
 CELLS = {}
 for who, (cs, rs, (cw, ch), *_r) in SHEETS.items():
     sh = Image.open(f'{A}/{who}_mouths.png').convert('RGBA')
@@ -59,7 +68,7 @@ def patch(who, k):
     p = c[y0:y1, x0:x1].copy()
     yy, xx = np.mgrid[y0:y1, x0:x1]
     e = ((xx - cx0) / erx) ** 2 + ((yy - (cy0 + edy)) / ery) ** 2
-    p[:, :, 3] = p[:, :, 3] * np.clip((1.0 - e) / 0.18, 0, 1)
+    p[:, :, 3] = p[:, :, 3] * np.clip((1.0 - e) / FEATHER.get(who, 0.18), 0, 1)
     return p, (cx0 - x0, cy0 - y0)
 
 meta = {}
@@ -70,7 +79,7 @@ for name, (who, mc, mw, ang, mirror) in POSES.items():
     SRC_W, src_ang = SHEETS[who][4], SHEETS[who][5]
     sheet_skin = skin_median(CELLS[who][0], (SHEETS[who][3][0] - 70, SHEETS[who][3][1] + 15, SHEETS[who][3][0] + 70, SHEETS[who][3][1] + 60))
     P = np.array(pose).astype(float)
-    pskin = skin_median(pose, (mc[0] - 80, mc[1] + 15, mc[0] + 80, mc[1] + 60))
+    pskin = skin_median(pose, (mc[0] - 80, mc[1] - 70, mc[0] + 80, mc[1] - 20) if name in SKIN_ABOVE else (mc[0] - 80, mc[1] + 15, mc[0] + 80, mc[1] + 60))
     # face mask: flood fill of non-outline pixels from above and below the mouth line, inside the head
     lum = P[:, :, :3].mean(2)
     free = (lum > 45) & (P[:, :, 3] > 200)

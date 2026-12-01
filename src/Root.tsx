@@ -24,6 +24,7 @@ import {Episode2B, EP2B_FRAMES} from './videos/aiep2/Episode2B';
 import {Episode3, EP3_FRAMES} from './videos/aiep3/Episode3';
 import {Episode4, EP4_FRAMES} from './videos/aiep4/Episode4';
 import {Episode4B, EP4B_FRAMES} from './videos/aiep4/Episode4B';
+import {Episode5, EP5_FRAMES} from './videos/aiep5/Episode5';
 import {Episode4C, EP4C_FRAMES} from './videos/aiep4/Episode4C';
 import {BlockPfp, BlockBanner} from './videos/block1/BrandBlock';
 import {StreetVideo, SHORT_FRAMES as BLOCK1_FRAMES} from './videos/block1/StreetVideo';
@@ -58,6 +59,7 @@ export const Root: React.FC = () => (
     <Composition id="Block3" component={Episode3} durationInFrames={EP3_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Block4" component={Episode4} durationInFrames={EP4_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Block4B" component={Episode4B} durationInFrames={EP4B_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="Block5" component={Episode5} durationInFrames={EP5_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Block4C" component={Episode4C} durationInFrames={EP4C_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="AiTest" component={AiTest} durationInFrames={AITEST_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CrewSheet" component={CrewSheet} durationInFrames={1} fps={30} width={1920} height={1080} />
