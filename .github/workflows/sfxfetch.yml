@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name sfx-bot; git config user.email sfx@bot
           git checkout --orphan sfx-lib && git rm -rq --cached . && git clean -fdq
-          mkdir -p assets/sfx && cp -r /tmp/sfx/* assets/sfx/
+          mkdir -p assets/sfx && cp -r /tmp/sfx/* assets/sfx/ && ls -R assets/sfx | head -400
           git add -f assets/sfx && git commit -qm "CC0 sfx (Kenney)" && git push -f origin sfx-lib

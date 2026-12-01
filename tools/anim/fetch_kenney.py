@@ -4,10 +4,14 @@ import sys, re, os, io, zipfile, urllib.request
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 H = {'User-Agent': 'Mozilla/5.0'}
 for slug in sys.argv[2:]:
-    page = urllib.request.urlopen(urllib.request.Request(f'https://kenney.nl/assets/{slug}', headers=H)).read().decode('utf8', 'ignore')
-    links = sorted(set(re.findall(r'https://kenney\.nl/media/pages/assets/[^"\']+?\.zip', page)))
-    print(slug, links, flush=True)
-    if not links: continue
+    import json
+    hid = f'assets/{slug}'.encode().hex()
+    try:
+        info = json.loads(urllib.request.urlopen(urllib.request.Request(f'https://kenney.nl/download-link/{hid}', headers={**H, 'Referer': f'https://kenney.nl/assets/{slug}'})).read())
+    except Exception as e:
+        print(slug, 'FAILED', e, flush=True); continue
+    links = [info.get('url')]; print(slug, links, flush=True)
+    if not links[0]: continue
     z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(links[0], headers=H)).read()))
     for n in z.namelist():
         if n.lower().endswith(('.ogg', '.wav', '.txt')):
