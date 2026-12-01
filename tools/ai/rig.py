@@ -6,12 +6,15 @@ from PIL import Image, ImageFilter, ImageDraw
 from scipy import ndimage
 A = 'assets/ai'; O = 'public/ai'
 VIS = {'A': 0, 'B': 1, 'C': 2, 'D': 3, 'E': 4, 'F': 5, 'G': 6, 'H': 7}
+ORDER = {'mum': [1, 5, 2, 8, 3, 4, 6, 7]}   # rhubarb shape -> sheet cell, for sheets not drawn in A..H order
 # mouth sheets: column starts, row starts, cell size, closed-mouth centre/width/angle inside a cell,
 # and (optional) the patch window around that centre: up, down, left, right, ellipse rx, ry, dy
 SHEETS = {
-  'fast': ([85, 477, 868], [21, 439, 858], (296, 382), (126, 258), 187.0, 0.0),
+  'fast': ([85, 477, 868], [21, 439, 858], (296, 382), (126, 258), 187.0, 0.0, (56, 84, 104, 108, 98, 66, 18)),
   'dre': ([117, 491, 870], [13, 426, 842], (292, 392), (173, 253), 154.0, -7.0),
-  'lou': ([67, 452, 838], [4, 425, 843], (356, 406), (161, 283), 134.0, -2.6),
+  'lou': ([67, 452, 838], [4, 425, 843], (356, 406), (161, 283), 134.0, -2.6, (48, 84, 80, 80, 76, 66, 20)),
+  # Mum's sheet was drawn in a different order (closed, pressed, ah, oh, oo, teeth, f/v, l, wide): see ORDER
+  'mum': ([71, 460, 849], [7, 424, 842], (330, 400), (194, 270), 83.0, 0.0, (40, 92, 78, 78, 74, 70, 22)),
   # Boss Man has a moustache right on top of the mouth: the patch carries it, and the scale
   # reference (SRC_W) is the moustache width, not the small closed mouth.
   'boss': ([51, 443, 861], [6, 424, 842], (346, 405), (178, 266), 135.0, 0.0, (84, 104, 118, 118, 112, 104, 18)),
@@ -30,6 +33,11 @@ POSES = {
   'lou_chips': ('lou', (505, 415), 150, -3.0, False), 'fast_chips': ('fast', (517, 352), 135, 4.0, False),
   'boss_door': ('boss', (460, 366), 190, -8.0, False),
   # episode 4
+  # episode 4 v2
+  'mum_letter': ('mum', (411, 361), 76, 4.0, False), 'mum_env': ('mum', (495, 296), 90, 0.0, False),
+  'dre_caught': ('dre', (556, 507), 128, 0.0, False), 'dre_give': ('dre', (591, 330), 128, -6.0, False),
+  'lou_sneak': ('lou', (431, 484), 118, -3.0, False), 'fast_sneak': ('fast', (381, 374), 128, -6.0, False),
+  'fast_kneel': ('fast', (568, 439), 135, 0.0, False), 'lou_wave': ('lou', (476, 378), 122, -4.0, False),
   'lou_crouch': ('lou', (510, 650), 98, -9.0, False), 'fast_crouch': ('fast', (787, 487), 128, -14.0, False),
   'dre_scrub': ('dre', (618, 604), 120, 4.0, False), 'dre_tired': ('dre', (544, 294), 175, -11.8, False), 'lou_mop': ('lou', (474, 467), 112, -6.0, False),
 }
@@ -76,7 +84,7 @@ for name, (who, mc, mw, ang, mirror) in POSES.items():
     fmask = Image.fromarray((face * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5))
     s = mw / SRC_W
     for v, k in VIS.items():
-        p, (cx, cy) = patch(who, k)
+        p, (cx, cy) = patch(who, ORDER[who][k] if who in ORDER else k)
         p[:, :, :3] = np.clip(p[:, :, :3] + (pskin - sheet_skin) * (p[:, :, :3].mean(2, keepdims=True) > 60), 0, 255)
         im = Image.fromarray(p.astype(np.uint8), 'RGBA')
         if mirror: im = im.transpose(Image.FLIP_LEFT_RIGHT); cx = im.width - cx
