@@ -24,7 +24,7 @@ if space.startswith('epg900'):
     res = c.predict(handle_file(ref), {'video': handle_file(drv)}, 'wan2.2-animate-move', 'wan-pro', api_name='/predict')
     print('status:', res[1]); vid = res[0]['video'] if isinstance(res[0], dict) else res[0]
 else:
-    res = c.predict(handle_file(ref), {'video': handle_file(drv)},
+    res = c.predict(handle_file(ref), handle_file(drv),
                     extra or 'A 2D cartoon character in a comic illustration style, thick black outlines, flat colours. Same exact background',
                     'Same exact natural pose and smooth motion and movements',
                     'blurry, distorted, morphed limbs, extra fingers, text, realistic photo, 3d render, deformation, flickering, artifacts, low quality, jerky motion, ghosting',
