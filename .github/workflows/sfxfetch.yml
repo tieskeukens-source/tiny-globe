@@ -1,0 +1,19 @@
+name: sfxfetch
+on:
+  workflow_dispatch:
+    inputs:
+      packs: {description: "kenney pack slugs", default: "rpg-audio impact-sounds interface-sounds"}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python tools/anim/fetch_kenney.py /tmp/sfx ${{ inputs.packs }}
+      - run: |
+          git config user.name sfx-bot; git config user.email sfx@bot
+          git checkout --orphan sfx-lib && git rm -rq --cached . && git clean -fdq
+          mkdir -p assets/sfx && cp -r /tmp/sfx/* assets/sfx/
+          git add -f assets/sfx && git commit -qm "CC0 sfx (Kenney)" && git push -f origin sfx-lib
