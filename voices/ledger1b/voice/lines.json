@@ -1,0 +1,719 @@
+{
+ "total": 40.48,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "By sunrise, twenty years of peace were over.",
+   "start": 0.9,
+   "dur": 2.8,
+   "words": [
+    [
+     0.9,
+     1.2,
+     "By"
+    ],
+    [
+     1.2,
+     1.66,
+     "sunrise,"
+    ],
+    [
+     2.12,
+     2.3,
+     "twenty"
+    ],
+    [
+     2.3,
+     2.66,
+     "years"
+    ],
+    [
+     2.66,
+     2.84,
+     "of"
+    ],
+    [
+     2.84,
+     3.06,
+     "peace"
+    ],
+    [
+     3.06,
+     3.3,
+     "were"
+    ],
+    [
+     3.3,
+     3.6,
+     "over."
+    ]
+   ],
+   "heard": "By sunrise, twenty years of peace were over."
+  },
+  {
+   "i": 1,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Twelve hours earlier.",
+   "start": 3.76,
+   "dur": 1.28,
+   "words": [
+    [
+     3.76,
+     4.16,
+     "12"
+    ],
+    [
+     4.16,
+     4.48,
+     "hours"
+    ],
+    [
+     4.48,
+     4.88,
+     "earlier."
+    ]
+   ],
+   "heard": "12 hours earlier."
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Southside. Home of the chicken shop crew.",
+   "start": 5.1,
+   "dur": 2.64,
+   "words": [
+    [
+     5.54,
+     5.98,
+     "Southside,"
+    ],
+    [
+     6.38,
+     6.4,
+     "home"
+    ],
+    [
+     6.4,
+     6.58,
+     "of"
+    ],
+    [
+     6.58,
+     6.68,
+     "the"
+    ],
+    [
+     6.68,
+     6.9,
+     "chicken"
+    ],
+    [
+     6.9,
+     7.22,
+     "shop"
+    ],
+    [
+     7.22,
+     7.58,
+     "crew."
+    ]
+   ],
+   "heard": "Southside, home of the chicken shop crew."
+  },
+  {
+   "i": 3,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Who's got the last wing, fam?",
+   "start": 7.8,
+   "dur": 1.84,
+   "words": [
+    [
+     7.8,
+     8.24,
+     "Who's"
+    ],
+    [
+     8.24,
+     8.38,
+     "got"
+    ],
+    [
+     8.38,
+     8.52,
+     "the"
+    ],
+    [
+     8.52,
+     8.74,
+     "last"
+    ],
+    [
+     8.74,
+     9.1,
+     "wing,"
+    ],
+    [
+     9.36,
+     9.4,
+     "fam?"
+    ]
+   ],
+   "heard": "Who's got the last wing, fam?"
+  },
+  {
+   "i": 4,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Smile, bruv. You're on camera.",
+   "start": 9.7,
+   "dur": 2.0,
+   "words": [
+    [
+     9.7,
+     10.32,
+     "Smile"
+    ],
+    [
+     10.32,
+     10.72,
+     "bruv"
+    ],
+    [
+     10.72,
+     10.88,
+     "you're"
+    ],
+    [
+     10.88,
+     11.0,
+     "on"
+    ],
+    [
+     11.0,
+     11.36,
+     "camera"
+    ]
+   ],
+   "heard": "Smile bruv you're on camera"
+  },
+  {
+   "i": 5,
+   "who": "mum",
+   "chapter": 0,
+   "text": "Dinner's ready, my darlings!",
+   "start": 11.76,
+   "dur": 2.08,
+   "words": [
+    [
+     11.76,
+     12.12,
+     "Dinner's"
+    ],
+    [
+     12.12,
+     12.4,
+     "ready,"
+    ],
+    [
+     12.76,
+     12.92,
+     "my"
+    ],
+    [
+     12.92,
+     13.5,
+     "darlings."
+    ]
+   ],
+   "heard": "Dinner's ready, my darlings."
+  },
+  {
+   "i": 6,
+   "who": "narr",
+   "chapter": 0,
+   "text": "And then there's Tower Block.",
+   "start": 13.9,
+   "dur": 1.76,
+   "words": [
+    [
+     13.9,
+     14.22,
+     "And"
+    ],
+    [
+     14.22,
+     14.4,
+     "then"
+    ],
+    [
+     14.4,
+     14.76,
+     "there's"
+    ],
+    [
+     14.76,
+     14.92,
+     "Tower"
+    ],
+    [
+     14.92,
+     15.26,
+     "Block."
+    ]
+   ],
+   "heard": "And then there's Tower Block."
+  },
+  {
+   "i": 7,
+   "who": "vex",
+   "chapter": 0,
+   "text": "Southside's loud today.",
+   "start": 15.72,
+   "dur": 1.52,
+   "words": [
+    [
+     15.72,
+     16.08,
+     "South"
+    ],
+    [
+     16.08,
+     16.46,
+     "side's"
+    ],
+    [
+     16.46,
+     16.64,
+     "loud"
+    ],
+    [
+     16.64,
+     17.06,
+     "today."
+    ]
+   ],
+   "heard": "South side's loud today."
+  },
+  {
+   "i": 8,
+   "who": "kane",
+   "chapter": 0,
+   "text": "Let them talk.",
+   "start": 17.3,
+   "dur": 0.8,
+   "words": [
+    [
+     17.3,
+     17.54,
+     "Let"
+    ],
+    [
+     17.54,
+     17.72,
+     "them"
+    ],
+    [
+     17.72,
+     17.98,
+     "talk."
+    ]
+   ],
+   "heard": "Let them talk."
+  },
+  {
+   "i": 9,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Two blocks. One rule. Nobody touches the Ledger.",
+   "start": 18.16,
+   "dur": 3.36,
+   "words": [
+    [
+     18.16,
+     18.52,
+     "Two"
+    ],
+    [
+     18.52,
+     18.88,
+     "blocks,"
+    ],
+    [
+     19.22,
+     19.46,
+     "one"
+    ],
+    [
+     19.46,
+     19.82,
+     "rule,"
+    ],
+    [
+     20.16,
+     20.4,
+     "nobody"
+    ],
+    [
+     20.4,
+     20.82,
+     "touches"
+    ],
+    [
+     20.82,
+     21.04,
+     "the"
+    ],
+    [
+     21.04,
+     21.28,
+     "ledger."
+    ]
+   ],
+   "heard": "Two blocks, one rule, nobody touches the ledger."
+  },
+  {
+   "i": 10,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Every debt. Every secret. Every street.",
+   "start": 21.58,
+   "dur": 2.96,
+   "words": [
+    [
+     21.58,
+     22.0,
+     "Every"
+    ],
+    [
+     22.0,
+     22.32,
+     "debt,"
+    ],
+    [
+     22.88,
+     22.94,
+     "every"
+    ],
+    [
+     22.94,
+     23.38,
+     "secret,"
+    ],
+    [
+     23.78,
+     23.96,
+     "every"
+    ],
+    [
+     23.96,
+     24.38,
+     "street."
+    ]
+   ],
+   "heard": "Every debt, every secret, every street."
+  },
+  {
+   "i": 11,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Boss Man kept it locked. Always.",
+   "start": 24.6,
+   "dur": 2.4,
+   "words": [
+    [
+     24.6,
+     25.24,
+     "Bossman"
+    ],
+    [
+     25.24,
+     25.48,
+     "kept"
+    ],
+    [
+     25.48,
+     25.7,
+     "it"
+    ],
+    [
+     25.7,
+     26.02,
+     "locked,"
+    ],
+    [
+     26.4,
+     26.72,
+     "always."
+    ]
+   ],
+   "heard": "Bossman kept it locked, always."
+  },
+  {
+   "i": 12,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Until tonight.",
+   "start": 27.06,
+   "dur": 1.12,
+   "words": [
+    [
+     27.06,
+     27.46,
+     "Until"
+    ],
+    [
+     27.46,
+     27.88,
+     "tonight."
+    ]
+   ],
+   "heard": "Until tonight."
+  },
+  {
+   "i": 13,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Boss Man? ...Where is he?",
+   "start": 28.24,
+   "dur": 1.84,
+   "words": [
+    [
+     28.72,
+     29.06,
+     "Bossman,"
+    ],
+    [
+     29.44,
+     29.56,
+     "where"
+    ],
+    [
+     29.56,
+     29.72,
+     "is"
+    ],
+    [
+     29.72,
+     29.88,
+     "he?"
+    ]
+   ],
+   "heard": "Bossman, where is he?"
+  },
+  {
+   "i": 14,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Kane took it! It was Kane!",
+   "start": 30.14,
+   "dur": 1.92,
+   "words": [
+    [
+     30.14,
+     30.56,
+     "Kane"
+    ],
+    [
+     30.56,
+     30.8,
+     "took"
+    ],
+    [
+     30.8,
+     31.1,
+     "it."
+    ],
+    [
+     31.38,
+     31.44,
+     "It"
+    ],
+    [
+     31.44,
+     31.58,
+     "was"
+    ],
+    [
+     31.58,
+     31.82,
+     "Kane."
+    ]
+   ],
+   "heard": "Kane took it. It was Kane."
+  },
+  {
+   "i": 15,
+   "who": "narr",
+   "chapter": 0,
+   "text": "The only witness was a phone.",
+   "start": 32.12,
+   "dur": 1.84,
+   "words": [
+    [
+     32.12,
+     32.38,
+     "The"
+    ],
+    [
+     32.38,
+     32.68,
+     "only"
+    ],
+    [
+     32.68,
+     33.02,
+     "witness"
+    ],
+    [
+     33.02,
+     33.26,
+     "was"
+    ],
+    [
+     33.26,
+     33.4,
+     "a"
+    ],
+    [
+     33.4,
+     33.66,
+     "phone."
+    ]
+   ],
+   "heard": "The only witness was a phone."
+  },
+  {
+   "i": 16,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Up on the roof, Kane was already awake.",
+   "start": 34.02,
+   "dur": 2.64,
+   "words": [
+    [
+     34.02,
+     34.3,
+     "Up"
+    ],
+    [
+     34.3,
+     34.44,
+     "on"
+    ],
+    [
+     34.44,
+     34.56,
+     "the"
+    ],
+    [
+     34.56,
+     34.84,
+     "roof,"
+    ],
+    [
+     35.3,
+     35.32,
+     "Kane"
+    ],
+    [
+     35.32,
+     35.56,
+     "was"
+    ],
+    [
+     35.56,
+     35.94,
+     "already"
+    ],
+    [
+     35.94,
+     36.34,
+     "awake."
+    ]
+   ],
+   "heard": "Up on the roof, Kane was already awake."
+  },
+  {
+   "i": 17,
+   "who": "kane",
+   "chapter": 0,
+   "text": "They think I took it.",
+   "start": 36.72,
+   "dur": 1.2,
+   "words": [
+    [
+     36.72,
+     36.96,
+     "They"
+    ],
+    [
+     36.96,
+     37.16,
+     "think"
+    ],
+    [
+     37.16,
+     37.38,
+     "I"
+    ],
+    [
+     37.38,
+     37.56,
+     "took"
+    ],
+    [
+     37.56,
+     37.8,
+     "it."
+    ]
+   ],
+   "heard": "They think I took it."
+  },
+  {
+   "i": 18,
+   "who": "narr",
+   "chapter": 0,
+   "text": "But somebody else already had it.",
+   "start": 37.98,
+   "dur": 1.84,
+   "words": [
+    [
+     37.98,
+     38.24,
+     "But"
+    ],
+    [
+     38.24,
+     38.56,
+     "somebody"
+    ],
+    [
+     38.56,
+     38.84,
+     "else"
+    ],
+    [
+     38.84,
+     39.14,
+     "already"
+    ],
+    [
+     39.14,
+     39.44,
+     "had"
+    ],
+    [
+     39.44,
+     39.62,
+     "it."
+    ]
+   ],
+   "heard": "But somebody else already had it."
+  }
+ ]
+}
