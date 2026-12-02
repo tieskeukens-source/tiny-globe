@@ -20,5 +20,10 @@
   "ref": "voices/common/crew/kane_uk.wav",
   "edge": "en-GB-ThomasNeural",
   "text": "I don't start trouble, you understand. But when trouble finds my door, I make sure it knows exactly who answers."
+ },
+ "vex": {
+  "ref": "voices/common/crew/vex_uk.wav",
+  "edge": "en-GB-OliverNeural",
+  "text": "Don't worry about them, yeah. Loud mouths never last long around here, trust me. We watch, we wait, we collect."
  }
 }
