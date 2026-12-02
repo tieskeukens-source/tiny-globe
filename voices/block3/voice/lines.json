@@ -1,0 +1,378 @@
+{
+ "total": 21.3,
+ "lines": [
+  {
+   "i": 0,
+   "who": "lou",
+   "chapter": 0,
+   "text": "One chip?!",
+   "start": 0.9,
+   "dur": 0.96,
+   "words": [
+    [
+     0.9,
+     1.28,
+     "ONE"
+    ],
+    [
+     1.28,
+     1.7,
+     "CHIP!"
+    ]
+   ],
+   "heard": "ONE CHIP!"
+  },
+  {
+   "i": 1,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Yeah. Just one.",
+   "start": 1.92,
+   "dur": 1.28,
+   "words": [
+    [
+     1.92,
+     2.24,
+     "Yeah,"
+    ],
+    [
+     2.56,
+     2.68,
+     "just"
+    ],
+    [
+     2.68,
+     3.0,
+     "one."
+    ]
+   ],
+   "heard": "Yeah, just one."
+  },
+  {
+   "i": 2,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 3.26,
+   "dur": 0.7,
+   "words": []
+  },
+  {
+   "i": 3,
+   "who": "lou",
+   "chapter": 0,
+   "text": "That is not one!",
+   "start": 4.06,
+   "dur": 1.12,
+   "words": [
+    [
+     4.06,
+     4.3,
+     "That"
+    ],
+    [
+     4.3,
+     4.44,
+     "is"
+    ],
+    [
+     4.44,
+     4.72,
+     "not"
+    ],
+    [
+     4.72,
+     5.02,
+     "one."
+    ]
+   ],
+   "heard": "That is not one."
+  },
+  {
+   "i": 4,
+   "who": "fast",
+   "chapter": 0,
+   "text": "I've got big hands.",
+   "start": 5.24,
+   "dur": 1.6,
+   "words": [
+    [
+     5.24,
+     5.64,
+     "I've"
+    ],
+    [
+     5.64,
+     5.76,
+     "got"
+    ],
+    [
+     5.76,
+     6.08,
+     "big"
+    ],
+    [
+     6.08,
+     6.56,
+     "hands!"
+    ]
+   ],
+   "heard": "I've got big hands!"
+  },
+  {
+   "i": 5,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Bruv, that's half the box.",
+   "start": 6.9,
+   "dur": 1.76,
+   "words": [
+    [
+     6.9,
+     7.42,
+     "Bruv,"
+    ],
+    [
+     7.48,
+     7.7,
+     "that's"
+    ],
+    [
+     7.7,
+     7.84,
+     "half"
+    ],
+    [
+     7.84,
+     8.02,
+     "the"
+    ],
+    [
+     8.02,
+     8.34,
+     "box."
+    ]
+   ],
+   "heard": "Bruv, that's half the box."
+  },
+  {
+   "i": 6,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Relax. I'll pay you back.",
+   "start": 8.72,
+   "dur": 1.44,
+   "words": [
+    [
+     8.72,
+     9.14,
+     "Relax,"
+    ],
+    [
+     9.4,
+     9.52,
+     "I'll"
+    ],
+    [
+     9.52,
+     9.66,
+     "pay"
+    ],
+    [
+     9.66,
+     9.78,
+     "you"
+    ],
+    [
+     9.78,
+     10.02,
+     "back."
+    ]
+   ],
+   "heard": "Relax, I'll pay you back."
+  },
+  {
+   "i": 7,
+   "who": "lou",
+   "chapter": 0,
+   "text": "With what? Your card's declined.",
+   "start": 10.22,
+   "dur": 2.4,
+   "words": [
+    [
+     10.22,
+     10.38,
+     "With"
+    ],
+    [
+     10.38,
+     10.7,
+     "what?"
+    ],
+    [
+     11.48,
+     11.6,
+     "Your"
+    ],
+    [
+     11.6,
+     11.9,
+     "cards"
+    ],
+    [
+     11.9,
+     12.32,
+     "declined."
+    ]
+   ],
+   "heard": "With what? Your cards declined."
+  },
+  {
+   "i": 8,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 12.68,
+   "dur": 1.0,
+   "words": []
+  },
+  {
+   "i": 9,
+   "who": "fast",
+   "chapter": 0,
+   "text": "That was one time.",
+   "start": 13.78,
+   "dur": 0.96,
+   "words": [
+    [
+     13.78,
+     13.96,
+     "That"
+    ],
+    [
+     13.96,
+     14.08,
+     "was"
+    ],
+    [
+     14.08,
+     14.26,
+     "one"
+    ],
+    [
+     14.26,
+     14.54,
+     "time."
+    ]
+   ],
+   "heard": "That was one time."
+  },
+  {
+   "i": 10,
+   "who": "dre",
+   "chapter": 0,
+   "text": "It was twice.",
+   "start": 14.8,
+   "dur": 1.84,
+   "words": [
+    [
+     14.8,
+     15.74,
+     "It"
+    ],
+    [
+     15.74,
+     15.88,
+     "was"
+    ],
+    [
+     15.88,
+     16.2,
+     "twice."
+    ]
+   ],
+   "heard": "It was twice."
+  },
+  {
+   "i": 11,
+   "who": "boss",
+   "chapter": 0,
+   "text": "It was three times.",
+   "start": 16.7,
+   "dur": 1.6,
+   "words": [
+    [
+     16.7,
+     16.88,
+     "It"
+    ],
+    [
+     16.88,
+     17.02,
+     "was"
+    ],
+    [
+     17.02,
+     17.32,
+     "three"
+    ],
+    [
+     17.32,
+     17.72,
+     "times."
+    ]
+   ],
+   "heard": "It was three times."
+  },
+  {
+   "i": 12,
+   "who": "sfx",
+   "chapter": 0,
+   "text": "(sfx)",
+   "start": 18.36,
+   "dur": 0.9,
+   "words": []
+  },
+  {
+   "i": 13,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Can I get one more chip?",
+   "start": 19.36,
+   "dur": 1.28,
+   "words": [
+    [
+     19.36,
+     19.52,
+     "Can"
+    ],
+    [
+     19.52,
+     19.64,
+     "I"
+    ],
+    [
+     19.64,
+     19.78,
+     "get"
+    ],
+    [
+     19.78,
+     20.0,
+     "one"
+    ],
+    [
+     20.0,
+     20.18,
+     "more"
+    ],
+    [
+     20.18,
+     20.42,
+     "chip?"
+    ]
+   ],
+   "heard": "Can I get one more chip?"
+  }
+ ]
+}

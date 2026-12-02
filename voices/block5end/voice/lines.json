@@ -1,0 +1,149 @@
+{
+ "total": 9.26,
+ "lines": [
+  {
+   "i": 0,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Too late, bruv. Posted.",
+   "start": 0.9,
+   "dur": 1.76,
+   "words": [
+    [
+     0.9,
+     1.12,
+     "Too"
+    ],
+    [
+     1.12,
+     1.38,
+     "late,"
+    ],
+    [
+     1.64,
+     1.92,
+     "bruv."
+    ],
+    [
+     2.1,
+     2.24,
+     "Post"
+    ],
+    [
+     2.24,
+     2.52,
+     "it."
+    ]
+   ],
+   "heard": "Too late, bruv. Post it."
+  },
+  {
+   "i": 1,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Oi! You dropped your Nkies!",
+   "start": 2.72,
+   "dur": 2.32,
+   "words": [
+    [
+     2.72,
+     3.32,
+     "Oi!"
+    ],
+    [
+     3.7,
+     3.92,
+     "You"
+    ],
+    [
+     3.92,
+     4.14,
+     "dropped"
+    ],
+    [
+     4.14,
+     4.32,
+     "your"
+    ],
+    [
+     4.32,
+     4.44,
+     "own"
+    ],
+    [
+     4.44,
+     4.76,
+     "keys!"
+    ]
+   ],
+   "heard": "Oi! You dropped your own keys!"
+  },
+  {
+   "i": 2,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Ha ha ha ha ha!",
+   "start": 5.1,
+   "dur": 1.2,
+   "words": [
+    [
+     5.1,
+     5.38,
+     "Ha"
+    ],
+    [
+     5.38,
+     5.66,
+     "ha"
+    ],
+    [
+     5.66,
+     5.82,
+     "ha"
+    ],
+    [
+     5.82,
+     5.96,
+     "ha"
+    ],
+    [
+     5.96,
+     6.28,
+     "ha!"
+    ]
+   ],
+   "heard": "Ha ha ha ha ha!"
+  },
+  {
+   "i": 3,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Ha ha! Allow it.",
+   "start": 6.36,
+   "dur": 2.24,
+   "words": [
+    [
+     6.36,
+     6.8,
+     "Ha"
+    ],
+    [
+     6.8,
+     7.16,
+     "ha."
+    ],
+    [
+     7.74,
+     8.1,
+     "Allow"
+    ],
+    [
+     8.1,
+     8.34,
+     "it."
+    ]
+   ],
+   "heard": "Ha ha. Allow it."
+  }
+ ]
+}
