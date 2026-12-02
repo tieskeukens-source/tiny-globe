@@ -22,7 +22,32 @@ if not os.path.exists(f'{CU}/main.py'):
         req = f'{CU}/custom_nodes/{n}/requirements.txt'
         if os.path.exists(req): subprocess.run(f'pip install -q -r {req}', shell=True)
     sh('pip install -q gguf accelerate "huggingface_hub[hf_transfer]"')
-sh('pip install -q "transformers==4.56.2" 2>&1 | tail -1; python -c "import transformers;print(transformers.__version__)"')
+# transformers 5 no longer fills encoder hidden_states -> collect them per layer ourselves
+WV = f'{CU}/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2.py'
+src = open(WV).read()
+if 'BLOCK_PATCH' not in src:
+    old = """        encoder_outputs = self.encoder(
+            hidden_states,
+            attention_mask=attention_mask,
+            output_attentions=output_attentions,
+            output_hidden_states=output_hidden_states,
+            return_dict=return_dict,
+        )
+"""
+    new = """        # BLOCK_PATCH: manual encoder pass that always returns every layer's hidden state
+        enc = self.encoder
+        hs = hidden_states + enc.pos_conv_embed(hidden_states)
+        hs = enc.layer_norm(hs); hs = enc.dropout(hs)
+        allh = [hs]
+        for layer in enc.layers:
+            o = layer(hs)
+            hs = o[0] if isinstance(o, (tuple, list)) else o
+            allh.append(hs)
+        class _E(tuple): pass
+        encoder_outputs = _E((hs,)); encoder_outputs.hidden_states = tuple(allh); encoder_outputs.attentions = None
+"""
+    assert old in src, 'wav2vec2 patch anchor not found'
+    open(WV, 'w').write(src.replace(old, new)); log('patched wav2vec2.py')
 sh(f'df -h {ROOT} | tail -1; nvidia-smi --query-gpu=name,memory.total --format=csv')
 
 # ---------- 2. models ----------
