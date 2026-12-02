@@ -1,0 +1,180 @@
+{
+ "total": 42.19,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s01",
+   "img": "s01_safe.png",
+   "start": 0,
+   "dur": 4.18,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.22,
+   "fx": 0.5,
+   "fy": 0.62,
+   "flicker": 1
+  },
+  {
+   "id": "s02",
+   "img": "",
+   "start": 4.18,
+   "dur": 2.2,
+   "title": 1
+  },
+  {
+   "id": "s03",
+   "img": "s03_street.png",
+   "start": 6.38,
+   "dur": 3.92,
+   "move": "panUp",
+   "z0": 1.15,
+   "z1": 1.15,
+   "fx": 0.5,
+   "fy": 0.5,
+   "rain": 1
+  },
+  {
+   "id": "s04",
+   "img": "s04_shop.png",
+   "start": 10.3,
+   "dur": 4.26,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.2,
+   "fx": 0.5,
+   "fy": 0.52
+  },
+  {
+   "id": "s05",
+   "img": "s05_dre.png",
+   "start": 14.56,
+   "dur": 3.28,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.14,
+   "fx": 0.5,
+   "fy": 0.35,
+   "talk": 1
+  },
+  {
+   "id": "s06",
+   "img": "s06_lou.png",
+   "start": 17.84,
+   "dur": 3.11,
+   "move": "punch",
+   "z0": 1.12,
+   "z1": 1.0,
+   "fx": 0.5,
+   "fy": 0.35,
+   "talk": 1
+  },
+  {
+   "id": "s07",
+   "img": "s07_phone.png",
+   "start": 20.95,
+   "dur": 3.6,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.35,
+   "fx": 0.4,
+   "fy": 0.42,
+   "glitch": 1
+  },
+  {
+   "id": "s08",
+   "img": "s08_kane_roof.png",
+   "start": 24.55,
+   "dur": 3.78,
+   "move": "tiltDown",
+   "z0": 1.25,
+   "z1": 1.05,
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "id": "s09",
+   "img": "s09_kane_close.png",
+   "start": 28.33,
+   "dur": 3.32,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.15,
+   "fx": 0.5,
+   "fy": 0.35,
+   "talk": 1
+  },
+  {
+   "id": "s10",
+   "img": "s10_standoff.png",
+   "start": 31.65,
+   "dur": 6.34,
+   "move": "pull",
+   "z0": 1.3,
+   "z1": 1.0,
+   "fx": 0.5,
+   "fy": 0.7
+  },
+  {
+   "id": "s11",
+   "img": "s11_note.png",
+   "start": 37.99,
+   "dur": 4.2,
+   "move": "push",
+   "z0": 1.0,
+   "z1": 1.18,
+   "fx": 0.5,
+   "fy": 0.4,
+   "note": 1
+  }
+ ],
+ "subs": [
+  {
+   "t": 0.45,
+   "d": 3.43,
+   "s": "narr",
+   "x": "Every kingdom has one thing it cannot afford to lose."
+  },
+  {
+   "t": 6.68,
+   "d": 3.27,
+   "s": "narr",
+   "x": "Two blocks. Twenty years. One quiet rule."
+  },
+  {
+   "t": 10.6,
+   "d": 3.51,
+   "s": "narr",
+   "x": "Boss Man kept the Ledger. Every debt. Every secret."
+  },
+  {
+   "t": 15.46,
+   "d": 1.43,
+   "s": "c",
+   "x": "...Where is he?"
+  },
+  {
+   "t": 17.99,
+   "d": 1.91,
+   "s": "c",
+   "x": "It was Kane. It was Kane!"
+  },
+  {
+   "t": 24.95,
+   "d": 3.03,
+   "s": "narr",
+   "x": "Across the street, someone else was already awake."
+  },
+  {
+   "t": 29.23,
+   "d": 1.27,
+   "s": "c",
+   "x": "They think I took it."
+  },
+  {
+   "t": 32.35,
+   "d": 2.79,
+   "s": "narr",
+   "x": "By morning, twenty years of peace were over."
+  }
+ ]
+}

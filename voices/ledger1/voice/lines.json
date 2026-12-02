@@ -1,0 +1,373 @@
+{
+ "total": 21.74,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Every kingdom has one thing it cannot afford to lose.",
+   "start": 0.9,
+   "dur": 3.12,
+   "words": [
+    [
+     0.9,
+     1.28,
+     "Every"
+    ],
+    [
+     1.28,
+     1.54,
+     "kingdom"
+    ],
+    [
+     1.54,
+     1.84,
+     "has"
+    ],
+    [
+     1.84,
+     2.12,
+     "one"
+    ],
+    [
+     2.12,
+     2.34,
+     "thing"
+    ],
+    [
+     2.34,
+     2.52,
+     "it"
+    ],
+    [
+     2.52,
+     2.8,
+     "cannot"
+    ],
+    [
+     2.8,
+     3.18,
+     "afford"
+    ],
+    [
+     3.18,
+     3.44,
+     "to"
+    ],
+    [
+     3.44,
+     3.72,
+     "lose."
+    ]
+   ],
+   "heard": "Every kingdom has one thing it cannot afford to lose."
+  },
+  {
+   "i": 1,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Two blocks. Twenty years. One quiet rule.",
+   "start": 4.08,
+   "dur": 3.12,
+   "words": [
+    [
+     4.08,
+     4.4,
+     "2"
+    ],
+    [
+     4.4,
+     4.74,
+     "blocks,"
+    ],
+    [
+     5.1,
+     5.48,
+     "20"
+    ],
+    [
+     5.48,
+     5.86,
+     "years,"
+    ],
+    [
+     6.16,
+     6.38,
+     "1"
+    ],
+    [
+     6.38,
+     6.7,
+     "quiet"
+    ],
+    [
+     6.7,
+     7.04,
+     "rule"
+    ]
+   ],
+   "heard": "2 blocks, 20 years, 1 quiet rule"
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Boss Man kept the Ledger. Every debt. Every secret.",
+   "start": 7.26,
+   "dur": 3.84,
+   "words": [
+    [
+     7.26,
+     7.62,
+     "Boss"
+    ],
+    [
+     7.62,
+     7.96,
+     "man"
+    ],
+    [
+     7.96,
+     8.22,
+     "kept"
+    ],
+    [
+     8.22,
+     8.42,
+     "the"
+    ],
+    [
+     8.42,
+     8.74,
+     "ledger."
+    ],
+    [
+     9.42,
+     9.68,
+     "Every"
+    ],
+    [
+     9.68,
+     9.98,
+     "debt,"
+    ],
+    [
+     10.3,
+     10.48,
+     "every"
+    ],
+    [
+     10.48,
+     10.84,
+     "secret."
+    ]
+   ],
+   "heard": "Boss man kept the ledger. Every debt, every secret."
+  },
+  {
+   "i": 3,
+   "who": "dre",
+   "chapter": 0,
+   "text": "...Where is he?",
+   "start": 11.16,
+   "dur": 0.88,
+   "words": [
+    [
+     11.16,
+     11.52,
+     "Where"
+    ],
+    [
+     11.52,
+     11.7,
+     "is"
+    ],
+    [
+     11.7,
+     11.86,
+     "he?"
+    ]
+   ],
+   "heard": "Where is he?"
+  },
+  {
+   "i": 4,
+   "who": "lou",
+   "chapter": 0,
+   "text": "It was Kane. It was Kane!",
+   "start": 12.1,
+   "dur": 2.08,
+   "words": [
+    [
+     12.1,
+     12.4,
+     "It"
+    ],
+    [
+     12.4,
+     12.5,
+     "was"
+    ],
+    [
+     12.5,
+     12.98,
+     "Caine."
+    ],
+    [
+     13.3,
+     13.38,
+     "It"
+    ],
+    [
+     13.38,
+     13.54,
+     "was"
+    ],
+    [
+     13.54,
+     14.02,
+     "Caine."
+    ]
+   ],
+   "heard": "It was Caine. It was Caine."
+  },
+  {
+   "i": 5,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Across the street, someone else was already awake.",
+   "start": 14.24,
+   "dur": 2.96,
+   "words": [
+    [
+     14.24,
+     14.64,
+     "Across"
+    ],
+    [
+     14.64,
+     14.84,
+     "the"
+    ],
+    [
+     14.84,
+     15.16,
+     "street,"
+    ],
+    [
+     15.5,
+     15.7,
+     "someone"
+    ],
+    [
+     15.7,
+     15.92,
+     "else"
+    ],
+    [
+     15.92,
+     16.1,
+     "was"
+    ],
+    [
+     16.1,
+     16.46,
+     "already"
+    ],
+    [
+     16.46,
+     16.86,
+     "awake."
+    ]
+   ],
+   "heard": "Across the street, someone else was already awake."
+  },
+  {
+   "i": 6,
+   "who": "kane",
+   "chapter": 0,
+   "text": "They think I took it.",
+   "start": 17.26,
+   "dur": 1.12,
+   "words": [
+    [
+     17.26,
+     17.5,
+     "They"
+    ],
+    [
+     17.5,
+     17.7,
+     "think"
+    ],
+    [
+     17.7,
+     17.88,
+     "I"
+    ],
+    [
+     17.88,
+     18.04,
+     "took"
+    ],
+    [
+     18.04,
+     18.26,
+     "it."
+    ]
+   ],
+   "heard": "They think I took it."
+  },
+  {
+   "i": 7,
+   "who": "narr",
+   "chapter": 0,
+   "text": "By morning, twenty years of peace were over.",
+   "start": 18.44,
+   "dur": 2.64,
+   "words": [
+    [
+     18.44,
+     18.72,
+     "By"
+    ],
+    [
+     18.72,
+     19.1,
+     "morning,"
+    ],
+    [
+     19.4,
+     19.6,
+     "twenty"
+    ],
+    [
+     19.6,
+     19.9,
+     "years"
+    ],
+    [
+     19.9,
+     20.06,
+     "of"
+    ],
+    [
+     20.06,
+     20.28,
+     "peace"
+    ],
+    [
+     20.28,
+     20.5,
+     "were"
+    ],
+    [
+     20.5,
+     20.8,
+     "over."
+    ]
+   ],
+   "heard": "By morning, twenty years of peace were over."
+  }
+ ]
+}
