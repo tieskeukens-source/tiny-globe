@@ -75,7 +75,7 @@ G = {
  '129': ('WanVideoVAELoader', {'model_name': 'Wan2_1_VAE_bf16.safetensors', 'precision': 'fp32'}),
  '241': ('WanVideoTextEncodeCached', {'model_name': 'umt5-xxl-enc-bf16.safetensors', 'precision': 'bf16', 'positive_prompt': PROMPT,
          'negative_prompt': 'blurred, deformed, extra fingers, bad teeth, distorted mouth, realistic, 3d render, subtitles, text, static',
-         'quantization': 'disabled', 'use_disk_cache': False, 'device': 'cpu'}),
+         'quantization': 'disabled', 'use_disk_cache': False, 'device': 'gpu'}),
  '238': ('CLIPVisionLoader', {'clip_name': 'clip_vision_h.safetensors'}),
  '125': ('LoadAudio', {'audio': 'audio.wav'}),
  '137': ('Wav2VecModelLoader', {'model': 'wav2vec2-chinese-base_fp16.safetensors', 'base_precision': 'fp16', 'load_device': 'main_device'}),
