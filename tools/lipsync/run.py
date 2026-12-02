@@ -93,7 +93,7 @@ W, H = int(os.environ.get('W', 480)), int(os.environ.get('H', 848))
 PROMPT = os.environ.get('PROMPT', 'A 2D cartoon character talks, lips moving in sync with the speech, same drawing style.')
 G = {
  '120': ('MultiTalkModelLoader', {'model': 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf'}),
- '138': ('WanVideoLoraSelect', {'lora': 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0}),
+ '138': ('WanVideoLoraSelect', {'lora': 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0, 'low_mem_load': False, 'merge_loras': False}),
  '134': ('WanVideoBlockSwap', {'blocks_to_swap': 30}),
  '122': ('WanVideoModelLoader', {'model': 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'base_precision': 'fp16', 'quantization': 'disabled',
          'load_device': 'offload_device', 'attention_mode': 'sdpa', 'lora': ['138', 0], 'multitalk_model': ['120', 0], 'block_swap_args': ['134', 0]}),
