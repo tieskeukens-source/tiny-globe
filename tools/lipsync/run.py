@@ -60,7 +60,9 @@ def get(repo, f, sub, name=None):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     p = hf_hub_download(repo, f, local_dir=f'{ROOT}/hf')
     shutil.move(p, dst); log('got', dst, round(os.path.getsize(dst) / 1e9, 2), 'GB')
-get('city96/Wan2.1-I2V-14B-480P-gguf', 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'diffusion_models')
+QUANT = os.environ.get('QUANT', 'Q3_K_M')
+GG = f'wan2.1-i2v-14b-480p-{QUANT}.gguf'
+get('city96/Wan2.1-I2V-14B-480P-gguf', GG, 'diffusion_models')
 get('Kijai/WanVideo_comfy_GGUF', 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf', 'diffusion_models/InfiniteTalk')
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras/Lightx2v')
 get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
@@ -96,9 +98,9 @@ PROMPT = os.environ.get('PROMPT', 'A 2D cartoon character talks, lips moving in 
 G = {
  '120': ('MultiTalkModelLoader', {'model': 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf'}),
  '138': ('WanVideoLoraSelect', {'lora': 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0, 'low_mem_load': False, 'merge_loras': False}),
- '134': ('WanVideoBlockSwap', {'blocks_to_swap': 30, 'use_non_blocking': False}),
- '122': ('WanVideoModelLoader', {'model': 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'base_precision': 'fp16', 'quantization': 'disabled',
-         'load_device': 'offload_device', 'attention_mode': 'sdpa', 'lora': ['138', 0], 'multitalk_model': ['120', 0], 'block_swap_args': ['134', 0]}),
+ '134': ('WanVideoBlockSwap', {'blocks_to_swap': int(os.environ.get('SWAP', 10)), 'use_non_blocking': False}),
+ '122': ('WanVideoModelLoader', {'model': GG, 'base_precision': 'fp16', 'quantization': 'disabled',
+         'load_device': 'main_device', 'attention_mode': 'sdpa', 'lora': ['138', 0], 'multitalk_model': ['120', 0], 'block_swap_args': ['134', 0]}),
  '129': ('WanVideoVAELoader', {'model_name': 'Wan2_1_VAE_bf16.safetensors', 'precision': 'fp32'}),
  '241': ('WanVideoTextEncodeCached', {'model_name': 'umt5-xxl-enc-fp8_e4m3fn.safetensors', 'precision': 'bf16', 'positive_prompt': PROMPT,
          'negative_prompt': 'blurred, deformed, extra fingers, bad teeth, distorted mouth, realistic, 3d render, subtitles, text, static',
@@ -149,7 +151,10 @@ except urllib.error.HTTPError as e:
 pid = r['prompt_id']; t0 = time.time(); log('queued', pid)
 while True:
     time.sleep(15)
-    h = api(f'/history/{pid}')
+    try:
+        h = json.loads(urllib.request.urlopen(f'http://127.0.0.1:8188/history/{pid}', timeout=20).read())
+    except Exception:
+        h = {}
     if pid in h:
         st = h[pid].get('status', {})
         if st.get('status_str') == 'error':
