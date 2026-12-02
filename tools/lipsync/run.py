@@ -39,6 +39,7 @@ get('Kijai/WanVideo_comfy_GGUF', 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.ggu
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras/Lightx2v')
 get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
 get('Kijai/WanVideo_comfy', 'umt5-xxl-enc-bf16.safetensors', 'text_encoders')
+get('Kijai/wav2vec2_safetensors', 'wav2vec2-chinese-base_fp16.safetensors', 'wav2vec2')
 get('Comfy-Org/Wan_2.1_ComfyUI_repackaged', 'split_files/clip_vision/clip_vision_h.safetensors', 'clip_vision')
 
 # ---------- 3. inputs ----------
@@ -76,7 +77,7 @@ G = {
          'quantization': 'disabled', 'use_disk_cache': False, 'device': 'cpu'}),
  '238': ('CLIPVisionLoader', {'clip_name': 'clip_vision_h.safetensors'}),
  '125': ('LoadAudio', {'audio': 'audio.wav'}),
- '137': ('DownloadAndLoadWav2VecModel', {'model': 'TencentGameMate/chinese-wav2vec2-base', 'base_precision': 'fp16', 'load_device': 'main_device'}),
+ '137': ('Wav2VecModelLoader', {'model': 'wav2vec2-chinese-base_fp16.safetensors', 'base_precision': 'fp16', 'load_device': 'main_device'}),
  '228': ('VHS_LoadVideo', {'video': 'video.mp4', 'force_rate': 25, 'custom_width': 0, 'custom_height': 0, 'frame_load_cap': 0,
          'skip_first_frames': 0, 'select_every_nth': 1, 'format': 'Wan'}),
  '307': ('ImageResize+', {'width': W, 'height': H, 'interpolation': 'lanczos', 'method': 'stretch', 'condition': 'always', 'multiple_of': 16, 'image': ['228', 0]}),
