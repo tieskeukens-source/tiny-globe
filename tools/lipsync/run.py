@@ -80,10 +80,12 @@ for f in ['video.mp4', 'audio.wav']:
 srv = subprocess.Popen(f'cd {CU} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {ROOT}/comfy.log 2>&1', shell=True)
 api = lambda p, d=None: json.loads(urllib.request.urlopen(urllib.request.Request(
     'http://127.0.0.1:8188' + p, data=json.dumps(d).encode() if d else None,
-    headers={'Content-Type': 'application/json'})).read())
-for _ in range(240):
+    headers={'Content-Type': 'application/json'}), timeout=600).read())
+t_start = time.time()
+for i in range(900):
     try: api('/system_stats'); break
     except Exception: time.sleep(2)
+    if i % 30 == 0: log('starting ComfyUI', int(time.time() - t_start), 's |', open(f'{ROOT}/comfy.log').read()[-160:].replace('\n', ' '))
 else:
     print(open(f'{ROOT}/comfy.log').read()[-4000:]); sys.exit('ComfyUI did not start')
 info = api('/object_info')
