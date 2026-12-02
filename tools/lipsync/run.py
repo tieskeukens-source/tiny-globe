@@ -22,6 +22,7 @@ if not os.path.exists(f'{CU}/main.py'):
         req = f'{CU}/custom_nodes/{n}/requirements.txt'
         if os.path.exists(req): subprocess.run(f'pip install -q -r {req}', shell=True)
     sh('pip install -q gguf accelerate "huggingface_hub[hf_transfer]"')
+sh('pip install -q "transformers==4.56.2" 2>&1 | tail -1; python -c "import transformers;print(transformers.__version__)"')
 sh(f'df -h {ROOT} | tail -1; nvidia-smi --query-gpu=name,memory.total --format=csv')
 
 # ---------- 2. models ----------
