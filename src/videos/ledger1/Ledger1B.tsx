@@ -23,7 +23,7 @@ const Rain: React.FC<{f: number}> = ({f}) => (
 
 const Shot: React.FC<{s: any; f: number}> = ({s, f}) => {
   const n = Math.max(1, s.dur * LEDGER1B_FPS);
-  const p = s.move === 'punch' ? Math.min(1, f / 7) : ease(Math.min(1, f / n));
+  const p = s.move === 'punch' ? Math.min(1, f / 7) : s.move === 'crash' ? Math.pow(Math.min(1, f / Math.min(n, 14)), 2.2) : s.move === 'zoomout' ? 1 - Math.pow(1 - Math.min(1, f / n), 2.4) : ease(Math.min(1, f / n));
   const z = s.z0 + (s.z1 - s.z0) * p;
   const fx = s.fx + ((s.fx1 ?? s.fx) - s.fx) * p, fy = s.fy + ((s.fy1 ?? s.fy) - s.fy) * p;
   const hx = Math.sin(f * 0.11) * 4 + Math.sin(f * 0.37) * 2 + (s.shake ? (rnd(f) - 0.5) * 14 : 0);

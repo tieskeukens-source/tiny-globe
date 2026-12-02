@@ -1,1 +1,751 @@
-{"total":10,"fps":30,"shots":[],"subs":[]}
+{
+ "total": 53.42,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "l0_0",
+   "img": "s10_standoff.png",
+   "start": 0.0,
+   "dur": 1.312,
+   "fx": 0.5,
+   "fy": 0.62,
+   "z0": 2.0,
+   "z1": 1.0,
+   "move": "zoomout",
+   "fx1": 0.5,
+   "fy1": 0.62
+  },
+  {
+   "id": "l0_1",
+   "img": "s10_standoff.png",
+   "start": 1.312,
+   "dur": 1.009,
+   "fx": 0.72,
+   "fy": 0.5,
+   "z0": 1.5,
+   "z1": 1.7,
+   "move": "push",
+   "fx1": 0.72,
+   "fy1": 0.5
+  },
+  {
+   "id": "l0_2",
+   "img": "s10_standoff.png",
+   "start": 2.321,
+   "dur": 1.009,
+   "fx": 0.24,
+   "fy": 0.55,
+   "z0": 1.5,
+   "z1": 1.7,
+   "move": "push",
+   "fx1": 0.24,
+   "fy1": 0.55
+  },
+  {
+   "id": "title",
+   "img": "",
+   "start": 3.33,
+   "dur": 1.5,
+   "title": 1
+  },
+  {
+   "id": "l1_0",
+   "img": "s10_standoff.png",
+   "start": 4.83,
+   "dur": 1.81,
+   "fx": 0.5,
+   "fy": 0.55,
+   "z0": 1.0,
+   "z1": 1.35,
+   "rewind": 1,
+   "glitch": 1,
+   "shake": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.55
+  },
+  {
+   "id": "l2_0",
+   "img": "n01_southside.png",
+   "start": 6.64,
+   "dur": 1.495,
+   "fx": 0.78,
+   "fy": 0.42,
+   "z0": 2.3,
+   "z1": 1.0,
+   "rain": 1,
+   "tag": "SOUTHSIDE",
+   "move": "zoomout",
+   "fx1": 0.78,
+   "fy1": 0.42
+  },
+  {
+   "id": "l2_1",
+   "img": "n01_southside.png",
+   "start": 8.135,
+   "dur": 1.495,
+   "fx": 0.3,
+   "fy": 0.55,
+   "z0": 1.25,
+   "z1": 1.4,
+   "fx1": 0.55,
+   "fy1": 0.55,
+   "rain": 1,
+   "move": "push"
+  },
+  {
+   "id": "l3_0",
+   "img": "n01_closed.png",
+   "start": 9.63,
+   "dur": 1.87,
+   "fx": 0.42,
+   "fy": 0.53,
+   "z0": 1.7,
+   "z1": 1.85,
+   "talk": 1,
+   "rain": 1,
+   "img2": "n01_louopen.png",
+   "move": "push",
+   "fx1": 0.42,
+   "fy1": 0.53,
+   "mouth": [
+    [
+     11,
+     19
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     30,
+     47
+    ]
+   ]
+  },
+  {
+   "id": "l4_0",
+   "img": "n01_closed.png",
+   "start": 11.5,
+   "dur": 2.35,
+   "fx": 0.76,
+   "fy": 0.52,
+   "z0": 1.7,
+   "z1": 1.85,
+   "talk": 1,
+   "rain": 1,
+   "img2": "n01_fastopen.png",
+   "move": "push",
+   "fx1": 0.76,
+   "fy1": 0.52,
+   "mouth": [
+    [
+     15,
+     23
+    ],
+    [
+     26,
+     32
+    ],
+    [
+     34,
+     42
+    ],
+    [
+     45,
+     55
+    ]
+   ]
+  },
+  {
+   "id": "l5_0",
+   "img": "n01_closed.png",
+   "start": 13.85,
+   "dur": 2.48,
+   "fx": 0.27,
+   "fy": 0.16,
+   "z0": 1.7,
+   "z1": 1.9,
+   "talk": 1,
+   "rain": 1,
+   "img2": "n01_mumopen.png",
+   "move": "push",
+   "fx1": 0.27,
+   "fy1": 0.16,
+   "mouth": [
+    [
+     4,
+     18
+    ],
+    [
+     20,
+     24
+    ],
+    [
+     33,
+     53
+    ]
+   ]
+  },
+  {
+   "id": "l6_0",
+   "img": "n02_tower.png",
+   "start": 16.33,
+   "dur": 1.055,
+   "fx": 0.4,
+   "fy": 0.04,
+   "z0": 2.4,
+   "z1": 1.0,
+   "fx1": 0.5,
+   "fy1": 0.5,
+   "rain": 1,
+   "tag": "TOWER BLOCK",
+   "move": "zoomout"
+  },
+  {
+   "id": "l6_1",
+   "img": "n02_tower.png",
+   "start": 17.385,
+   "dur": 1.055,
+   "fx": 0.5,
+   "fy": 0.7,
+   "z0": 1.05,
+   "z1": 1.2,
+   "rain": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.7
+  },
+  {
+   "id": "l7_0",
+   "img": "n02_tower.png",
+   "start": 18.44,
+   "dur": 1.876,
+   "fx": 0.79,
+   "fy": 0.62,
+   "z0": 1.7,
+   "z1": 1.85,
+   "talk": 1,
+   "rain": 1,
+   "img2": "n02_vexopen.png",
+   "move": "push",
+   "fx1": 0.79,
+   "fy1": 0.62,
+   "mouth": [
+    [
+     7,
+     13
+    ],
+    [
+     16,
+     22
+    ],
+    [
+     24,
+     33
+    ],
+    [
+     36,
+     37
+    ],
+    [
+     39,
+     45
+    ]
+   ]
+  },
+  {
+   "id": "l8_0",
+   "img": "n02_tower.png",
+   "start": 20.316,
+   "dur": 1.49,
+   "fx": 0.49,
+   "fy": 0.58,
+   "z0": 1.7,
+   "z1": 1.85,
+   "talk": 1,
+   "rain": 1,
+   "img2": "n02_kaneopen.png",
+   "move": "push",
+   "fx1": 0.49,
+   "fy1": 0.58,
+   "mouth": [
+    [
+     5,
+     9
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     18,
+     23
+    ]
+   ]
+  },
+  {
+   "id": "l9_0",
+   "img": "s03_street.png",
+   "start": 21.806,
+   "dur": 1.76,
+   "fx": 0.5,
+   "fy": 0.5,
+   "z0": 1.0,
+   "z1": 1.25,
+   "rain": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.5
+  },
+  {
+   "id": "l9_1",
+   "img": "s01_safe.png",
+   "start": 23.566,
+   "dur": 1.76,
+   "fx": 0.5,
+   "fy": 0.55,
+   "z0": 1.0,
+   "z1": 1.3,
+   "flicker": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.55
+  },
+  {
+   "id": "l10_0",
+   "img": "s04_shop.png",
+   "start": 25.326,
+   "dur": 1.087,
+   "fx": 0.35,
+   "fy": 0.5,
+   "z0": 1.2,
+   "z1": 1.35,
+   "move": "push",
+   "fx1": 0.35,
+   "fy1": 0.5
+  },
+  {
+   "id": "l10_1",
+   "img": "s01_safe.png",
+   "start": 26.413,
+   "dur": 1.087,
+   "fx": 0.5,
+   "fy": 0.7,
+   "z0": 1.35,
+   "z1": 1.2,
+   "flicker": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.7
+  },
+  {
+   "id": "l10_2",
+   "img": "s03_street.png",
+   "start": 27.5,
+   "dur": 1.087,
+   "fx": 0.78,
+   "fy": 0.35,
+   "z0": 1.5,
+   "z1": 1.7,
+   "rain": 1,
+   "move": "push",
+   "fx1": 0.78,
+   "fy1": 0.35
+  },
+  {
+   "id": "l11_0",
+   "img": "s04_shop.png",
+   "start": 28.586,
+   "dur": 1.295,
+   "fx": 0.5,
+   "fy": 0.55,
+   "z0": 1.0,
+   "z1": 1.2,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.55
+  },
+  {
+   "id": "l11_1",
+   "img": "s04_shop.png",
+   "start": 29.881,
+   "dur": 1.295,
+   "fx": 0.52,
+   "fy": 0.65,
+   "z0": 1.5,
+   "z1": 1.8,
+   "move": "push",
+   "fx1": 0.52,
+   "fy1": 0.65
+  },
+  {
+   "id": "lx_0",
+   "img": "s01_safe.png",
+   "start": 31.176,
+   "dur": 1.36,
+   "fx": 0.5,
+   "fy": 0.6,
+   "z0": 2.2,
+   "z1": 1.0,
+   "flicker": 1,
+   "move": "zoomout",
+   "fx1": 0.5,
+   "fy1": 0.6
+  },
+  {
+   "id": "lx_1",
+   "img": "s03_street.png",
+   "start": 32.536,
+   "dur": 1.36,
+   "fx": 0.5,
+   "fy": 0.5,
+   "z0": 1.0,
+   "z1": 1.5,
+   "fx1": 0.62,
+   "fy1": 0.45,
+   "rain": 1,
+   "move": "push"
+  },
+  {
+   "id": "l12_0",
+   "img": "s01_safe.png",
+   "start": 33.896,
+   "dur": 1.72,
+   "fx": 0.5,
+   "fy": 0.55,
+   "z0": 1.0,
+   "z1": 2.4,
+   "flicker": 1,
+   "shake": 1,
+   "move": "crash",
+   "fx1": 0.5,
+   "fy1": 0.55
+  },
+  {
+   "id": "l13_0",
+   "img": "s05_dre.png",
+   "start": 35.616,
+   "dur": 2.77,
+   "fx": 0.5,
+   "fy": 0.3,
+   "z0": 1.15,
+   "z1": 1.35,
+   "talk": 1,
+   "img2": "s05_dre_open.png",
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.3,
+   "mouth": [
+    [
+     17,
+     24
+    ],
+    [
+     26,
+     35
+    ],
+    [
+     47,
+     55
+    ]
+   ]
+  },
+  {
+   "id": "l14_0",
+   "img": "s06_lou_closed.png",
+   "start": 38.386,
+   "dur": 1.135,
+   "fx": 0.5,
+   "fy": 0.4,
+   "z0": 1.2,
+   "z1": 1.0,
+   "move": "punch",
+   "talk": 1,
+   "shake": 1,
+   "img2": "s06_lou.png",
+   "fx1": 0.5,
+   "fy1": 0.4,
+   "mouth": [
+    [
+     9,
+     21
+    ],
+    [
+     23,
+     26
+    ]
+   ]
+  },
+  {
+   "id": "l14_1",
+   "img": "s06_lou_closed.png",
+   "start": 39.521,
+   "dur": 1.135,
+   "fx": 0.52,
+   "fy": 0.28,
+   "z0": 1.6,
+   "z1": 1.8,
+   "talk": 1,
+   "img2": "s06_lou.png",
+   "move": "push",
+   "fx1": 0.52,
+   "fy1": 0.28,
+   "mouth": [
+    [
+     4,
+     10
+    ],
+    [
+     13,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "l15_0",
+   "img": "s07_phone.png",
+   "start": 40.656,
+   "dur": 1.12,
+   "fx": 0.4,
+   "fy": 0.42,
+   "z0": 1.0,
+   "z1": 1.25,
+   "glitch": 1,
+   "move": "push",
+   "fx1": 0.4,
+   "fy1": 0.42
+  },
+  {
+   "id": "l15_1",
+   "img": "s07_phone.png",
+   "start": 41.776,
+   "dur": 1.12,
+   "fx": 0.55,
+   "fy": 0.4,
+   "z0": 1.35,
+   "z1": 1.1,
+   "glitch": 1,
+   "move": "push",
+   "fx1": 0.55,
+   "fy1": 0.4
+  },
+  {
+   "id": "l16_0",
+   "img": "s08_kane_roof.png",
+   "start": 42.896,
+   "dur": 1.415,
+   "fx": 0.5,
+   "fy": 0.4,
+   "z0": 1.25,
+   "z1": 1.0,
+   "rain": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.4
+  },
+  {
+   "id": "l16_1",
+   "img": "s08_kane_roof.png",
+   "start": 44.311,
+   "dur": 1.415,
+   "fx": 0.5,
+   "fy": 0.55,
+   "z0": 1.8,
+   "z1": 2.0,
+   "rain": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.55
+  },
+  {
+   "id": "l17_0",
+   "img": "s09_kane_close.png",
+   "start": 45.726,
+   "dur": 1.74,
+   "fx": 0.5,
+   "fy": 0.38,
+   "z0": 1.1,
+   "z1": 1.3,
+   "talk": 1,
+   "img2": "s09_kane_open.png",
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.38,
+   "mouth": [
+    [
+     6,
+     10
+    ],
+    [
+     12,
+     22
+    ],
+    [
+     24,
+     27
+    ],
+    [
+     29,
+     31
+    ]
+   ]
+  },
+  {
+   "id": "l18_0",
+   "img": "s11_note.png",
+   "start": 47.466,
+   "dur": 5.95,
+   "fx": 0.5,
+   "fy": 0.45,
+   "z0": 1.0,
+   "z1": 1.5,
+   "note": 1,
+   "move": "push",
+   "fx1": 0.5,
+   "fy1": 0.45
+  }
+ ],
+ "subs": [
+  {
+   "t": 0.15,
+   "d": 3.0,
+   "s": "narr",
+   "x": "By sunrise, twenty years of peace were over.",
+   "hide": false
+  },
+  {
+   "t": 4.93,
+   "d": 1.48,
+   "s": "narr",
+   "x": "Twelve hours earlier.",
+   "hide": true
+  },
+  {
+   "t": 6.79,
+   "d": 2.76,
+   "s": "narr",
+   "x": "Southside. Home of the chicken shop crew.",
+   "hide": false
+  },
+  {
+   "t": 9.73,
+   "d": 1.64,
+   "s": "c",
+   "x": "Who's got the last wing, fam?",
+   "hide": false
+  },
+  {
+   "t": 11.6,
+   "d": 2.12,
+   "s": "c",
+   "x": "Smile, bruv. You're on camera.",
+   "hide": false
+  },
+  {
+   "t": 13.95,
+   "d": 2.2,
+   "s": "c",
+   "x": "Dinner's ready, my darlings!",
+   "hide": false
+  },
+  {
+   "t": 16.48,
+   "d": 1.88,
+   "s": "narr",
+   "x": "And then there's Tower Block.",
+   "hide": false
+  },
+  {
+   "t": 18.54,
+   "d": 1.646,
+   "s": "c",
+   "x": "Southside's loud today.",
+   "hide": false
+  },
+  {
+   "t": 20.416,
+   "d": 1.16,
+   "s": "c",
+   "x": "Let them talk.",
+   "hide": false
+  },
+  {
+   "t": 21.956,
+   "d": 3.24,
+   "s": "narr",
+   "x": "Two blocks. One rule. Nobody touches the Ledger.",
+   "hide": false
+  },
+  {
+   "t": 25.426,
+   "d": 3.08,
+   "s": "narr",
+   "x": "Every debt. Every secret. Every street.",
+   "hide": false
+  },
+  {
+   "t": 28.686,
+   "d": 2.36,
+   "s": "narr",
+   "x": "Boss Man kept it locked. Always.",
+   "hide": false
+  },
+  {
+   "t": 31.276,
+   "d": 2.44,
+   "s": "narr",
+   "x": "Whoever holds it, owns both blocks.",
+   "hide": false
+  },
+  {
+   "t": 33.996,
+   "d": 1.24,
+   "s": "narr",
+   "x": "Until tonight.",
+   "hide": false
+  },
+  {
+   "t": 35.716,
+   "d": 2.44,
+   "s": "c",
+   "x": "Boss Man? ...Where is he?",
+   "hide": false
+  },
+  {
+   "t": 38.436,
+   "d": 2.04,
+   "s": "c",
+   "x": "Kane took it! It was Kane!",
+   "hide": false
+  },
+  {
+   "t": 40.756,
+   "d": 1.96,
+   "s": "narr",
+   "x": "The only witness was a phone.",
+   "hide": false
+  },
+  {
+   "t": 42.996,
+   "d": 2.6,
+   "s": "narr",
+   "x": "Up on the roof, Kane was already awake.",
+   "hide": false
+  },
+  {
+   "t": 45.826,
+   "d": 1.16,
+   "s": "c",
+   "x": "They think I took it.",
+   "hide": false
+  },
+  {
+   "t": 47.816,
+   "d": 2.12,
+   "s": "narr",
+   "x": "But somebody else already had it.",
+   "hide": false
+  }
+ ]
+}
