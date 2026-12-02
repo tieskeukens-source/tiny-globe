@@ -64,7 +64,7 @@ get('city96/Wan2.1-I2V-14B-480P-gguf', 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'diffu
 get('Kijai/WanVideo_comfy_GGUF', 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf', 'diffusion_models/InfiniteTalk')
 get('Kijai/WanVideo_comfy', 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'loras/Lightx2v')
 get('Kijai/WanVideo_comfy', 'Wan2_1_VAE_bf16.safetensors', 'vae')
-get('Kijai/WanVideo_comfy', 'umt5-xxl-enc-bf16.safetensors', 'text_encoders')
+get('Kijai/WanVideo_comfy', 'umt5-xxl-enc-fp8_e4m3fn.safetensors', 'text_encoders')
 get('Kijai/wav2vec2_safetensors', 'wav2vec2-chinese-base_fp16.safetensors', 'wav2vec2')
 get('Comfy-Org/Wan_2.1_ComfyUI_repackaged', 'split_files/clip_vision/clip_vision_h.safetensors', 'clip_vision')
 
@@ -77,7 +77,7 @@ for f in ['video.mp4', 'audio.wav']:
     shutil.copy(src, f'{CU}/input/{f}'); log('input', src)
 
 # ---------- 4. start ComfyUI ----------
-srv = subprocess.Popen(f'cd {CU} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {ROOT}/comfy.log 2>&1', shell=True)
+srv = subprocess.Popen(f'cd {CU} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch --disable-pinned-memory --cache-none > {ROOT}/comfy.log 2>&1', shell=True)
 api = lambda p, d=None: json.loads(urllib.request.urlopen(urllib.request.Request(
     'http://127.0.0.1:8188' + p, data=json.dumps(d).encode() if d else None,
     headers={'Content-Type': 'application/json'}), timeout=600).read())
@@ -96,13 +96,13 @@ PROMPT = os.environ.get('PROMPT', 'A 2D cartoon character talks, lips moving in 
 G = {
  '120': ('MultiTalkModelLoader', {'model': 'InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf'}),
  '138': ('WanVideoLoraSelect', {'lora': 'Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors', 'strength': 1.0, 'low_mem_load': False, 'merge_loras': False}),
- '134': ('WanVideoBlockSwap', {'blocks_to_swap': 30}),
+ '134': ('WanVideoBlockSwap', {'blocks_to_swap': 30, 'use_non_blocking': False}),
  '122': ('WanVideoModelLoader', {'model': 'wan2.1-i2v-14b-480p-Q4_K_M.gguf', 'base_precision': 'fp16', 'quantization': 'disabled',
          'load_device': 'offload_device', 'attention_mode': 'sdpa', 'lora': ['138', 0], 'multitalk_model': ['120', 0], 'block_swap_args': ['134', 0]}),
  '129': ('WanVideoVAELoader', {'model_name': 'Wan2_1_VAE_bf16.safetensors', 'precision': 'fp32'}),
- '241': ('WanVideoTextEncodeCached', {'model_name': 'umt5-xxl-enc-bf16.safetensors', 'precision': 'bf16', 'positive_prompt': PROMPT,
+ '241': ('WanVideoTextEncodeCached', {'model_name': 'umt5-xxl-enc-fp8_e4m3fn.safetensors', 'precision': 'bf16', 'positive_prompt': PROMPT,
          'negative_prompt': 'blurred, deformed, extra fingers, bad teeth, distorted mouth, realistic, 3d render, subtitles, text, static',
-         'quantization': 'disabled', 'use_disk_cache': False, 'device': 'gpu'}),
+         'quantization': 'fp8_e4m3fn', 'use_disk_cache': False, 'device': 'gpu'}),
  '238': ('CLIPVisionLoader', {'clip_name': 'clip_vision_h.safetensors'}),
  '125': ('LoadAudio', {'audio': 'audio.wav'}),
  '137': ('Wav2VecModelLoader', {'model': 'wav2vec2-chinese-base_fp16.safetensors', 'base_precision': 'fp16', 'load_device': 'main_device'}),
@@ -156,6 +156,7 @@ while True:
             print(json.dumps(st, indent=1)[:6000]); print(open(f'{ROOT}/comfy.log').read()[-6000:]); sys.exit('failed')
         break
     tail = open(f'{ROOT}/comfy.log').read()[-300:].replace('\r', '\n').strip().split('\n')[-1]
-    log(f'{int(time.time() - t0)}s', tail[:160])
+    mem = subprocess.run("free -g | awk '/Mem/{print $3\"/\"$2\"G\"}'; nvidia-smi --query-gpu=memory.used --format=csv,noheader | head -1", shell=True, capture_output=True, text=True).stdout.replace('\n', ' ')
+    log(f'{int(time.time() - t0)}s', mem, tail[:140])
 outs = [f for f in os.listdir(f'{CU}/output') if f.startswith('block_lipsync') and f.endswith('.mp4')]
 for f in outs: shutil.copy(f'{CU}/output/{f}', f'{OUT}/{f}'); log('DONE ->', f'{OUT}/{f}', int(time.time() - t0), 's')
