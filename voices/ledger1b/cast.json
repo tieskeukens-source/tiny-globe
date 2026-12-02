@@ -25,5 +25,10 @@
   "ref": "voices/common/crew/vex_uk.wav",
   "edge": "en-GB-OliverNeural",
   "text": "Don't worry about them, yeah. Loud mouths never last long around here, trust me. We watch, we wait, we collect."
+ },
+ "mum": {
+  "ref": "voices/common/crew/mum_uk.wav",
+  "edge": "en-GB-SoniaNeural",
+  "text": "Come here, my darling. You know I worry about you every single night. Sit down, eat something, and tell your mum what's going on, alright?"
  }
 }
