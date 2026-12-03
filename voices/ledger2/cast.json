@@ -33,6 +33,7 @@
  },
  "landlord": {
   "edge": "en-GB-ThomasNeural",
-  "text": "Welcome, gentlemen. Please, sit down. We have a great deal to discuss, and I have all the time in the world."
+  "text": "Welcome, gentlemen. Please, sit down. We have a great deal to discuss, and I have all the time in the world.",
+  "ref": "voices/common/crew/landlord_uk.wav"
  }
 }
