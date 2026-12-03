@@ -1,0 +1,876 @@
+{
+ "total": 51.0,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "One note. Four words.",
+   "start": 0.9,
+   "dur": 2.0,
+   "words": [
+    [
+     0.9,
+     1.68,
+     "OneNote,"
+    ],
+    [
+     1.94,
+     2.26,
+     "four"
+    ],
+    [
+     2.26,
+     2.62,
+     "words."
+    ]
+   ],
+   "heard": "OneNote, four words."
+  },
+  {
+   "i": 1,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Who put this here?",
+   "start": 2.96,
+   "dur": 1.44,
+   "words": [
+    [
+     2.96,
+     3.66,
+     "Who"
+    ],
+    [
+     3.66,
+     3.82,
+     "put"
+    ],
+    [
+     3.82,
+     4.02,
+     "this"
+    ],
+    [
+     4.02,
+     4.24,
+     "here?"
+    ]
+   ],
+   "heard": "Who put this here?"
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "By noon, all of Southside was in the chicken shop.",
+   "start": 4.46,
+   "dur": 2.96,
+   "words": [
+    [
+     4.46,
+     4.76,
+     "By"
+    ],
+    [
+     4.76,
+     5.08,
+     "noon,"
+    ],
+    [
+     5.42,
+     5.58,
+     "all"
+    ],
+    [
+     5.58,
+     5.78,
+     "of"
+    ],
+    [
+     5.78,
+     6.3,
+     "Southside"
+    ],
+    [
+     6.3,
+     6.48,
+     "was"
+    ],
+    [
+     6.48,
+     6.64,
+     "in"
+    ],
+    [
+     6.64,
+     6.76,
+     "the"
+    ],
+    [
+     6.76,
+     6.96,
+     "chicken"
+    ],
+    [
+     6.96,
+     7.3,
+     "shop."
+    ]
+   ],
+   "heard": "By noon, all of Southside was in the chicken shop."
+  },
+  {
+   "i": 3,
+   "who": "lou",
+   "chapter": 0,
+   "text": "It's Kane! Let's go to Tower Block, right now!",
+   "start": 7.48,
+   "dur": 2.96,
+   "words": [
+    [
+     7.48,
+     8.02,
+     "It's"
+    ],
+    [
+     8.02,
+     8.12,
+     "Kane!"
+    ],
+    [
+     8.42,
+     8.62,
+     "Let's"
+    ],
+    [
+     8.62,
+     8.74,
+     "go"
+    ],
+    [
+     8.74,
+     8.94,
+     "to"
+    ],
+    [
+     8.94,
+     9.2,
+     "Tower"
+    ],
+    [
+     9.2,
+     9.48,
+     "Block"
+    ],
+    [
+     9.48,
+     9.8,
+     "right"
+    ],
+    [
+     9.8,
+     10.18,
+     "now!"
+    ]
+   ],
+   "heard": "It's Kane! Let's go to Tower Block right now!"
+  },
+  {
+   "i": 4,
+   "who": "mum",
+   "chapter": 0,
+   "text": "Sit down, all of you. Nobody is going anywhere.",
+   "start": 10.5,
+   "dur": 3.44,
+   "words": [
+    [
+     10.5,
+     10.76,
+     "Sit"
+    ],
+    [
+     10.76,
+     11.16,
+     "down,"
+    ],
+    [
+     11.52,
+     11.66,
+     "all"
+    ],
+    [
+     11.66,
+     11.82,
+     "of"
+    ],
+    [
+     11.82,
+     12.2,
+     "you."
+    ],
+    [
+     12.5,
+     12.68,
+     "Nobody"
+    ],
+    [
+     12.68,
+     12.98,
+     "is"
+    ],
+    [
+     12.98,
+     13.18,
+     "going"
+    ],
+    [
+     13.18,
+     13.58,
+     "anywhere."
+    ]
+   ],
+   "heard": "Sit down, all of you. Nobody is going anywhere."
+  },
+  {
+   "i": 5,
+   "who": "fast",
+   "chapter": 0,
+   "text": "Wait. Look at this.",
+   "start": 14.0,
+   "dur": 1.12,
+   "words": [
+    [
+     14.0,
+     14.3,
+     "Wait,"
+    ],
+    [
+     14.5,
+     14.54,
+     "look"
+    ],
+    [
+     14.54,
+     14.7,
+     "at"
+    ],
+    [
+     14.7,
+     14.94,
+     "this!"
+    ]
+   ],
+   "heard": "Wait, look at this!"
+  },
+  {
+   "i": 6,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Fast had slowed the footage down. Frame by frame.",
+   "start": 15.18,
+   "dur": 4.16,
+   "words": [
+    [
+     15.18,
+     15.66,
+     "Fast"
+    ],
+    [
+     15.66,
+     15.92,
+     "had"
+    ],
+    [
+     15.92,
+     16.24,
+     "slowed"
+    ],
+    [
+     16.24,
+     16.44,
+     "the"
+    ],
+    [
+     16.44,
+     16.74,
+     "footage"
+    ],
+    [
+     16.74,
+     17.36,
+     "down,"
+    ],
+    [
+     18.14,
+     18.48,
+     "frame"
+    ],
+    [
+     18.48,
+     18.76,
+     "by"
+    ],
+    [
+     18.76,
+     19.18,
+     "frame."
+    ]
+   ],
+   "heard": "Fast had slowed the footage down, frame by frame."
+  },
+  {
+   "i": 7,
+   "who": "fast",
+   "chapter": 0,
+   "text": "The man in the hood. He's holding a key.",
+   "start": 19.4,
+   "dur": 2.24,
+   "words": [
+    [
+     19.4,
+     19.62,
+     "The"
+    ],
+    [
+     19.62,
+     19.8,
+     "man"
+    ],
+    [
+     19.8,
+     19.92,
+     "in"
+    ],
+    [
+     19.92,
+     20.02,
+     "the"
+    ],
+    [
+     20.02,
+     20.24,
+     "hood."
+    ],
+    [
+     20.62,
+     20.84,
+     "He's"
+    ],
+    [
+     20.84,
+     21.0,
+     "holding"
+    ],
+    [
+     21.0,
+     21.22,
+     "a"
+    ],
+    [
+     21.22,
+     21.42,
+     "key."
+    ]
+   ],
+   "heard": "The man in the hood. He's holding a key."
+  },
+  {
+   "i": 8,
+   "who": "narr",
+   "chapter": 0,
+   "text": "The same key as on the note.",
+   "start": 21.7,
+   "dur": 1.68,
+   "words": [
+    [
+     21.7,
+     21.92,
+     "The"
+    ],
+    [
+     21.92,
+     22.18,
+     "same"
+    ],
+    [
+     22.18,
+     22.42,
+     "key"
+    ],
+    [
+     22.42,
+     22.6,
+     "as"
+    ],
+    [
+     22.6,
+     22.74,
+     "on"
+    ],
+    [
+     22.74,
+     22.86,
+     "the"
+    ],
+    [
+     22.86,
+     23.12,
+     "note."
+    ]
+   ],
+   "heard": "The same key as on the note."
+  },
+  {
+   "i": 9,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Meanwhile, in Tower Block, Kane found a note of his own.",
+   "start": 23.44,
+   "dur": 3.44,
+   "words": [
+    [
+     23.44,
+     23.98,
+     "Meanwhile,"
+    ],
+    [
+     24.32,
+     24.44,
+     "in"
+    ],
+    [
+     24.44,
+     24.7,
+     "Tower"
+    ],
+    [
+     24.7,
+     25.02,
+     "Block,"
+    ],
+    [
+     25.5,
+     25.52,
+     "Kane"
+    ],
+    [
+     25.52,
+     25.86,
+     "found"
+    ],
+    [
+     25.86,
+     26.04,
+     "a"
+    ],
+    [
+     26.04,
+     26.26,
+     "note"
+    ],
+    [
+     26.26,
+     26.4,
+     "of"
+    ],
+    [
+     26.4,
+     26.5,
+     "his"
+    ],
+    [
+     26.5,
+     26.74,
+     "own."
+    ]
+   ],
+   "heard": "Meanwhile, in Tower Block, Kane found a note of his own."
+  },
+  {
+   "i": 10,
+   "who": "kane",
+   "chapter": 0,
+   "text": "Midnight. The launderette. Come alone.",
+   "start": 26.94,
+   "dur": 3.92,
+   "words": [
+    [
+     26.94,
+     27.46,
+     "Midnight"
+    ],
+    [
+     27.46,
+     28.64,
+     "the"
+    ],
+    [
+     28.64,
+     30.04,
+     "launderette"
+    ],
+    [
+     30.04,
+     30.34,
+     "come"
+    ],
+    [
+     30.34,
+     30.68,
+     "alone"
+    ]
+   ],
+   "heard": "Midnight the launderette come alone"
+  },
+  {
+   "i": 11,
+   "who": "vex",
+   "chapter": 0,
+   "text": "It's a trap, Kane.",
+   "start": 30.92,
+   "dur": 1.44,
+   "words": [
+    [
+     30.92,
+     31.24,
+     "It's"
+    ],
+    [
+     31.24,
+     31.28,
+     "a"
+    ],
+    [
+     31.28,
+     31.56,
+     "trap,"
+    ],
+    [
+     32.1,
+     32.12,
+     "Kane."
+    ]
+   ],
+   "heard": "It's a trap, Kane."
+  },
+  {
+   "i": 12,
+   "who": "kane",
+   "chapter": 0,
+   "text": "Then we walk in with our eyes open.",
+   "start": 32.42,
+   "dur": 1.92,
+   "words": [
+    [
+     32.42,
+     32.68,
+     "Then"
+    ],
+    [
+     32.68,
+     32.84,
+     "we"
+    ],
+    [
+     32.84,
+     33.06,
+     "walk"
+    ],
+    [
+     33.06,
+     33.26,
+     "in"
+    ],
+    [
+     33.26,
+     33.44,
+     "with"
+    ],
+    [
+     33.44,
+     33.6,
+     "our"
+    ],
+    [
+     33.6,
+     33.82,
+     "eyes"
+    ],
+    [
+     33.82,
+     34.14,
+     "open."
+    ]
+   ],
+   "heard": "Then we walk in with our eyes open."
+  },
+  {
+   "i": 13,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Midnight. The launderette. I'm going.",
+   "start": 34.4,
+   "dur": 2.88,
+   "words": [
+    [
+     34.4,
+     34.94,
+     "Midnight."
+    ],
+    [
+     35.8,
+     36.0,
+     "The"
+    ],
+    [
+     36.0,
+     36.56,
+     "launderette,"
+    ],
+    [
+     36.58,
+     36.72,
+     "I'm"
+    ],
+    [
+     36.72,
+     36.9,
+     "going."
+    ]
+   ],
+   "heard": "Midnight. The launderette, I'm going."
+  },
+  {
+   "i": 14,
+   "who": "lou",
+   "chapter": 0,
+   "text": "Alone?! Are you mad?",
+   "start": 37.34,
+   "dur": 1.76,
+   "words": [
+    [
+     37.34,
+     37.9,
+     "Alone"
+    ],
+    [
+     37.9,
+     38.44,
+     "are"
+    ],
+    [
+     38.44,
+     38.58,
+     "you"
+    ],
+    [
+     38.58,
+     38.92,
+     "mad?"
+    ]
+   ],
+   "heard": "Alone are you mad?"
+  },
+  {
+   "i": 15,
+   "who": "narr",
+   "chapter": 0,
+   "text": "At midnight, two blocks finally met.",
+   "start": 39.16,
+   "dur": 2.64,
+   "words": [
+    [
+     39.16,
+     39.44,
+     "At"
+    ],
+    [
+     39.44,
+     39.86,
+     "midnight,"
+    ],
+    [
+     40.24,
+     40.38,
+     "two"
+    ],
+    [
+     40.38,
+     40.72,
+     "blocks"
+    ],
+    [
+     40.72,
+     41.08,
+     "finally"
+    ],
+    [
+     41.08,
+     41.44,
+     "met."
+    ]
+   ],
+   "heard": "At midnight, two blocks finally met."
+  },
+  {
+   "i": 16,
+   "who": "dre",
+   "chapter": 0,
+   "text": "Where's Boss Man?",
+   "start": 41.86,
+   "dur": 1.2,
+   "words": [
+    [
+     41.86,
+     42.26,
+     "Where's"
+    ],
+    [
+     42.26,
+     42.46,
+     "boss"
+    ],
+    [
+     42.46,
+     42.8,
+     "man?"
+    ]
+   ],
+   "heard": "Where's boss man?"
+  },
+  {
+   "i": 17,
+   "who": "kane",
+   "chapter": 0,
+   "text": "You tell me.",
+   "start": 43.12,
+   "dur": 0.72,
+   "words": [
+    [
+     43.12,
+     43.3,
+     "You"
+    ],
+    [
+     43.3,
+     43.52,
+     "tell"
+    ],
+    [
+     43.52,
+     43.72,
+     "me."
+    ]
+   ],
+   "heard": "You tell me."
+  },
+  {
+   "i": 18,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Neither of them had the Ledger.",
+   "start": 43.9,
+   "dur": 1.52,
+   "words": [
+    [
+     43.9,
+     44.24,
+     "Neither"
+    ],
+    [
+     44.24,
+     44.5,
+     "of"
+    ],
+    [
+     44.5,
+     44.62,
+     "them"
+    ],
+    [
+     44.62,
+     44.8,
+     "had"
+    ],
+    [
+     44.8,
+     44.92,
+     "the"
+    ],
+    [
+     44.92,
+     45.18,
+     "ledger."
+    ]
+   ],
+   "heard": "Neither of them had the ledger."
+  },
+  {
+   "i": 19,
+   "who": "landlord",
+   "chapter": 0,
+   "text": "Welcome, gentlemen. Please. Sit down.",
+   "start": 45.48,
+   "dur": 3.04,
+   "words": [
+    [
+     45.48,
+     45.98,
+     "Welcome,"
+    ],
+    [
+     46.34,
+     46.62,
+     "gentlemen."
+    ],
+    [
+     47.18,
+     47.5,
+     "Please,"
+    ],
+    [
+     47.8,
+     47.94,
+     "sit"
+    ],
+    [
+     47.94,
+     48.28,
+     "down."
+    ]
+   ],
+   "heard": "Welcome, gentlemen. Please, sit down."
+  },
+  {
+   "i": 20,
+   "who": "narr",
+   "chapter": 0,
+   "text": "The Landlord had arrived.",
+   "start": 48.58,
+   "dur": 1.76,
+   "words": [
+    [
+     48.58,
+     48.84,
+     "The"
+    ],
+    [
+     48.84,
+     49.3,
+     "landlord"
+    ],
+    [
+     49.3,
+     49.54,
+     "had"
+    ],
+    [
+     49.54,
+     49.92,
+     "arrived."
+    ]
+   ],
+   "heard": "The landlord had arrived."
+  }
+ ]
+}
