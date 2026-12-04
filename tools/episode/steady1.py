@@ -4,25 +4,21 @@ from scipy.io import wavfile
 from scipy.signal import butter, lfilter
 import pretty_midi as pm
 VD = 'voices/steady1/voice'; SR = 24000; GAP = 0.32
-LN = ["I'm a tortoise. I've never rushed in my life. And I still win.", "Here's why you stay stuck. You wait for motivation.", "It never shows up.",
- "So you plan. Three apps, a fancy planner, ten videos about discipline.", "That's not progress. That's procrastination wearing a nice outfit.",
- "Here's what I do instead. The two-minute rule.", "I don't write the essay. I open the document.", "I don't go to the gym. I put on my shoes.",
- "Two minutes. That's it. And somehow, I'm already moving.", "Starting is the hard part. After that, I'm just a tortoise in motion.",
- "Small steps, every day. Boring? Yes. Works? Also yes.", "The hare is exhausted by Friday. I'm still walking.", "Be lazy about the plan. Be stubborn about the start."]
+LN = ["I'm a turtle. I'm slow. And I still win.", "Here's why you're stuck. You wait until you feel like it.", 'That feeling never comes.', 'So you make plans. You get apps, a planner, and watch videos.', "That's not doing something. That's just hiding from it.", "Here's what I do. The two-minute rule.", "I don't write the whole essay. I just open the page.", "I don't go to the gym. I just put on my shoes.", "Just two minutes. And then I'm already going.", "The first step is the hardest. After that, it's easy.", 'Small steps, every day. Boring? Yes. Does it work? Yes.', "The hare is tired by Friday. I'm still walking.", "Don't plan too much. Just start."]
 # line -> [(weight, img, extras)]
-P = {0: [(1, 'a1.png', dict(z0=1.0, z1=1.12, cap='LAZY. BUT WINNING.'))],
- 1: [(1, 'a2.png', dict(z0=1.0, z1=1.1, cap='MOTIVATION?'))],
+P = {0: [(1, 'a1.png', dict(z0=1.0, z1=1.12, cap='SLOW. BUT WINNING.'))],
+ 1: [(1, 'a2.png', dict(z0=1.0, z1=1.1, cap='NOT IN THE MOOD?'))],
  2: [(1, 'a2.png', dict(z0=1.0, z1=1.12, ox=70, oy=22, cap='never.'))],
  3: [(1, 'a3.png', dict(z0=1.0, z1=1.12, cap='PLANNING')), (1, 'a4.png', dict(z0=1.0, z1=1.12, cap='...tired.'))],
- 4: [(1, 'a5.png', dict(z0=1.12, z1=1.0, cap='NOT PROGRESS'))],
+ 4: [(1, 'a5.png', dict(z0=1.12, z1=1.0, cap='JUST HIDING'))],
  5: [(1, 'a6.png', dict(z0=1.0, z1=1.12, cap='2-MINUTE RULE'))],
- 6: [(1, 'b1.png', dict(z0=1.0, z1=1.15, cap='open the doc'))],
+ 6: [(1, 'b1.png', dict(z0=1.0, z1=1.15, cap='open the page'))],
  7: [(1, 'b2.png', dict(z0=1.0, z1=1.15, cap='shoes on'))],
- 8: [(1, 'b3.png', dict(z0=1.0, z1=1.12, cap='already moving'))],
- 9: [(1, 'b3.png', dict(z0=1.1, z1=1.25, ox=35, oy=45, cap='in motion'))],
+ 8: [(1, 'b3.png', dict(z0=1.0, z1=1.12, cap='already going'))],
+ 9: [(1, 'b3.png', dict(z0=1.1, z1=1.25, ox=35, oy=45, cap='easy now'))],
  10: [(1, 'b4.png', dict(z0=1.0, z1=1.12, cap='small steps'))],
- 11: [(1, 'b5.png', dict(z0=1.0, z1=1.15, cap='the hare: done'))],
- 12: [(1, 'b6.png', dict(z0=1.0, z1=1.12, cap='stubborn start'))]}
+ 11: [(1, 'b5.png', dict(z0=1.0, z1=1.15, cap='the hare: tired'))],
+ 12: [(1, 'b6.png', dict(z0=1.0, z1=1.12, cap='just start'))]}
 def rd(p):
     sr, a = wavfile.read(p); a = a.astype(np.float32); a = a.mean(1) if a.ndim > 1 else a
     a /= (np.abs(a).max() + 1e-9) if a.dtype != np.int16 else 1
