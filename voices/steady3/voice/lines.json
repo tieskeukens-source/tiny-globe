@@ -1,0 +1,869 @@
+{
+ "total": 49.7,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Why do you start strong on Monday, and quit by Wednesday?",
+   "start": 0.9,
+   "dur": 3.36,
+   "words": [
+    [
+     0.9,
+     1.26,
+     "Why"
+    ],
+    [
+     1.26,
+     1.42,
+     "do"
+    ],
+    [
+     1.42,
+     1.6,
+     "you"
+    ],
+    [
+     1.6,
+     1.8,
+     "start"
+    ],
+    [
+     1.8,
+     2.16,
+     "strong"
+    ],
+    [
+     2.16,
+     2.34,
+     "on"
+    ],
+    [
+     2.34,
+     2.72,
+     "Monday"
+    ],
+    [
+     2.72,
+     3.12,
+     "and"
+    ],
+    [
+     3.12,
+     3.3,
+     "quit"
+    ],
+    [
+     3.3,
+     3.56,
+     "by"
+    ],
+    [
+     3.56,
+     3.9,
+     "Wednesday?"
+    ]
+   ],
+   "heard": "Why do you start strong on Monday and quit by Wednesday?"
+  },
+  {
+   "i": 1,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Today you'll learn 3 reasons. And one easy fix.",
+   "start": 4.32,
+   "dur": 3.28,
+   "words": [
+    [
+     4.32,
+     4.68,
+     "Today"
+    ],
+    [
+     4.68,
+     5.0,
+     "you'll"
+    ],
+    [
+     5.0,
+     5.2,
+     "learn"
+    ],
+    [
+     5.2,
+     5.52,
+     "three"
+    ],
+    [
+     5.52,
+     5.98,
+     "reasons"
+    ],
+    [
+     5.98,
+     6.5,
+     "and"
+    ],
+    [
+     6.5,
+     6.72,
+     "one"
+    ],
+    [
+     6.72,
+     7.04,
+     "easy"
+    ],
+    [
+     7.04,
+     7.34,
+     "fix."
+    ]
+   ],
+   "heard": "Today you'll learn three reasons and one easy fix."
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason one. Your plan is too big.",
+   "start": 7.66,
+   "dur": 2.96,
+   "words": [
+    [
+     7.66,
+     8.04,
+     "Reason"
+    ],
+    [
+     8.04,
+     8.5,
+     "1."
+    ],
+    [
+     9.4,
+     9.56,
+     "Your"
+    ],
+    [
+     9.56,
+     9.82,
+     "plan"
+    ],
+    [
+     9.82,
+     10.02,
+     "is"
+    ],
+    [
+     10.02,
+     10.22,
+     "too"
+    ],
+    [
+     10.22,
+     10.54,
+     "big."
+    ]
+   ],
+   "heard": "Reason 1. Your plan is too big."
+  },
+  {
+   "i": 3,
+   "who": "narr",
+   "chapter": 0,
+   "text": "On Monday you feel full of energy. So you plan the gym, a clean house, and a new diet.",
+   "start": 10.68,
+   "dur": 5.12,
+   "words": [
+    [
+     10.68,
+     10.96,
+     "On"
+    ],
+    [
+     10.96,
+     11.24,
+     "Monday"
+    ],
+    [
+     11.24,
+     11.54,
+     "you"
+    ],
+    [
+     11.54,
+     11.78,
+     "feel"
+    ],
+    [
+     11.78,
+     12.04,
+     "full"
+    ],
+    [
+     12.04,
+     12.18,
+     "of"
+    ],
+    [
+     12.18,
+     12.52,
+     "energy,"
+    ],
+    [
+     12.74,
+     12.92,
+     "so"
+    ],
+    [
+     12.92,
+     13.08,
+     "you"
+    ],
+    [
+     13.08,
+     13.3,
+     "plan"
+    ],
+    [
+     13.3,
+     13.5,
+     "the"
+    ],
+    [
+     13.5,
+     13.74,
+     "gym,"
+    ],
+    [
+     14.02,
+     14.06,
+     "a"
+    ],
+    [
+     14.06,
+     14.28,
+     "clean"
+    ],
+    [
+     14.28,
+     14.58,
+     "house"
+    ],
+    [
+     14.58,
+     14.84,
+     "and"
+    ],
+    [
+     14.84,
+     14.96,
+     "a"
+    ],
+    [
+     14.96,
+     15.14,
+     "new"
+    ],
+    [
+     15.14,
+     15.46,
+     "diet."
+    ]
+   ],
+   "heard": "On Monday you feel full of energy, so you plan the gym, a clean house and a new diet."
+  },
+  {
+   "i": 4,
+   "who": "narr",
+   "chapter": 0,
+   "text": "That's too much. By Wednesday, you're tired.",
+   "start": 15.86,
+   "dur": 3.76,
+   "words": [
+    [
+     15.86,
+     16.36,
+     "That's"
+    ],
+    [
+     16.36,
+     16.52,
+     "too"
+    ],
+    [
+     16.52,
+     16.96,
+     "much."
+    ],
+    [
+     17.9,
+     18.08,
+     "By"
+    ],
+    [
+     18.08,
+     18.46,
+     "Wednesday,"
+    ],
+    [
+     18.9,
+     19.08,
+     "you're"
+    ],
+    [
+     19.08,
+     19.3,
+     "tired."
+    ]
+   ],
+   "heard": "That's too much. By Wednesday, you're tired."
+  },
+  {
+   "i": 5,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason two. You have no plan for a bad day.",
+   "start": 19.68,
+   "dur": 2.88,
+   "words": [
+    [
+     19.68,
+     20.06,
+     "Reason"
+    ],
+    [
+     20.06,
+     20.46,
+     "2,"
+    ],
+    [
+     20.78,
+     20.84,
+     "you"
+    ],
+    [
+     20.84,
+     21.0,
+     "have"
+    ],
+    [
+     21.0,
+     21.26,
+     "no"
+    ],
+    [
+     21.26,
+     21.5,
+     "plan"
+    ],
+    [
+     21.5,
+     21.72,
+     "for"
+    ],
+    [
+     21.72,
+     21.86,
+     "a"
+    ],
+    [
+     21.86,
+     22.08,
+     "bad"
+    ],
+    [
+     22.08,
+     22.4,
+     "day."
+    ]
+   ],
+   "heard": "Reason 2, you have no plan for a bad day."
+  },
+  {
+   "i": 6,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Every plan works on a good day. But bad days always come.",
+   "start": 22.62,
+   "dur": 3.52,
+   "words": [
+    [
+     22.62,
+     22.98,
+     "Every"
+    ],
+    [
+     22.98,
+     23.28,
+     "plan"
+    ],
+    [
+     23.28,
+     23.6,
+     "works"
+    ],
+    [
+     23.6,
+     23.8,
+     "on"
+    ],
+    [
+     23.8,
+     23.92,
+     "a"
+    ],
+    [
+     23.92,
+     24.06,
+     "good"
+    ],
+    [
+     24.06,
+     24.34,
+     "day,"
+    ],
+    [
+     24.6,
+     24.78,
+     "but"
+    ],
+    [
+     24.78,
+     25.0,
+     "bad"
+    ],
+    [
+     25.0,
+     25.28,
+     "days"
+    ],
+    [
+     25.28,
+     25.7,
+     "always"
+    ],
+    [
+     25.7,
+     26.04,
+     "come."
+    ]
+   ],
+   "heard": "Every plan works on a good day, but bad days always come."
+  },
+  {
+   "i": 7,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason three. You think one missed day means you failed.",
+   "start": 26.2,
+   "dur": 3.28,
+   "words": [
+    [
+     26.2,
+     26.62,
+     "Reason"
+    ],
+    [
+     26.62,
+     27.02,
+     "3."
+    ],
+    [
+     27.5,
+     27.56,
+     "You"
+    ],
+    [
+     27.56,
+     27.74,
+     "think"
+    ],
+    [
+     27.74,
+     28.02,
+     "one"
+    ],
+    [
+     28.02,
+     28.28,
+     "missed"
+    ],
+    [
+     28.28,
+     28.5,
+     "day"
+    ],
+    [
+     28.5,
+     28.72,
+     "means"
+    ],
+    [
+     28.72,
+     28.94,
+     "you"
+    ],
+    [
+     28.94,
+     29.2,
+     "failed."
+    ]
+   ],
+   "heard": "Reason 3. You think one missed day means you failed."
+  },
+  {
+   "i": 8,
+   "who": "narr",
+   "chapter": 0,
+   "text": "It doesn't. One missed day is just one missed day.",
+   "start": 29.54,
+   "dur": 3.04,
+   "words": [
+    [
+     29.54,
+     29.78,
+     "It"
+    ],
+    [
+     29.78,
+     30.2,
+     "doesn't."
+    ],
+    [
+     30.38,
+     30.62,
+     "One"
+    ],
+    [
+     30.62,
+     30.84,
+     "missed"
+    ],
+    [
+     30.84,
+     31.1,
+     "day"
+    ],
+    [
+     31.1,
+     31.28,
+     "is"
+    ],
+    [
+     31.28,
+     31.5,
+     "just"
+    ],
+    [
+     31.5,
+     31.82,
+     "one"
+    ],
+    [
+     31.82,
+     32.06,
+     "missed"
+    ],
+    [
+     32.06,
+     32.38,
+     "day."
+    ]
+   ],
+   "heard": "It doesn't. One missed day is just one missed day."
+  },
+  {
+   "i": 9,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Quitting is what ruins it.",
+   "start": 32.64,
+   "dur": 1.52,
+   "words": [
+    [
+     32.64,
+     33.08,
+     "Quitting"
+    ],
+    [
+     33.08,
+     33.26,
+     "is"
+    ],
+    [
+     33.26,
+     33.46,
+     "what"
+    ],
+    [
+     33.46,
+     33.76,
+     "ruins"
+    ],
+    [
+     33.76,
+     34.06,
+     "it."
+    ]
+   ],
+   "heard": "Quitting is what ruins it."
+  },
+  {
+   "i": 10,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Here's the fix. Make a tiny version of every plan.",
+   "start": 34.22,
+   "dur": 3.04,
+   "words": [
+    [
+     34.22,
+     34.6,
+     "Here's"
+    ],
+    [
+     34.6,
+     34.72,
+     "the"
+    ],
+    [
+     34.72,
+     35.0,
+     "fix."
+    ],
+    [
+     35.36,
+     35.46,
+     "Make"
+    ],
+    [
+     35.46,
+     35.6,
+     "a"
+    ],
+    [
+     35.6,
+     35.84,
+     "tiny"
+    ],
+    [
+     35.84,
+     36.12,
+     "version"
+    ],
+    [
+     36.12,
+     36.4,
+     "of"
+    ],
+    [
+     36.4,
+     36.62,
+     "every"
+    ],
+    [
+     36.62,
+     36.98,
+     "plan."
+    ]
+   ],
+   "heard": "Here's the fix. Make a tiny version of every plan."
+  },
+  {
+   "i": 11,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Gym? Just put on your shoes. Clean house? Just one table.",
+   "start": 37.32,
+   "dur": 4.88,
+   "words": [
+    [
+     37.32,
+     37.78,
+     "Jim,"
+    ],
+    [
+     38.18,
+     38.32,
+     "just"
+    ],
+    [
+     38.32,
+     38.48,
+     "put"
+    ],
+    [
+     38.48,
+     38.66,
+     "on"
+    ],
+    [
+     38.66,
+     38.84,
+     "your"
+    ],
+    [
+     38.84,
+     39.16,
+     "shoes,"
+    ],
+    [
+     39.6,
+     39.68,
+     "clean"
+    ],
+    [
+     39.68,
+     40.1,
+     "house."
+    ],
+    [
+     41.28,
+     41.42,
+     "Just"
+    ],
+    [
+     41.42,
+     41.68,
+     "one"
+    ],
+    [
+     41.68,
+     42.02,
+     "table."
+    ]
+   ],
+   "heard": "Jim, just put on your shoes, clean house. Just one table."
+  },
+  {
+   "i": 12,
+   "who": "narr",
+   "chapter": 0,
+   "text": "On a bad day, you only do the tiny version.",
+   "start": 42.26,
+   "dur": 2.8,
+   "words": [
+    [
+     42.26,
+     42.52,
+     "On"
+    ],
+    [
+     42.52,
+     42.62,
+     "a"
+    ],
+    [
+     42.62,
+     42.82,
+     "bad"
+    ],
+    [
+     42.82,
+     43.16,
+     "day,"
+    ],
+    [
+     43.42,
+     43.62,
+     "you"
+    ],
+    [
+     43.62,
+     43.88,
+     "only"
+    ],
+    [
+     43.88,
+     44.08,
+     "do"
+    ],
+    [
+     44.08,
+     44.22,
+     "the"
+    ],
+    [
+     44.22,
+     44.5,
+     "tiny"
+    ],
+    [
+     44.5,
+     44.82,
+     "version."
+    ]
+   ],
+   "heard": "On a bad day, you only do the tiny version."
+  },
+  {
+   "i": 13,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Small plan. Every day. That's how you win. Follow for more.",
+   "start": 45.12,
+   "dur": 3.92,
+   "words": [
+    [
+     45.12,
+     45.52,
+     "Small"
+    ],
+    [
+     45.52,
+     45.94,
+     "plan,"
+    ],
+    [
+     46.16,
+     46.38,
+     "every"
+    ],
+    [
+     46.38,
+     46.76,
+     "day,"
+    ],
+    [
+     47.04,
+     47.22,
+     "that's"
+    ],
+    [
+     47.22,
+     47.36,
+     "how"
+    ],
+    [
+     47.36,
+     47.52,
+     "you"
+    ],
+    [
+     47.52,
+     47.78,
+     "win."
+    ],
+    [
+     48.3,
+     48.32,
+     "Follow"
+    ],
+    [
+     48.32,
+     48.6,
+     "for"
+    ],
+    [
+     48.6,
+     48.88,
+     "more."
+    ]
+   ],
+   "heard": "Small plan, every day, that's how you win. Follow for more."
+  }
+ ]
+}
