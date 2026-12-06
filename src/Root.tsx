@@ -29,6 +29,7 @@ import {Ledger1, LEDGER1_FRAMES} from './videos/ledger1/Ledger1';
 import {Ledger1B, LEDGER1B_FRAMES} from './videos/ledger1/Ledger1B';
 import {Ledger2, LEDGER2_FRAMES} from './videos/ledger1/Ledger2';
 import {Steady1, STEADY1_FRAMES} from './videos/ledger1/Steady1';
+import {Steady2, STEADY2_FRAMES} from './videos/ledger1/Steady2';
 import {Episode4C, EP4C_FRAMES} from './videos/aiep4/Episode4C';
 import {BlockPfp, BlockBanner} from './videos/block1/BrandBlock';
 import {StreetVideo, SHORT_FRAMES as BLOCK1_FRAMES} from './videos/block1/StreetVideo';
@@ -65,6 +66,7 @@ export const Root: React.FC = () => (
     <Composition id="Block4B" component={Episode4B} durationInFrames={EP4B_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Ledger1" component={Ledger1} durationInFrames={LEDGER1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Steady1" component={Steady1} durationInFrames={STEADY1_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Steady2" component={Steady2} durationInFrames={STEADY2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Ledger2" component={Ledger2} durationInFrames={LEDGER2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Ledger1B" component={Ledger1B} durationInFrames={LEDGER1B_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Block5" component={Episode5} durationInFrames={EP5_FRAMES} fps={60} width={1080} height={1920} />
