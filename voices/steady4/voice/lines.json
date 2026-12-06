@@ -1,0 +1,803 @@
+{
+ "total": 48.36,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Why are you so tired when you did nothing all day?",
+   "start": 0.9,
+   "dur": 2.72,
+   "words": [
+    [
+     0.9,
+     1.26,
+     "Why"
+    ],
+    [
+     1.26,
+     1.4,
+     "are"
+    ],
+    [
+     1.4,
+     1.54,
+     "you"
+    ],
+    [
+     1.54,
+     1.74,
+     "so"
+    ],
+    [
+     1.74,
+     2.14,
+     "tired"
+    ],
+    [
+     2.14,
+     2.34,
+     "when"
+    ],
+    [
+     2.34,
+     2.46,
+     "you"
+    ],
+    [
+     2.46,
+     2.64,
+     "did"
+    ],
+    [
+     2.64,
+     2.88,
+     "nothing"
+    ],
+    [
+     2.88,
+     3.16,
+     "all"
+    ],
+    [
+     3.16,
+     3.42,
+     "day?"
+    ]
+   ],
+   "heard": "Why are you so tired when you did nothing all day?"
+  },
+  {
+   "i": 1,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Today you'll learn 3 reasons. And one easy fix.",
+   "start": 3.68,
+   "dur": 3.36,
+   "words": [
+    [
+     3.68,
+     4.08,
+     "Today"
+    ],
+    [
+     4.08,
+     4.42,
+     "you'll"
+    ],
+    [
+     4.42,
+     4.62,
+     "learn"
+    ],
+    [
+     4.62,
+     4.96,
+     "three"
+    ],
+    [
+     4.96,
+     5.38,
+     "reasons"
+    ],
+    [
+     5.38,
+     5.88,
+     "and"
+    ],
+    [
+     5.88,
+     6.12,
+     "one"
+    ],
+    [
+     6.12,
+     6.44,
+     "easy"
+    ],
+    [
+     6.44,
+     6.76,
+     "fix."
+    ]
+   ],
+   "heard": "Today you'll learn three reasons and one easy fix."
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason one. You start ten things, and finish none.",
+   "start": 7.1,
+   "dur": 3.84,
+   "words": [
+    [
+     7.1,
+     7.48,
+     "Reason"
+    ],
+    [
+     7.48,
+     7.9,
+     "1."
+    ],
+    [
+     8.8,
+     8.96,
+     "You"
+    ],
+    [
+     8.96,
+     9.2,
+     "start"
+    ],
+    [
+     9.2,
+     9.48,
+     "10"
+    ],
+    [
+     9.48,
+     9.84,
+     "things"
+    ],
+    [
+     9.84,
+     10.2,
+     "and"
+    ],
+    [
+     10.2,
+     10.5,
+     "finish"
+    ],
+    [
+     10.5,
+     10.8,
+     "none."
+    ]
+   ],
+   "heard": "Reason 1. You start 10 things and finish none."
+  },
+  {
+   "i": 3,
+   "who": "narr",
+   "chapter": 0,
+   "text": "A little email. A little cleaning. A little video. Nothing is ever done.",
+   "start": 11.0,
+   "dur": 4.32,
+   "words": [
+    [
+     11.0,
+     11.22,
+     "A"
+    ],
+    [
+     11.22,
+     11.44,
+     "little"
+    ],
+    [
+     11.44,
+     11.8,
+     "email,"
+    ],
+    [
+     12.16,
+     12.2,
+     "a"
+    ],
+    [
+     12.2,
+     12.44,
+     "little"
+    ],
+    [
+     12.44,
+     12.82,
+     "cleaning,"
+    ],
+    [
+     13.1,
+     13.22,
+     "a"
+    ],
+    [
+     13.22,
+     13.44,
+     "little"
+    ],
+    [
+     13.44,
+     13.8,
+     "video,"
+    ],
+    [
+     14.26,
+     14.4,
+     "nothing"
+    ],
+    [
+     14.4,
+     14.64,
+     "is"
+    ],
+    [
+     14.64,
+     14.9,
+     "ever"
+    ],
+    [
+     14.9,
+     15.18,
+     "done."
+    ]
+   ],
+   "heard": "A little email, a little cleaning, a little video, nothing is ever done."
+  },
+  {
+   "i": 4,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason two. Your brain pays every time you switch.",
+   "start": 15.38,
+   "dur": 3.2,
+   "words": [
+    [
+     15.38,
+     15.76,
+     "Reason"
+    ],
+    [
+     15.76,
+     16.16,
+     "two,"
+    ],
+    [
+     16.56,
+     16.62,
+     "your"
+    ],
+    [
+     16.62,
+     16.9,
+     "brain"
+    ],
+    [
+     16.9,
+     17.24,
+     "pays"
+    ],
+    [
+     17.24,
+     17.56,
+     "every"
+    ],
+    [
+     17.56,
+     17.82,
+     "time"
+    ],
+    [
+     17.82,
+     18.02,
+     "you"
+    ],
+    [
+     18.02,
+     18.3,
+     "switch."
+    ]
+   ],
+   "heard": "Reason two, your brain pays every time you switch."
+  },
+  {
+   "i": 5,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Each switch costs a little energy. Ten switches, and you're empty.",
+   "start": 18.64,
+   "dur": 4.48,
+   "words": [
+    [
+     18.64,
+     18.94,
+     "Each"
+    ],
+    [
+     18.94,
+     19.2,
+     "switch"
+    ],
+    [
+     19.2,
+     19.56,
+     "costs"
+    ],
+    [
+     19.56,
+     19.74,
+     "a"
+    ],
+    [
+     19.74,
+     19.92,
+     "little"
+    ],
+    [
+     19.92,
+     20.4,
+     "energy,"
+    ],
+    [
+     21.36,
+     21.54,
+     "10"
+    ],
+    [
+     21.54,
+     21.98,
+     "switches,"
+    ],
+    [
+     22.44,
+     22.5,
+     "and"
+    ],
+    [
+     22.5,
+     22.7,
+     "you're"
+    ],
+    [
+     22.7,
+     22.94,
+     "empty."
+    ]
+   ],
+   "heard": "Each switch costs a little energy, 10 switches, and you're empty."
+  },
+  {
+   "i": 6,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Reason three. Unfinished things stay in your head.",
+   "start": 23.18,
+   "dur": 3.84,
+   "words": [
+    [
+     23.18,
+     23.58,
+     "Reason"
+    ],
+    [
+     23.58,
+     24.06,
+     "3."
+    ],
+    [
+     25.22,
+     25.62,
+     "Unfinished"
+    ],
+    [
+     25.62,
+     25.94,
+     "things"
+    ],
+    [
+     25.94,
+     26.24,
+     "stay"
+    ],
+    [
+     26.24,
+     26.44,
+     "in"
+    ],
+    [
+     26.44,
+     26.6,
+     "your"
+    ],
+    [
+     26.6,
+     26.84,
+     "head."
+    ]
+   ],
+   "heard": "Reason 3. Unfinished things stay in your head."
+  },
+  {
+   "i": 7,
+   "who": "narr",
+   "chapter": 0,
+   "text": "It's like having ten tabs open. Your brain keeps running them all.",
+   "start": 27.08,
+   "dur": 3.76,
+   "words": [
+    [
+     27.08,
+     27.38,
+     "It's"
+    ],
+    [
+     27.38,
+     27.54,
+     "like"
+    ],
+    [
+     27.54,
+     27.84,
+     "having"
+    ],
+    [
+     27.84,
+     28.1,
+     "10"
+    ],
+    [
+     28.1,
+     28.38,
+     "tabs"
+    ],
+    [
+     28.38,
+     28.78,
+     "open,"
+    ],
+    [
+     29.14,
+     29.24,
+     "your"
+    ],
+    [
+     29.24,
+     29.5,
+     "brain"
+    ],
+    [
+     29.5,
+     29.78,
+     "keeps"
+    ],
+    [
+     29.78,
+     30.06,
+     "running"
+    ],
+    [
+     30.06,
+     30.3,
+     "them"
+    ],
+    [
+     30.3,
+     30.54,
+     "all."
+    ]
+   ],
+   "heard": "It's like having 10 tabs open, your brain keeps running them all."
+  },
+  {
+   "i": 8,
+   "who": "narr",
+   "chapter": 0,
+   "text": "That's why you feel tired, but have nothing to show for it.",
+   "start": 30.9,
+   "dur": 3.52,
+   "words": [
+    [
+     30.9,
+     31.4,
+     "That's"
+    ],
+    [
+     31.4,
+     31.52,
+     "why"
+    ],
+    [
+     31.52,
+     31.72,
+     "you"
+    ],
+    [
+     31.72,
+     31.96,
+     "feel"
+    ],
+    [
+     31.96,
+     32.4,
+     "tired,"
+    ],
+    [
+     32.7,
+     32.82,
+     "but"
+    ],
+    [
+     32.82,
+     33.0,
+     "have"
+    ],
+    [
+     33.0,
+     33.24,
+     "nothing"
+    ],
+    [
+     33.24,
+     33.48,
+     "to"
+    ],
+    [
+     33.48,
+     33.72,
+     "show"
+    ],
+    [
+     33.72,
+     33.96,
+     "for"
+    ],
+    [
+     33.96,
+     34.18,
+     "it."
+    ]
+   ],
+   "heard": "That's why you feel tired, but have nothing to show for it."
+  },
+  {
+   "i": 9,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Here's the fix. Pick one small thing, and finish it.",
+   "start": 34.48,
+   "dur": 3.76,
+   "words": [
+    [
+     34.48,
+     34.84,
+     "Here's"
+    ],
+    [
+     34.84,
+     34.94,
+     "the"
+    ],
+    [
+     34.94,
+     35.3,
+     "fix."
+    ],
+    [
+     36.28,
+     36.4,
+     "Pick"
+    ],
+    [
+     36.4,
+     36.64,
+     "one"
+    ],
+    [
+     36.64,
+     36.94,
+     "small"
+    ],
+    [
+     36.94,
+     37.24,
+     "thing"
+    ],
+    [
+     37.24,
+     37.68,
+     "and"
+    ],
+    [
+     37.68,
+     37.94,
+     "finish"
+    ],
+    [
+     37.94,
+     38.16,
+     "it."
+    ]
+   ],
+   "heard": "Here's the fix. Pick one small thing and finish it."
+  },
+  {
+   "i": 10,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Then close that tab. One tab at a time.",
+   "start": 38.3,
+   "dur": 3.2,
+   "words": [
+    [
+     38.3,
+     38.62,
+     "Then"
+    ],
+    [
+     38.62,
+     38.88,
+     "close"
+    ],
+    [
+     38.88,
+     39.12,
+     "that"
+    ],
+    [
+     39.12,
+     39.5,
+     "tab."
+    ],
+    [
+     40.32,
+     40.6,
+     "One"
+    ],
+    [
+     40.6,
+     40.84,
+     "tab"
+    ],
+    [
+     40.84,
+     40.98,
+     "at"
+    ],
+    [
+     40.98,
+     41.1,
+     "a"
+    ],
+    [
+     41.1,
+     41.4,
+     "time."
+    ]
+   ],
+   "heard": "Then close that tab. One tab at a time."
+  },
+  {
+   "i": 11,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Finishing one thing gives your brain a rest.",
+   "start": 41.56,
+   "dur": 2.32,
+   "words": [
+    [
+     41.56,
+     42.02,
+     "Finishing"
+    ],
+    [
+     42.02,
+     42.28,
+     "one"
+    ],
+    [
+     42.28,
+     42.5,
+     "thing"
+    ],
+    [
+     42.5,
+     42.72,
+     "gives"
+    ],
+    [
+     42.72,
+     42.92,
+     "your"
+    ],
+    [
+     42.92,
+     43.18,
+     "brain"
+    ],
+    [
+     43.18,
+     43.36,
+     "a"
+    ],
+    [
+     43.36,
+     43.64,
+     "rest."
+    ]
+   ],
+   "heard": "Finishing one thing gives your brain a rest."
+  },
+  {
+   "i": 12,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Don't do more. Just finish one thing. Follow for more.",
+   "start": 43.94,
+   "dur": 3.76,
+   "words": [
+    [
+     43.94,
+     44.36,
+     "Don't"
+    ],
+    [
+     44.36,
+     44.52,
+     "do"
+    ],
+    [
+     44.52,
+     44.84,
+     "more,"
+    ],
+    [
+     45.1,
+     45.24,
+     "just"
+    ],
+    [
+     45.24,
+     45.54,
+     "finish"
+    ],
+    [
+     45.54,
+     45.86,
+     "one"
+    ],
+    [
+     45.86,
+     46.18,
+     "thing,"
+    ],
+    [
+     46.58,
+     46.84,
+     "follow"
+    ],
+    [
+     46.84,
+     47.14,
+     "for"
+    ],
+    [
+     47.14,
+     47.42,
+     "more."
+    ]
+   ],
+   "heard": "Don't do more, just finish one thing, follow for more."
+  }
+ ]
+}
