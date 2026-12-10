@@ -1,0 +1,12 @@
+{
+ "narr": {
+  "ref": "voices/common/kids/narr_girl.wav",
+  "edge": "en-GB-MaisieNeural",
+  "text": "Every winter my little brother builds a snowman in our garden. He gives it a carrot nose and two shiny buttons, and he really, really loves it."
+ },
+ "grandpa": {
+  "ref": "voices/common/kids/grandpa.wav",
+  "edge": "en-GB-ThomasNeural",
+  "text": "Well now, come here and sit with me for a moment. I have been waiting all winter long, and I have got a little story to tell you both."
+ }
+}
