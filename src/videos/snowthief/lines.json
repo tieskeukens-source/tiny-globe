@@ -1,0 +1,1219 @@
+{
+ "total": 82.722,
+ "lines": [
+  {
+   "i": 0,
+   "who": "narr",
+   "chapter": 0,
+   "text": "In this town, snowmen come alive. But only if someone really loves them.",
+   "start": 0.448,
+   "dur": 5.36,
+   "words": [
+    [
+     0.5,
+     0.702,
+     "In"
+    ],
+    [
+     0.702,
+     0.904,
+     "this"
+    ],
+    [
+     0.904,
+     1.329,
+     "town,"
+    ],
+    [
+     1.774,
+     2.097,
+     "snowmen"
+    ],
+    [
+     2.097,
+     2.38,
+     "come"
+    ],
+    [
+     2.38,
+     2.846,
+     "alive."
+    ],
+    [
+     3.25,
+     3.452,
+     "But"
+    ],
+    [
+     3.452,
+     3.755,
+     "only"
+    ],
+    [
+     3.755,
+     4.018,
+     "if"
+    ],
+    [
+     4.018,
+     4.362,
+     "someone"
+    ],
+    [
+     4.362,
+     4.746,
+     "really"
+    ],
+    [
+     4.746,
+     5.009,
+     "loves"
+    ],
+    [
+     5.009,
+     5.353,
+     "them."
+    ]
+   ],
+   "heard": "In this town, snowmen come alive, but only if someone really loves them."
+  },
+  {
+   "i": 1,
+   "who": "narr",
+   "chapter": 0,
+   "text": "They blink. They wave. Some even follow you to school.",
+   "start": 5.485,
+   "dur": 4.24,
+   "words": [
+    [
+     5.573,
+     5.795,
+     "They"
+    ],
+    [
+     5.795,
+     6.195,
+     "blink."
+    ],
+    [
+     6.728,
+     6.795,
+     "They"
+    ],
+    [
+     6.795,
+     7.305,
+     "wave."
+    ],
+    [
+     7.616,
+     7.927,
+     "Some"
+    ],
+    [
+     7.927,
+     8.327,
+     "even"
+    ],
+    [
+     8.327,
+     8.705,
+     "follow"
+    ],
+    [
+     8.705,
+     8.994,
+     "you"
+    ],
+    [
+     8.994,
+     9.194,
+     "to"
+    ],
+    [
+     9.194,
+     9.593,
+     "school."
+    ]
+   ],
+   "heard": "They blink, they wave, some even follow you to school."
+  },
+  {
+   "i": 2,
+   "who": "narr",
+   "chapter": 0,
+   "text": "My little brother Leo builds one every single day.",
+   "start": 9.778,
+   "dur": 3.12,
+   "words": [
+    [
+     9.814,
+     10.055,
+     "My"
+    ],
+    [
+     10.055,
+     10.378,
+     "little"
+    ],
+    [
+     10.378,
+     10.64,
+     "brother"
+    ],
+    [
+     10.64,
+     11.003,
+     "Leo"
+    ],
+    [
+     11.003,
+     11.366,
+     "builds"
+    ],
+    [
+     11.366,
+     11.648,
+     "one"
+    ],
+    [
+     11.648,
+     11.971,
+     "every"
+    ],
+    [
+     11.971,
+     12.314,
+     "single"
+    ],
+    [
+     12.314,
+     12.697,
+     "day."
+    ]
+   ],
+   "heard": "My little brother Leo builds one every single day."
+  },
+  {
+   "i": 3,
+   "who": "narr",
+   "chapter": 0,
+   "text": "And every single night... it disappears.",
+   "start": 13.014,
+   "dur": 3.04,
+   "words": [
+    [
+     13.067,
+     13.301,
+     "And"
+    ],
+    [
+     13.301,
+     13.723,
+     "every"
+    ],
+    [
+     13.723,
+     14.192,
+     "single"
+    ],
+    [
+     14.192,
+     14.614,
+     "night..."
+    ],
+    [
+     14.614,
+     14.943,
+     "it"
+    ],
+    [
+     14.943,
+     15.529,
+     "disappears."
+    ]
+   ],
+   "heard": "and every single night it disappears."
+  },
+  {
+   "i": 4,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Just a hole in the snow. And footprints. Big ones.",
+   "start": 15.672,
+   "dur": 4.0,
+   "words": [
+    [
+     15.749,
+     16.018,
+     "Just"
+    ],
+    [
+     16.018,
+     16.242,
+     "a"
+    ],
+    [
+     16.242,
+     16.488,
+     "hole"
+    ],
+    [
+     16.488,
+     16.712,
+     "in"
+    ],
+    [
+     16.712,
+     16.846,
+     "the"
+    ],
+    [
+     16.846,
+     17.249,
+     "snow."
+    ],
+    [
+     17.249,
+     17.742,
+     "And"
+    ],
+    [
+     17.742,
+     18.279,
+     "footprints."
+    ],
+    [
+     18.884,
+     19.063,
+     "Big"
+    ],
+    [
+     19.063,
+     19.489,
+     "ones."
+    ]
+   ],
+   "heard": "Just a hole in the snow and footprints, big ones."
+  },
+  {
+   "i": 5,
+   "who": "narr",
+   "chapter": 0,
+   "text": "I'm eleven. Leo's five. He thinks a monster takes them.",
+   "start": 19.648,
+   "dur": 4.64,
+   "words": [
+    [
+     19.709,
+     19.987,
+     "I'm"
+    ],
+    [
+     19.987,
+     20.364,
+     "eleven."
+    ],
+    [
+     20.941,
+     21.279,
+     "Leo's"
+    ],
+    [
+     21.279,
+     21.597,
+     "five."
+    ],
+    [
+     22.034,
+     22.232,
+     "He"
+    ],
+    [
+     22.232,
+     22.491,
+     "thinks"
+    ],
+    [
+     22.491,
+     22.709,
+     "a"
+    ],
+    [
+     22.709,
+     22.928,
+     "monster"
+    ],
+    [
+     22.928,
+     23.385,
+     "takes"
+    ],
+    [
+     23.385,
+     23.762,
+     "them."
+    ]
+   ],
+   "heard": "I'm 11, Leo's 5, he thinks a monster takes them."
+  },
+  {
+   "i": 6,
+   "who": "narr",
+   "chapter": 0,
+   "text": "So on Christmas Eve, we stay up and watch.",
+   "start": 23.89,
+   "dur": 4.16,
+   "words": [
+    [
+     23.982,
+     24.395,
+     "So"
+    ],
+    [
+     24.395,
+     24.692,
+     "on"
+    ],
+    [
+     24.692,
+     25.081,
+     "Christmas"
+    ],
+    [
+     25.081,
+     25.676,
+     "Eve,"
+    ],
+    [
+     26.157,
+     26.249,
+     "we"
+    ],
+    [
+     26.249,
+     26.592,
+     "stay"
+    ],
+    [
+     26.592,
+     26.867,
+     "up"
+    ],
+    [
+     26.867,
+     27.164,
+     "and"
+    ],
+    [
+     27.164,
+     27.485,
+     "watch."
+    ]
+   ],
+   "heard": "So on Christmas Eve, we stay up and watch."
+  },
+  {
+   "i": 7,
+   "who": "narr",
+   "chapter": 0,
+   "text": "At midnight, someone sneaks into our garden. Long coat. Woolly hat. A sled.",
+   "start": 27.849,
+   "dur": 6.16,
+   "words": [
+    [
+     27.905,
+     28.145,
+     "At"
+    ],
+    [
+     28.145,
+     28.605,
+     "midnight,"
+    ],
+    [
+     29.046,
+     29.426,
+     "someone"
+    ],
+    [
+     29.426,
+     29.967,
+     "sneaks"
+    ],
+    [
+     29.967,
+     30.267,
+     "into"
+    ],
+    [
+     30.267,
+     30.487,
+     "our"
+    ],
+    [
+     30.487,
+     30.948,
+     "garden."
+    ],
+    [
+     31.428,
+     31.528,
+     "Long"
+    ],
+    [
+     31.528,
+     31.908,
+     "coat."
+    ],
+    [
+     32.349,
+     32.609,
+     "Woolly"
+    ],
+    [
+     32.609,
+     32.909,
+     "hat."
+    ],
+    [
+     33.33,
+     33.37,
+     "A"
+    ],
+    [
+     33.37,
+     33.71,
+     "sled."
+    ]
+   ],
+   "heard": "At midnight, someone sneaks into our garden, long coat, woolly hat, a sled."
+  },
+  {
+   "i": 8,
+   "who": "narr",
+   "chapter": 0,
+   "text": "He lifts Leo's snowman onto the sled, and drags it away.",
+   "start": 33.829,
+   "dur": 4.08,
+   "words": [
+    [
+     33.93,
+     34.113,
+     "He"
+    ],
+    [
+     34.113,
+     34.417,
+     "lifts"
+    ],
+    [
+     34.417,
+     34.965,
+     "Leo's"
+    ],
+    [
+     34.965,
+     35.432,
+     "snowman"
+    ],
+    [
+     35.432,
+     35.716,
+     "onto"
+    ],
+    [
+     35.716,
+     35.959,
+     "the"
+    ],
+    [
+     35.959,
+     36.264,
+     "sled,"
+    ],
+    [
+     36.264,
+     36.771,
+     "and"
+    ],
+    [
+     36.771,
+     37.156,
+     "drags"
+    ],
+    [
+     37.156,
+     37.298,
+     "it"
+    ],
+    [
+     37.298,
+     37.643,
+     "away."
+    ]
+   ],
+   "heard": "He lifts Leo's snowman onto the sled and drags it away."
+  },
+  {
+   "i": 9,
+   "who": "narr",
+   "chapter": 0,
+   "text": "We follow him. Past the church. Past the shops. All the way to Willow House.",
+   "start": 37.801,
+   "dur": 5.84,
+   "words": [
+    [
+     37.863,
+     38.067,
+     "We"
+    ],
+    [
+     38.067,
+     38.331,
+     "follow"
+    ],
+    [
+     38.331,
+     38.717,
+     "him."
+    ],
+    [
+     38.717,
+     39.287,
+     "Past"
+    ],
+    [
+     39.287,
+     39.511,
+     "the"
+    ],
+    [
+     39.511,
+     39.877,
+     "church."
+    ],
+    [
+     40.385,
+     40.568,
+     "Past"
+    ],
+    [
+     40.568,
+     40.812,
+     "the"
+    ],
+    [
+     40.812,
+     41.239,
+     "shops."
+    ],
+    [
+     41.626,
+     41.829,
+     "All"
+    ],
+    [
+     41.829,
+     41.992,
+     "the"
+    ],
+    [
+     41.992,
+     42.175,
+     "way"
+    ],
+    [
+     42.175,
+     42.378,
+     "to"
+    ],
+    [
+     42.378,
+     42.602,
+     "Willow"
+    ],
+    [
+     42.602,
+     43.008,
+     "House."
+    ]
+   ],
+   "heard": "We follow him past the church, past the shops, all the way to Willow House."
+  },
+  {
+   "i": 10,
+   "who": "narr",
+   "chapter": 0,
+   "text": "The old people's home.",
+   "start": 43.405,
+   "dur": 1.6,
+   "words": [
+    [
+     43.478,
+     43.687,
+     "The"
+    ],
+    [
+     43.687,
+     43.875,
+     "old"
+    ],
+    [
+     43.875,
+     44.5,
+     "people's"
+    ],
+    [
+     44.5,
+     44.771,
+     "home."
+    ]
+   ],
+   "heard": "The Old People's Home"
+  },
+  {
+   "i": 11,
+   "who": "narr",
+   "chapter": 0,
+   "text": "And in the garden, are all of Leo's snowmen. Every single one.",
+   "start": 45.288,
+   "dur": 4.32,
+   "words": [
+    [
+     45.341,
+     45.506,
+     "And"
+    ],
+    [
+     45.506,
+     45.671,
+     "in"
+    ],
+    [
+     45.671,
+     45.836,
+     "the"
+    ],
+    [
+     45.836,
+     46.248,
+     "garden,"
+    ],
+    [
+     46.248,
+     46.66,
+     "are"
+    ],
+    [
+     46.66,
+     46.907,
+     "all"
+    ],
+    [
+     46.907,
+     47.072,
+     "of"
+    ],
+    [
+     47.072,
+     47.546,
+     "Leo's"
+    ],
+    [
+     47.546,
+     48.164,
+     "snowmen."
+    ],
+    [
+     48.39,
+     48.761,
+     "Every"
+    ],
+    [
+     48.761,
+     49.153,
+     "single"
+    ],
+    [
+     49.153,
+     49.523,
+     "one."
+    ]
+   ],
+   "heard": "and in the garden are all of Leo's snowmen, every single one."
+  },
+  {
+   "i": 12,
+   "who": "narr",
+   "chapter": 0,
+   "text": "One by every window. And behind every window, someone is waving at them.",
+   "start": 49.697,
+   "dur": 5.04,
+   "words": [
+    [
+     49.743,
+     50.019,
+     "One"
+    ],
+    [
+     50.019,
+     50.274,
+     "by"
+    ],
+    [
+     50.274,
+     50.648,
+     "every"
+    ],
+    [
+     50.648,
+     51.08,
+     "window."
+    ],
+    [
+     51.513,
+     51.631,
+     "And"
+    ],
+    [
+     51.631,
+     51.965,
+     "behind"
+    ],
+    [
+     51.965,
+     52.339,
+     "every"
+    ],
+    [
+     52.339,
+     52.85,
+     "window,"
+    ],
+    [
+     53.243,
+     53.459,
+     "someone"
+    ],
+    [
+     53.459,
+     53.754,
+     "is"
+    ],
+    [
+     53.754,
+     54.049,
+     "waving"
+    ],
+    [
+     54.049,
+     54.305,
+     "at"
+    ],
+    [
+     54.305,
+     54.541,
+     "them."
+    ]
+   ],
+   "heard": "One by every window, and behind every window, someone is waving at them."
+  },
+  {
+   "i": 13,
+   "who": "narr",
+   "chapter": 0,
+   "text": "The thief takes off his hat. It's Grandpa.",
+   "start": 54.991,
+   "dur": 2.96,
+   "words": [
+    [
+     55.061,
+     55.238,
+     "The"
+    ],
+    [
+     55.238,
+     55.533,
+     "thief"
+    ],
+    [
+     55.533,
+     55.829,
+     "takes"
+    ],
+    [
+     55.829,
+     56.065,
+     "off"
+    ],
+    [
+     56.065,
+     56.282,
+     "his"
+    ],
+    [
+     56.282,
+     56.597,
+     "hat."
+    ],
+    [
+     56.952,
+     57.188,
+     "It's"
+    ],
+    [
+     57.188,
+     57.72,
+     "Grandpa."
+    ]
+   ],
+   "heard": "The thief takes off his hat, it's grandpa."
+  },
+  {
+   "i": 14,
+   "who": "narr",
+   "chapter": 0,
+   "text": "He moved in there last summer. We haven't visited him once.",
+   "start": 58.056,
+   "dur": 3.92,
+   "words": [
+    [
+     58.19,
+     58.413,
+     "He"
+    ],
+    [
+     58.413,
+     58.717,
+     "moved"
+    ],
+    [
+     58.717,
+     58.96,
+     "in"
+    ],
+    [
+     58.96,
+     59.183,
+     "there"
+    ],
+    [
+     59.183,
+     59.466,
+     "last"
+    ],
+    [
+     59.466,
+     59.892,
+     "summer."
+    ],
+    [
+     60.317,
+     60.48,
+     "We"
+    ],
+    [
+     60.48,
+     60.885,
+     "haven't"
+    ],
+    [
+     60.885,
+     61.169,
+     "visited"
+    ],
+    [
+     61.169,
+     61.493,
+     "him"
+    ],
+    [
+     61.493,
+     61.817,
+     "once."
+    ]
+   ],
+   "heard": "He moved in there last summer. We haven't visited him once."
+  },
+  {
+   "i": 15,
+   "who": "grandpa",
+   "chapter": 0,
+   "text": "Nobody visits us anymore. But Leo's snowmen... they come every night.",
+   "start": 63.289,
+   "dur": 3.92,
+   "words": [
+    [
+     63.337,
+     63.649,
+     "Nobody"
+    ],
+    [
+     63.649,
+     64.019,
+     "visits"
+    ],
+    [
+     64.019,
+     64.253,
+     "us"
+    ],
+    [
+     64.253,
+     64.604,
+     "anymore."
+    ],
+    [
+     64.877,
+     64.994,
+     "But"
+    ],
+    [
+     64.994,
+     65.267,
+     "Leo's"
+    ],
+    [
+     65.267,
+     65.813,
+     "snowmen..."
+    ],
+    [
+     66.105,
+     66.202,
+     "they"
+    ],
+    [
+     66.202,
+     66.397,
+     "come"
+    ],
+    [
+     66.397,
+     66.67,
+     "every"
+    ],
+    [
+     66.67,
+     66.963,
+     "night."
+    ]
+   ],
+   "heard": "Nobody visits us anymore, but Leo Snowman, they come every night."
+  },
+  {
+   "i": 16,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Leo doesn't say anything. He just holds Grandpa's hand.",
+   "start": 67.626,
+   "dur": 4.24,
+   "words": [
+    [
+     67.683,
+     68.045,
+     "Leo"
+    ],
+    [
+     68.045,
+     68.528,
+     "doesn't"
+    ],
+    [
+     68.528,
+     68.75,
+     "say"
+    ],
+    [
+     68.75,
+     69.253,
+     "anything."
+    ],
+    [
+     69.636,
+     69.817,
+     "He"
+    ],
+    [
+     69.817,
+     70.018,
+     "just"
+    ],
+    [
+     70.018,
+     70.401,
+     "holds"
+    ],
+    [
+     70.401,
+     71.085,
+     "Grandpa's"
+    ],
+    [
+     71.085,
+     71.327,
+     "hand."
+    ]
+   ],
+   "heard": "Leo doesn't say anything, he just holds Grandpa's hand."
+  },
+  {
+   "i": 17,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Now we visit every Sunday. And Leo always brings a snowman.",
+   "start": 71.794,
+   "dur": 4.4,
+   "words": [
+    [
+     71.847,
+     72.108,
+     "Now"
+    ],
+    [
+     72.108,
+     72.309,
+     "we"
+    ],
+    [
+     72.309,
+     72.57,
+     "visit"
+    ],
+    [
+     72.57,
+     72.971,
+     "every"
+    ],
+    [
+     72.971,
+     73.474,
+     "Sunday."
+    ],
+    [
+     73.956,
+     74.096,
+     "And"
+    ],
+    [
+     74.096,
+     74.357,
+     "Leo"
+    ],
+    [
+     74.357,
+     74.88,
+     "always"
+    ],
+    [
+     74.88,
+     75.181,
+     "brings"
+    ],
+    [
+     75.181,
+     75.422,
+     "a"
+    ],
+    [
+     75.422,
+     75.964,
+     "snowman."
+    ]
+   ],
+   "heard": "Now we visit every Sunday, and Leo always brings a snowman."
+  },
+  {
+   "i": 18,
+   "who": "narr",
+   "chapter": 0,
+   "text": "Want to build your own snowmen, and maybe steal a few? Play Jingle Town on Roblox.",
+   "start": 76.826,
+   "dur": 6.0,
+   "words": [
+    [
+     76.884,
+     77.108,
+     "Want"
+    ],
+    [
+     77.108,
+     77.312,
+     "to"
+    ],
+    [
+     77.312,
+     77.495,
+     "build"
+    ],
+    [
+     77.495,
+     77.76,
+     "your"
+    ],
+    [
+     77.76,
+     77.944,
+     "own"
+    ],
+    [
+     77.944,
+     78.534,
+     "snowmen,"
+    ],
+    [
+     78.82,
+     78.962,
+     "and"
+    ],
+    [
+     78.962,
+     79.207,
+     "maybe"
+    ],
+    [
+     79.207,
+     79.594,
+     "steal"
+    ],
+    [
+     79.594,
+     79.777,
+     "a"
+    ],
+    [
+     79.777,
+     80.063,
+     "few?"
+    ],
+    [
+     80.429,
+     80.633,
+     "Play"
+    ],
+    [
+     80.633,
+     81.041,
+     "Jingle"
+    ],
+    [
+     81.041,
+     81.326,
+     "Town"
+    ],
+    [
+     81.326,
+     81.57,
+     "on"
+    ],
+    [
+     81.57,
+     82.202,
+     "Roblox."
+    ]
+   ],
+   "heard": "Want to build your own snowmen, and maybe steal a few, play Jingle Town on Roblox."
+  }
+ ]
+}
