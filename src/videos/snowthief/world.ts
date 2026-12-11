@@ -79,7 +79,8 @@ export class World {
   sledG = sled(); hole: THREE.Mesh; prints = new THREE.Group(); half: Snowman;
   snow: THREE.Points; snowBase: Float32Array; pls: THREE.PointLight[] = []; willowSign: THREE.Mesh;
   bag: THREE.Mesh; life: Life;
-  constructor() {
+  darkHouse?: THREE.Group; darkRoom?: THREE.MeshStandardMaterial;
+  constructor(opt: { dark?: boolean } = {}) {
     const r = this.root;
     r.add(this.sky, this.hemi, this.sun, this.sun.target);
     this.sun.castShadow = true; this.sun.shadow.mapSize.set(4096, 4096); this.sun.shadow.bias = -0.0004; this.sun.shadow.normalBias = 0.04;
@@ -93,7 +94,9 @@ export class World {
     // north side: our street
     const H: [number, Partial<HouseOpt>][] = [[0, { wall: "#e7c99a", roof: "#8e2f2f", door: "#2f6b44" }], [-26, { wall: "#9cc3de", roof: "#3c4d6e", door: "#b33a3a" }], [26, { wall: "#b9d7a8", roof: "#5b3b2e", door: "#7a4fa0" }], [52, { wall: "#f0b9b0", roof: "#47363a", door: "#2d5c8a" }], [-52, { wall: "#e9e1c8", roof: "#2f5a46", door: "#c8742c" }]];
     for (const [x, o] of H) {
-      const hs = house({ w: 14, d: 11, h: 10, floors: 2, cols: [-4, 4], lights: true, ...o } as HouseOpt); hs.position.set(x, 0, -21.5); r.add(hs);
+      const dark = opt.dark && x === 0;
+      const hs = house({ w: 14, d: 11, h: 10, floors: 2, cols: [-4, 4], lights: !dark, ...o, ...(dark ? { room: "#e9cf9e", wall: "#c9b9a2", roof: "#4a3a3a", door: "#4a3428" } : {}) } as HouseOpt); hs.position.set(x, 0, -21.5); r.add(hs);
+      if (dark) { this.darkHouse = hs; this.darkRoom = roomMats.get("#e9cf9e"); const k = interiorMats.indexOf(this.darkRoom!); if (k >= 0) interiorMats.splice(k, 1); }
       if (x !== 0) { const fl = fence(10); fl.position.set(x - 7, 0, -8.2); r.add(fl); const fr = fence(10); fr.position.set(x + 7, 0, -8.2); r.add(fr); }
       const tr = pine(0.9 + ((x * 7) % 3) * 0.08); tr.position.set(x + 9.5, 0, -14); r.add(tr);
       if (x !== 0) { const s = new Snowman({ scale: 0.8, scarf: x > 0 ? "#e8453c" : "#3aa0e8", hat: x % 52 ? "top" : "beanie" }); s.pose({ x: x - 4, z: -12, ry: 0.3 }); r.add(s.root); }
@@ -161,7 +164,7 @@ export class World {
     this.snow = new THREE.Points(sg, new THREE.PointsMaterial({ color: "#ffffff", size: 0.16, transparent: true, opacity: 0.9, depthWrite: false })); this.snow.frustumCulled = false; r.add(this.snow);
     for (let i = 0; i < 4; i++) { const p = new THREE.PointLight("#ffbf70", 0, 26, 1.6); this.pls.push(p); r.add(p); }
     // everything that never moves is merged into a few big meshes, together with the city around it
-    const dyn = new Set<THREE.Object3D>([this.sky, this.hemi, this.sun, this.sun.target, this.moon, this.snow, this.sledG, this.hole, this.prints, ...this.pls,
+    const dyn = new Set<THREE.Object3D>([...(this.darkHouse ? [this.darkHouse] : []), this.sky, this.hemi, this.sun, this.sun.target, this.moon, this.snow, this.sledG, this.hole, this.prints, ...this.pls,
       this.mia.root, this.leo.root, this.gpa.root, this.kid.root, ...this.elders.map((e) => e.root), this.leoMan.root, this.carried.root, this.townMan.root, this.half.root, ...this.row.map((s) => s.root)]);
     const stat = new THREE.Group();
     for (const o of [...r.children]) if (!dyn.has(o)) stat.add(o);

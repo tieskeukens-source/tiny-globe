@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {SnowThief, SNOWTHIEF_FRAMES} from './videos/snowthief/SnowThief';
+import {DarkHouse, DARKHOUSE_FRAMES} from './videos/darkhouse/DarkHouse';
 import {Poses} from './Poses';
 import {Test} from './Test';
 import {Thumb} from './Thumb';
@@ -50,6 +51,7 @@ export const Root: React.FC = () => (
     <Composition id="ProfielC" component={Profiel} durationInFrames={1} fps={FPS} width={1000} height={1000} defaultProps={{v: 'C'}} />
     <Composition id="BannerC" component={Banner} durationInFrames={1} fps={FPS} width={2560} height={1440} defaultProps={{v: 'C'}} />
     <Composition id="SnowThief" component={SnowThief} durationInFrames={SNOWTHIEF_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="DarkHouse" component={DarkHouse} durationInFrames={DARKHOUSE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BridgeShort" component={BridgeShort} durationInFrames={BRIDGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Igbo" component={IgboVideo} durationInFrames={IGBO_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="IgboCast" component={IgboCast} durationInFrames={1} fps={30} width={1920} height={1080} />
