@@ -1,0 +1,17 @@
+{
+ "guy": {
+  "ref": "voices/common/kids/guy.wav",
+  "edge": "en-US-GuyNeural",
+  "text": "Every winter my little brother builds a snowman in our garden. He gives it a carrot nose and two shiny buttons, and he really, really loves it."
+ },
+ "andrew": {
+  "ref": "voices/common/kids/andrew.wav",
+  "edge": "en-US-AndrewNeural",
+  "text": "Every winter my little brother builds a snowman in our garden. He gives it a carrot nose and two shiny buttons, and he really, really loves it."
+ },
+ "brian": {
+  "ref": "voices/common/kids/brian.wav",
+  "edge": "en-US-BrianNeural",
+  "text": "Every winter my little brother builds a snowman in our garden. He gives it a carrot nose and two shiny buttons, and he really, really loves it."
+ }
+}
