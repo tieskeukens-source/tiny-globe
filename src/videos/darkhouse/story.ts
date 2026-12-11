@@ -131,7 +131,7 @@ const S: Shot[] = [
     w.mayor.pose({ x: HX - 5, y: 5.2, z: HF + 2.6, ry: Math.PI, aL: -2.8, aR: -2.8, expr: "grin" });
     return { time: N, ...mv(c, [HX - 12, 8.4, HF + 10], [HX - 11, 8.6, HF + 9], [HX - 4, 8.8, HF + 1], [HX - 3, 9, HF + 1], 42) }; } },
   // wreaths
-  { at: [6, 9], fn: (w, c) => { w.decorate(3); w.baker.pose({ x: HX + 1.4, z: HF + 2.2, ry: Math.PI + 0.3, aL: -1.8, aR: -1.6, expr: "smile" });
+  { at: [6, 9], fn: (w, c) => { w.decorate(3);
     return { time: N, ...mv(c, [HX - 1.4, 3.6, HF + 5], [HX - 1.1, 3.6, HF + 4.2], [HX, 3.5, HF], [HX, 3.5, HF], 36) }; } },
   // and snowmen.
   { at: [6, 10], fn: (w, c) => { w.decorate(6, true); w.hood[4].pose({ x: -3.8, z: HF + 9.3, ry: Math.PI * 0.8, aL: -1.2, aR: -1.2, crouch: 0.3, expr: "grin" }); w.hood[5].pose({ x: 7.2, z: HF + 9.6, ry: Math.PI * 1.15, aL: -1.0, aR: -1.0, expr: "grin" });
