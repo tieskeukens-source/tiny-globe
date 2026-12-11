@@ -2,13 +2,14 @@
 import * as THREE from "three";
 import LINES from "./lines.json";
 import { World, Time, OUR, WILLOW } from "./world";
+import { TREE, RINK, TRAIN_R } from "./city";
 
 export const FPS = 30;
 export const END_CARD = 3.2; // s of end card after the last word
 export const TOTAL = Math.ceil((LINES.total + END_CARD) * FPS);
 export type V3 = [number, number, number];
 type Ctx = { t: number; T: number; u: number; f: number };
-type Out = { time: Time; p: V3; l: V3; fov?: number; shake?: number };
+type Out = { time: Time; p: V3; l: V3; fov?: number; shake?: number; life?: boolean };
 type Shot = { at: [number, number]; fn: (w: World, c: Ctx) => Out; cut?: "flash" | "fade" };
 
 export const wordAt = (li: number, wi: number) => { const L = LINES.lines[li]; const w = L.words[Math.min(wi, L.words.length - 1)]; return w ? w[0] as number : L.start; };
@@ -30,14 +31,14 @@ const willowRow = (w: World, t: number, wave = true) => w.row.forEach((s, i) => 
 const lightFace = (w: World, i: number, p: V3, k = 1) => { w.pls[i].position.set(...p); w.pls[i].intensity = 30 * k; };
 
 export const SHOTS: Shot[] = [
-  // L0 In this town, snowmen come alive.
-  { at: [0, 0], fn: (w, c) => {
+  // L0 (old aerial, now unused slot)
+  { at: [18, 2], fn: (w, c) => {
     w.townMan.pose({ x: 22, z: -12, ry: 0.4, blink: blinkAt(c.t), wave: c.t * 0.8 });
     w.kid.pose({ x: -30 + c.t * 4, z: -5.8, ry: Math.PI / 2, walk: c.t * 1.6 }); w.leoMan.pose({ x: SX, z: G, ry: 0.2, blink: blinkAt(c.t, 2.8) });
     return { time: "dusk", ...mv(c, [40, 46, 60], [26, 26, 34], [-10, 0, -14], [-2, 2, -14], 42, false) };
   } },
-  // But only if someone really loves them.
-  { at: [0, 6], fn: (w, c) => {
+  // someone really loves them.
+  { at: [0, 9], fn: (w, c) => {
     const hug = sm(c.t / 0.8);
     w.leo.pose({ x: SX - 0.2, z: G + 2.3 - hug * 0.5, ry: Math.PI, aL: -1.3 * hug, aR: -1.3 * hug, aLz: -0.3 * hug, aRz: -0.3 * hug, expr: "blink" });
     const wake = c.u > 0.55;
@@ -145,7 +146,7 @@ export const SHOTS: Shot[] = [
     return { time: "night", ...mv(c, [WX + 16, 7, 12], [WX + 8, 11, 14], [WX, 6, WF], [WX, 7, WF], 50) }; } },
   // L10 The old people's home.
   { at: [10, 0], fn: (w, c) => { willowRow(w, c.t, false); lightFace(w, 0, [WX - 9, 6, 0], 0.7);
-    return { time: "night", ...mv(c, [WX - 5, 4.2, 9], [WX - 6.5, 3.9, 7], [WX - 9, 3.2, -4.5], [WX - 9, 3.2, -4.5], 40) }; } },
+    return { time: "night", ...mv(c, [WX - 6, 4.6, 12], [WX - 7.5, 4.2, 10], [WX - 9, 3.2, -4.5], [WX - 9, 3.2, -4.5], 42) }; } },
   // L11 And in the garden, are all of Leo's snowmen.
   { at: [11, 0], fn: (w, c) => {
     w.mia.pose({ x: WX - 2, z: -4.2, ry: Math.PI, expr: "shock", crouch: 0.2 }); w.leo.pose({ x: WX + 0.6, z: -4.0, ry: Math.PI, expr: "shock" }); willowRow(w, c.t, false); elders(w, c.t, false);
@@ -180,7 +181,7 @@ export const SHOTS: Shot[] = [
     return { time: "night", ...mv(c, [WX + 17.6, 3.7, WF + 14.4], [WX + 17.8, 3.7, WF + 15.0], [WX + 19, 3.6, WF + 18], [WX + 19, 3.6, WF + 18], 36) }; } },
   // We haven't visited him once.
   { at: [14, 6], fn: (w, c) => { w.mia.pose({ x: WX + 19, z: WF + 18, ry: Math.PI * 0.85, expr: "teary", headX: 0.1 + sm(c.t / 1.2) * 0.25 }); lightFace(w, 0, [WX + 18, 6, WF + 14], 0.8);
-    return { time: "night", ...mv(c, [WX + 18.2, 3.6, WF + 15.4], [WX + 18.4, 3.55, WF + 15.9], [WX + 19, 3.5, WF + 18], [WX + 19, 3.4, WF + 18], 32) }; } },
+    return { time: "night", ...mv(c, [WX + 17.2, 3.8, WF + 13.6], [WX + 17.5, 3.75, WF + 14.4], [WX + 19, 3.5, WF + 18], [WX + 19, 3.4, WF + 18], 32) }; } },
   // L15 Grandpa: Nobody visits us anymore.
   { at: [15, 0], fn: (w, c) => { willowRow(w, c.t); w.gpa.pose({ x: WX + 22, z: WF + 12, ry: 0.15, hat: false, expr: "worry", head: -0.2 + sm(c.u) * 0.2 }); lightFace(w, 0, [WX + 22, 6.5, WF + 16], 1.0);
     return { time: "night", ...mv(c, [WX + 23.5, 4.6, WF + 16.5], [WX + 23.2, 4.6, WF + 15.8], [WX + 22, 4.6, WF + 12], [WX + 22, 4.7, WF + 12], 36) }; } },
@@ -216,6 +217,62 @@ export const SHOTS: Shot[] = [
   } },
 ];
 
+
+// ---------------- world shots: the big city around the story ----------------
+const T = TREE;
+const orbit = (c: Ctx, r: number, y: number, a0: number, a1: number, ly = 18, fov = 46): Pick<Out, "p" | "l" | "fov"> => { const a = a0 + (a1 - a0) * c.u; return { p: [T.x + Math.cos(a) * r, y, T.z + Math.sin(a) * r], l: [T.x, ly, T.z], fov }; };
+const WORLD: Shot[] = [
+  // In this town, — drone over the whole city towards the giant tree
+  { at: [0, 0], fn: (w, c) => ({ time: "day", ...mv(c, [-150, 140, 260], [-60, 85, 190], [0, 10, 40], [T.x, 14, T.z], 50, false) }) },
+  // snowmen come alive. — low along the busy main street
+  { at: [0, 3], fn: (w, c) => { w.townMan.pose({ x: -20 + c.t * 3, z: -5.4, ry: Math.PI / 2, hop: Math.abs(Math.sin(c.t * 7)) * 0.8, blink: blinkAt(c.t) });
+    return { time: "day", ...mv(c, [-48 + c.t * 4, 2.2, 3], [-44 + c.t * 4, 2.6, 3], [-10, 3, -4], [-4, 3, -4], 46, false) }; } },
+  // But only if — orbit round the market and the tree
+  { at: [0, 6], fn: (w, c) => ({ time: "day", ...orbit(c, 62, 26, 1.2, 1.7, 16, 50) }) },
+  // you to school — high over the street, kids and snowmen marching
+  { at: [1, 7], fn: (w, c) => ({ time: "day", ...mv(c, [-30, 30, 30], [-10, 26, 28], [-10, 0, -3], [8, 0, -3], 46, false) }) },
+  // My little brother — skim the rooftops (smoke) down to our garden
+  { at: [2, 0], fn: (w, c) => { w.leoMan.pose({ x: SX, z: G, visible: false });
+    return { time: "day", ...mv(c, [30, 34, -70], [12, 16, -26], [0, 10, -10], [SX, 2, G], 50) }; } },
+  // And every single night — the city at night from above, all the lights
+  { at: [3, 0], fn: (w, c) => ({ time: "night", ...mv(c, [120, 120, 220], [80, 95, 170], [T.x, 10, T.z - 30], [T.x - 10, 8, T.z - 40], 50, false) }) },
+  // monster — rooftops, a dark shape? no: Leo's imagination, a quick dutch push to the garden at dusk
+  { at: [5, 7], fn: (w, c) => { w.leo.pose({ x: SX + 1.5, z: G + 3.5, ry: -0.1, expr: "shock", aL: -0.6, aR: -0.6, aLz: 0.4, aRz: 0.4, crouch: 0.15 });
+    return { time: "morning", ...mv(c, [SX - 14, 8, G + 22], [SX - 8, 5, G + 14], [SX + 1.5, 2, G + 3.5], [SX + 1.5, 2.2, G + 3.5], 44) }; } },
+  // So on Christmas Eve — the square at night, empty, tree blazing
+  { at: [6, 0], fn: (w, c) => ({ time: "night", life: false, ...orbit(c, 52, 14, -0.5, -0.1, 22, 52) }) },
+  // At midnight — the moon over the rooftops
+  { at: [7, 0], fn: (w, c) => ({ time: "night", ...mv(c, [20, 26, 40], [16, 27, 36], [-60, 14, -80], [-60, 22, -80], 46) }) },
+  // drags it away — high and wide, the sled leaves the garden into the sleeping town
+  { at: [8, 7], fn: (w, c) => { const z = G + 7 + c.t * 1.5; w.sledG.visible = true; w.sledG.position.set(SX - c.t * 1.2, 0, Math.min(-2, z)); w.sledG.rotation.y = -0.6;
+    w.leoMan.pose({ x: SX - c.t * 1.2, z: Math.min(-2, z), y: 0.9, ry: 0.2 }); w.gpa.pose({ x: SX - c.t * 1.2 - 2.5, z: Math.min(-2, z) + 3.4, ry: -0.6, walk: c.t, walkAmp: 0.5, mask: true });
+    return { time: "night", ...mv(c, [SX + 26, 26, G + 30], [SX + 20, 22, G + 26], [SX, 0, G + 6], [SX - 4, 0, G + 8], 44) }; } },
+  // All the way to — night drone over the town towards Willow House
+  { at: [9, 9], fn: (w, c) => ({ time: "night", ...mv(c, [-100, 60, 60], [-140, 40, 30], [-175, 4, -22], [-175, 6, -22], 48) }) },
+  // someone is waving — pull up and back from Willow House: every window lit, every snowman waving
+  { at: [12, 8], fn: (w, c) => { willowRow(w, c.t); elders(w, c.t);
+    return { time: "night", ...mv(c, [WX + 2, 6, WF + 16], [WX + 6, 20, WF + 46], [WX, 4, WF], [WX, 6, WF], 46) }; } },
+  // they come every night — snowmen in all the gardens of the night town
+  { at: [15, 7], fn: (w, c) => { willowRow(w, c.t);
+    return { time: "night", ...mv(c, [WX + 40, 40, 60], [WX + 60, 46, 70], [WX + 10, 2, WF], [WX + 30, 2, WF], 48) }; } },
+  // He just holds Grandpa's hand — crane up into the falling snow
+  { at: [16, 4], fn: (w, c) => { willowRow(w, c.t); elders(w, c.t);
+    w.gpa.pose({ x: WX + 22, z: WF + 12, ry: 0.4, hat: false, expr: "warm", aR: -0.35 }); w.leo.pose({ x: WX + 23.6, z: WF + 14.3, ry: Math.PI * 1.25, aL: -0.5, expr: "blink" });
+    w.mia.pose({ x: WX + 19, z: WF + 18, ry: Math.PI * 0.85, expr: "warm" });
+    return { time: "night", ...mv(c, [WX + 28, 4, WF + 22], [WX + 34, 30, WF + 44], [WX + 22.5, 3, WF + 13], [WX + 20, 4, WF + 10], 44) }; } },
+  // Now we visit every Sunday. — bright day drone over the whole city
+  { at: [17, 0], fn: (w, c) => ({ time: "day", ...mv(c, [80, 150, 260], [20, 120, 220], [T.x, 10, T.z], [-60, 6, 10], 52, false) }) },
+  // snowman. — the toy train round the tree, kids waving
+  { at: [17, 8], fn: (w, c) => { const a = (c.f / 30) * 0.16; return { time: "day", p: [T.x + Math.cos(a + 0.35) * (TRAIN_R + 15), 7, T.z + Math.sin(a + 0.35) * (TRAIN_R + 15)], l: [T.x + Math.cos(a) * (TRAIN_R + 1), 2.5, T.z + Math.sin(a) * (TRAIN_R + 1)], fov: 46 }; } },
+  // and maybe steal a few? — skaters on the rink
+  { at: [18, 6], fn: (w, c) => ({ time: "day", ...mv(c, [RINK.x - 20, 7, RINK.z + 18], [RINK.x - 12, 6, RINK.z + 20], [RINK.x, 1, RINK.z], [RINK.x + 4, 1, RINK.z], 46) }) },
+  // Play Jingle Town — final orbit high round the tree, then the end card
+  { at: [18, 11], fn: (w, c) => ({ time: "dusk", ...orbit(c, 95, 60, 2.2, 2.8, 20, 50) }) },
+];
+
+SHOTS.push(...WORLD);
+const atT = (s: Shot) => (s.at[0] === 0 && s.at[1] === 0 ? -1 : wordAt(...s.at));
+SHOTS.sort((a, b) => atT(a) - atT(b));
 export type Seg = { i: number; a: number; b: number };
 export const SEGS: Seg[] = SHOTS.map((s, i) => ({ i, a: Math.max(0, Math.round((i === 0 ? 0 : wordAt(...s.at)) * FPS) - 2), b: 0 }));
 SEGS.forEach((s, i) => { s.b = i + 1 < SEGS.length ? SEGS[i + 1].a : TOTAL; });

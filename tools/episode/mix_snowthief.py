@@ -5,13 +5,13 @@ VD, LJ, MU, OUT, TOTAL = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], flo
 SR = 44100; N = int(TOTAL * SR)
 L = json.load(open(LJ))["lines"]
 voice = np.zeros(N)
-for l in L:
+for l in (L if VD != "none" else []):
     y, _ = librosa.load(f"{VD}/{l['i']:03d}.wav", sr=SR, mono=True)
     a = int(l["start"] * SR); b = min(N, a + len(y)); voice[a:b] += y[: b - a]
 mus, _ = librosa.load(MU, sr=SR, mono=True); mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
 # duck the score under speech (smoothed envelope)
 env = np.abs(voice); k = int(0.25 * SR); env = np.convolve(env, np.ones(k) / k, "same"); env = env / (env.max() + 1e-9)
-duck = 1 - 0.55 * np.clip(env * 6, 0, 1)
+duck = 1 - 0.55 * np.clip(env * 6, 0, 1) if VD != 'none' else np.ones(N) * 2.2
 sfx = np.zeros(N)
 def put(f, t, g=1.0):
     y, _ = librosa.load(f, sr=SR, mono=True); a = int(t * SR); b = min(N, a + len(y)); sfx[a:b] += y[: b - a] * g

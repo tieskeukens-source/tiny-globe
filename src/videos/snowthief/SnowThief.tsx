@@ -6,7 +6,7 @@ import "../../components/Scenes"; // Lilita One
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
-import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode, VignetteEffect } from "postprocessing";
+import { BlendFunction, BloomEffect, BrightnessContrastEffect, DepthOfFieldEffect, HueSaturationEffect, ToneMappingEffect, ToneMappingMode, VignetteEffect } from "postprocessing";
 import { World } from "./world";
 import { poseAt, TOTAL, FPS, LINES_DATA, segAt, SEGS } from "./story";
 
@@ -21,8 +21,11 @@ const Inner: React.FC = () => {
   const fx = useMemo(() => ({
     bloom: new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.9, luminanceThreshold: 0.85, luminanceSmoothing: 0.25, mipmapBlur: true, radius: 0.7 }),
     tone: new ToneMappingEffect({ mode: ToneMappingMode.AGX }),
-    vig: new VignetteEffect({ offset: 0.3, darkness: 0.55 }),
-  }), []);
+    vig: new VignetteEffect({ offset: 0.3, darkness: 0.5 }),
+    sat: new HueSaturationEffect({ saturation: 0.32 }),
+    con: new BrightnessContrastEffect({ brightness: 0.02, contrast: 0.12 }),
+    dof: new DepthOfFieldEffect(camera, { worldFocusDistance: 10, worldFocusRange: 4, bokehScale: 2 }),
+  }), [camera]);
   gl.shadowMap.type = THREE.PCFSoftShadowMap;
   const cam = camera as THREE.PerspectiveCamera;
   const o = poseAt(world, f);
@@ -32,13 +35,20 @@ const Inner: React.FC = () => {
   cam.position.set(o.p[0] + hx, o.p[1] + hy, o.p[2]);
   cam.fov = o.fov ?? 40; cam.near = 0.1; cam.far = 1500; cam.updateProjectionMatrix();
   cam.lookAt(v.set(...o.l));
-  world.frame(v, cam, f);
+  const dist = cam.position.distanceTo(v);
+  world.frame(v, cam, f, o.life !== false && o.time !== "night");
+  // depth of field: strong on close-ups, gone on drone shots
+  const coc = (fx.dof as unknown as { cocMaterial: { worldFocusDistance: number; worldFocusRange: number } }).cocMaterial;
+  coc.worldFocusDistance = dist; coc.worldFocusRange = Math.max(2.5, dist * 0.45); fx.dof.bokehScale = Math.max(0, Math.min(3.2, (34 - dist) / 9));
   return (
     <>
       <primitive object={world.root} dispose={null} />
       <EffectComposer multisampling={4}>
+        <primitive object={fx.dof} dispose={null} />
         <primitive object={fx.bloom} dispose={null} />
         <primitive object={fx.tone} dispose={null} />
+        <primitive object={fx.sat} dispose={null} />
+        <primitive object={fx.con} dispose={null} />
         <primitive object={fx.vig} dispose={null} />
       </EffectComposer>
     </>
@@ -92,7 +102,7 @@ export const SnowThief: React.FC<Props> = () => {
         <Inner />
       </ThreeCanvas>
       <Flash />
-      {ip.caps !== false && <Caption />}
+      {ip.caps === true && <Caption />}
       <EndCard from={endFrom} />
       {ip.audio ? <Audio src={staticFile("snowthief/mix.wav")} /> : null}
     </AbsoluteFill>

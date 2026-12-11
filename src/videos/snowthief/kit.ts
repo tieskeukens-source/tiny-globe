@@ -239,3 +239,6 @@ export const sign = (text: string, w: number, h: number, bg = "#2e4a3a", fg = "#
   m.castShadow = true; return m;
 };
 export { SNOW };
+const bulbCache = new Map<string, THREE.MeshStandardMaterial>();
+export const bulbM = (c: string) => { let m = bulbCache.get(c); if (!m) { m = new THREE.MeshStandardMaterial({ color: c, emissive: new THREE.Color(c), emissiveIntensity: 2 }); lightMats.push(m); bulbCache.set(c, m); } return m; };
+

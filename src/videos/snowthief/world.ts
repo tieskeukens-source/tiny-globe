@@ -1,10 +1,12 @@
 // The Snowman Thief: one snowy town, posed per frame by the shot functions in story.ts.
 import * as THREE from "three";
-import { Person, Snowman, box, at, mat, pine, lamp, fence, sled, sign, SNOW, lightMats, Look } from "./kit";
+import { Person, Snowman, box, at, mat, pine, lamp, fence, sled, sign, SNOW, bulbM, lightMats, Look } from "./kit";
+import { buildCity, mergeStatic, Life } from "./city";
 
 export type Time = "day" | "dusk" | "night" | "morning";
 const glassM = new THREE.MeshStandardMaterial({ color: "#a9c8ea", transparent: true, opacity: 0.18, roughness: 0.05, metalness: 0.2, depthWrite: false });
 export const interiorMats: THREE.MeshStandardMaterial[] = [];
+const roomMats = new Map<string, THREE.MeshStandardMaterial>();
 
 /** a house with real window openings: shell walls + a lit room behind them */
 export type HouseOpt = { w: number; d: number; h: number; floors: number; cols: number[]; wall: string; roof: string; door: string; trim?: string; lights?: boolean; chimney?: boolean; doorX?: number; room?: string };
@@ -14,8 +16,8 @@ export const house = (o: HouseOpt) => {
   g.add(at(box(w, h, T, wm), 0, h / 2, -fz + T / 2));
   for (const sx of [-1, 1]) g.add(at(box(T, h, d, wm), sx * (w / 2 - T / 2), h / 2, 0));
   g.add(at(box(w, T, d, wm), 0, h - T / 2, 0));
-  const rm = new THREE.MeshStandardMaterial({ color: o.room ?? "#f1d6a6", side: THREE.BackSide, roughness: 0.9, emissive: new THREE.Color("#ffb860"), emissiveIntensity: 0 });
-  interiorMats.push(rm);
+  const rc = o.room ?? "#f1d6a6"; let rm = roomMats.get(rc);
+  if (!rm) { rm = new THREE.MeshStandardMaterial({ color: rc, side: THREE.BackSide, roughness: 0.9, emissive: new THREE.Color("#ffb860"), emissiveIntensity: 0 }); interiorMats.push(rm); roomMats.set(rc, rm); }
   const room = new THREE.Mesh(new THREE.BoxGeometry(w - 1.2, h - 1.2, d - 1.2), rm); room.position.set(0, h / 2, 0); room.receiveShadow = true; g.add(room);
   // front wall with holes
   const fh = h / o.floors, ww = 3.2, wh = 3.4;
@@ -53,7 +55,7 @@ export const house = (o: HouseOpt) => {
   if (o.chimney !== false) { g.add(at(box(1.4, 4, 1.4, mat("#8c4a3a")), w * 0.25, h + 3.2, -1)); g.add(at(box(1.7, 0.4, 1.7, SNOW), w * 0.25, h + 5.3, -1)); }
   if (o.lights) { const cols = ["#ff3b3b", "#ffd23b", "#3bff6e", "#3bb6ff", "#ff7a3b"]; const n = Math.round(w * 1.4);
     for (let i = 0; i <= n; i++) { const t = i / n, x = -w / 2 - 0.5 + t * (w + 1);
-      const m = new THREE.MeshStandardMaterial({ color: cols[i % 5], emissive: new THREE.Color(cols[i % 5]), emissiveIntensity: 2 }); lightMats.push(m);
+      const m = bulbM(cols[i % 5]);
       const b = new THREE.Mesh(new THREE.SphereGeometry(0.15, 8, 6), m); b.position.set(x, h - 0.2 - Math.abs(Math.sin(t * Math.PI * 9)) * 0.35, fz + 0.75); g.add(b); } }
   return g;
 };
@@ -76,15 +78,15 @@ export class World {
   leoMan: Snowman; townMan: Snowman; row: Snowman[] = []; carried: Snowman;
   sledG = sled(); hole: THREE.Mesh; prints = new THREE.Group(); half: Snowman;
   snow: THREE.Points; snowBase: Float32Array; pls: THREE.PointLight[] = []; willowSign: THREE.Mesh;
-  bag: THREE.Mesh;
+  bag: THREE.Mesh; life: Life;
   constructor() {
     const r = this.root;
     r.add(this.sky, this.hemi, this.sun, this.sun.target);
-    this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048); this.sun.shadow.bias = -0.0004; this.sun.shadow.normalBias = 0.04;
+    this.sun.castShadow = true; this.sun.shadow.mapSize.set(4096, 4096); this.sun.shadow.bias = -0.0004; this.sun.shadow.normalBias = 0.04;
     const sc = this.sun.shadow.camera; sc.left = sc.bottom = -45; sc.right = sc.top = 45; sc.near = 1; sc.far = 400;
     this.moon = new THREE.Mesh(new THREE.SphereGeometry(14, 24, 16), new THREE.MeshBasicMaterial({ color: "#fff7dc", fog: false })); r.add(this.moon);
     // ground, road, pavements
-    const gr = new THREE.Mesh(new THREE.PlaneGeometry(1400, 600), mat("#eef3fb", { rough: 0.95 })); gr.rotation.x = -Math.PI / 2; gr.receiveShadow = true; r.add(gr);
+    const gr = new THREE.Mesh(new THREE.PlaneGeometry(2400, 2400), mat("#e2eaf6", { rough: 0.95 })); gr.rotation.x = -Math.PI / 2; gr.receiveShadow = true; r.add(gr);
     const road = new THREE.Mesh(new THREE.PlaneGeometry(1400, 10), mat("#c7cfdc", { rough: 0.9 })); road.rotation.x = -Math.PI / 2; road.position.y = 0.02; road.receiveShadow = true; r.add(road);
     for (let x = -400; x < 400; x += 9) { const d = box(4, 0.04, 0.35, mat("#e9edf3")); d.position.set(x, 0.04, 0); r.add(d); }
     for (const sz of [-1, 1]) { const pv = box(1400, 0.3, 3, mat("#dfe5ee")); pv.position.set(0, 0.15, sz * 6.5); pv.receiveShadow = true; r.add(pv); }
@@ -97,7 +99,7 @@ export class World {
       if (x !== 0) { const s = new Snowman({ scale: 0.8, scarf: x > 0 ? "#e8453c" : "#3aa0e8", hat: x % 52 ? "top" : "beanie" }); s.pose({ x: x - 4, z: -12, ry: 0.3 }); r.add(s.root); }
     }
     // south side: houses facing the street
-    for (const [x, wl, rf] of [[-13, "#d7b7e8", "#4a3560"], [13, "#f2e0a0", "#7a3a2a"], [39, "#a8d8d0", "#33504a"], [-39, "#f4c49a", "#5a2f2f"], [-95, "#c9d6f0", "#2f3b5c"], [-150, "#e8c4c4", "#5a3030"]] as [number, string, string][]) {
+    for (const [x, wl, rf] of [] as [number, string, string][]) {
       const hs = house({ w: 13, d: 10, h: 10, floors: 2, cols: [-3.8, 3.8], wall: wl, roof: rf, door: "#3a3a46", lights: true }); hs.position.set(x, 0, 22); hs.rotation.y = Math.PI; r.add(hs);
     }
     // church
@@ -125,10 +127,10 @@ export class World {
     const fw = fence(18); fw.position.set(WILLOW.x - 13, 0, -6); r.add(fw); const fw2 = fence(18); fw2.position.set(WILLOW.x + 13, 0, -6); r.add(fw2);
     // trees and lamps
     for (let x = -230; x <= 90; x += 16) { if (x > -200 && x < -135) continue; const l = lamp(); l.position.set(x, 0, -7.6); r.add(l); }
-    for (const [x, z, s] of [[-62, -14, 1.2], [-200, -16, 1.3], [-92, 16, 1.1], [70, -14, 1.2], [-25, 16, 1.0], [26, 14, 0.9], [-120, 14, 1.2], [80, 14, 1.0], [-206, -36, 1.4], [-140, -36, 1.3]] as [number, number, number][]) { const t = pine(s); t.position.set(x, 0, z); r.add(t); }
+    for (const [x, z, s] of [[-62, -14, 1.2], [-200, -16, 1.3], [70, -14, 1.2], [-206, -36, 1.4], [-140, -36, 1.3]] as [number, number, number][]) { const t = pine(s); t.position.set(x, 0, z); r.add(t); }
     // cast
     const kidsLook = (l: Partial<Look>): Look => ({ skin: "#f2c9a0", shirt: "#2bb3a3", pants: "#2c3e78", ...l });
-    this.mia = new Person(kidsLook({ hair: "pony", hairC: "#4a2c1a", shirt: "#f05a8a", pants: "#3b4a8c", scarf: "#ffd34d", star: "#ffd34d", scale: 0.86 }));
+    this.mia = new Person(kidsLook({ hair: "short", hairC: "#3b2416", shirt: "#ff8a1f", pants: "#2c3e78", scarf: "#2f9de8", star: "#ffffff", scale: 0.86 })); // Max, the narrator
     this.leo = new Person(kidsLook({ skin: "#f2c9a0", hair: "short", hairC: "#6b4225", shirt: "#e8453c", pants: "#355fb0", hat: "beanie", hatC: "#2f9de8", scale: 0.66 }));
     this.gpa = new Person({ skin: "#e8bd96", shirt: "#7a5a3a", pants: "#3b3a40", coat: "#6b4a2e", hair: "grey", hat: "woolly", hatC: "#2f7a4f", scarf: "#b33a3a", glasses: true, beard: true });
     this.kid = new Person(kidsLook({ skin: "#8d5a3b", hair: "short", hairC: "#1c120c", shirt: "#ffb020", pants: "#2c3e50" }));
@@ -158,6 +160,14 @@ export class World {
     const sg = new THREE.BufferGeometry(); sg.setAttribute("position", new THREE.BufferAttribute(new Float32Array(N * 3), 3));
     this.snow = new THREE.Points(sg, new THREE.PointsMaterial({ color: "#ffffff", size: 0.16, transparent: true, opacity: 0.9, depthWrite: false })); this.snow.frustumCulled = false; r.add(this.snow);
     for (let i = 0; i < 4; i++) { const p = new THREE.PointLight("#ffbf70", 0, 26, 1.6); this.pls.push(p); r.add(p); }
+    // everything that never moves is merged into a few big meshes, together with the city around it
+    const dyn = new Set<THREE.Object3D>([this.sky, this.hemi, this.sun, this.sun.target, this.moon, this.snow, this.sledG, this.hole, this.prints, ...this.pls,
+      this.mia.root, this.leo.root, this.gpa.root, this.kid.root, ...this.elders.map((e) => e.root), this.leoMan.root, this.carried.root, this.townMan.root, this.half.root, ...this.row.map((s) => s.root)]);
+    const stat = new THREE.Group();
+    for (const o of [...r.children]) if (!dyn.has(o)) stat.add(o);
+    buildCity(stat);
+    r.add(mergeStatic(stat), stat);
+    this.life = new Life(r);
   }
   reset() {
     for (const p of [this.mia, this.leo, this.gpa, this.kid, ...this.elders]) p.root.visible = false;
@@ -167,14 +177,14 @@ export class World {
   }
   setTime(t: Time, scene: THREE.Scene) {
     const P = {
-      day: { top: "#5f9fe0", hor: "#e6f1fb", sun: "#fff1dc", si: 2.6, hemi: 0.9, fog: "#dbe8f6", fn: 90, ff: 520, win: 0.0, bulbs: 0.9, dir: [60, 80, 50], moon: false, exp: 1.0 },
-      morning: { top: "#8fb7e6", hor: "#fbe6d6", sun: "#ffe2c0", si: 2.1, hemi: 0.85, fog: "#ece6e6", fn: 70, ff: 480, win: 0.4, bulbs: 0.8, dir: [-70, 40, 60], moon: false, exp: 1.0 },
-      dusk: { top: "#3e4f8f", hor: "#f5a76c", sun: "#ffb27a", si: 1.6, hemi: 0.55, fog: "#c99a8e", fn: 70, ff: 460, win: 1.6, bulbs: 2.5, dir: [-80, 25, 40], moon: false, exp: 1.0 },
-      night: { top: "#060b1e", hor: "#1d2c58", sun: "#9db7ff", si: 1.15, hemi: 0.6, fog: "#16224a", fn: 60, ff: 340, win: 2.4, bulbs: 3.2, dir: [-50, 70, 30], moon: true, exp: 1.0 },
+      day: { top: "#1857d0", hor: "#8fcfff", sun: "#fff0d6", si: 2.9, hemi: 0.7, fog: "#a9d4ff", fn: 320, ff: 1500, win: 0.0, bulbs: 1.2, dir: [60, 85, 45], moon: false, exp: 1.0 },
+      morning: { top: "#2266d8", hor: "#ffdcb8", sun: "#ffe6c4", si: 2.8, hemi: 0.7, fog: "#cfe0f6", fn: 300, ff: 1400, win: 0.3, bulbs: 1.0, dir: [-70, 50, 60], moon: false, exp: 1.0 },
+      dusk: { top: "#33288a", hor: "#ff9a5a", sun: "#ffb07a", si: 2.2, hemi: 0.6, fog: "#d4907e", fn: 140, ff: 850, win: 1.8, bulbs: 2.8, dir: [-80, 25, 40], moon: false, exp: 1.0 },
+      night: { top: "#150b40", hor: "#5b39a6", sun: "#aab6ff", si: 1.05, hemi: 0.6, fog: "#2a1d60", fn: 130, ff: 760, win: 2.6, bulbs: 3.4, dir: [-50, 70, 30], moon: true, exp: 1.0 },
     }[t];
     (skyMat.uniforms.top.value as THREE.Color).set(P.top); (skyMat.uniforms.hor.value as THREE.Color).set(P.hor);
     this.sun.color.set(P.sun); this.sun.intensity = P.si; this.hemi.intensity = P.hemi;
-    this.hemi.color.set(t === "night" ? "#7088d0" : "#dbe9ff"); this.hemi.groundColor.set(t === "night" ? "#4a5a90" : "#f2f4ff");
+    this.hemi.color.set(t === "night" ? "#7a6ae0" : "#9fcbff"); this.hemi.groundColor.set(t === "night" ? "#4a3a8a" : "#ffffff");
     scene.fog = new THREE.Fog(P.fog, P.fn, P.ff); scene.background = null;
     for (const m of interiorMats) m.emissiveIntensity = P.win;
     for (const m of lightMats) m.emissiveIntensity = P.bulbs;
@@ -182,9 +192,13 @@ export class World {
     this.snow.visible = t === "night" || t === "dusk";
   }
   sunDir: [number, number, number] = [60, 80, 50];
-  frame(focus: THREE.Vector3, cam: THREE.PerspectiveCamera, f: number) {
+  frame(focus: THREE.Vector3, cam: THREE.PerspectiveCamera, f: number, life = true) {
     const [dx, dy, dz] = this.sunDir; const k = 1 / Math.hypot(dx, dy, dz);
-    this.sun.position.set(focus.x + dx * k * 120, focus.y + dy * k * 120, focus.z + dz * k * 120); this.sun.target.position.copy(focus);
+    // shadow box sized to what the camera sees: tight for close-ups (crisp), wide for drone shots
+    const dist = cam.position.distanceTo(focus), SB = Math.max(22, Math.min(260, dist * 1.1)); const sc = this.sun.shadow.camera;
+    sc.left = sc.bottom = -SB; sc.right = sc.top = SB; sc.far = 600; sc.updateProjectionMatrix();
+    this.sun.position.set(focus.x + dx * k * 300, focus.y + dy * k * 300, focus.z + dz * k * 300); this.sun.target.position.copy(focus);
+    this.life.frame(f / 30, life);
     this.sky.position.copy(cam.position);
     this.moon.position.set(cam.position.x - 260, cam.position.y + 230, cam.position.z - 420);
     // snow: a 60 m box around the camera, falling 1.2 m/s with drift
