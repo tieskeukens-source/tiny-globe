@@ -96,7 +96,7 @@ const S: Shot[] = [
   // On the back, in his handwriting: "My last delivery, little helper. — insert through the glass onto the card
   { at: [6, "on"], fn: (w, c) => { w.tableCard.visible = true; w.setGlow(1); w.openDoor(0.74); w.glow.position.set(HX + 4.1, 3.3, HF - 2.8); w.glow.intensity = 9;
     finn(w, { x: HX + 4.3, z: HF - 4.7, ry: 0, crouch: 0.2, aL: -0.9, aR: -0.9, headX: 0.45, expr: "teary" });
-    return { time: N, ...mv(c, [HX + 4.3, 4.4, HF + 1.3], [HX + 4.25, 4.3, HF + 1.0], [HX + 4.1, 2.56, HF - 2.8], [HX + 4.1, 2.56, HF - 2.8], 12) }; } },
+    return { time: N, ...mv(c, [HX + 4.1, 4.4, HF + 1.3], [HX + 4.08, 4.2, HF + 0.6], [HX + 4.05, 2.56, HF - 2.8], [HX + 4.05, 2.56, HF - 2.8], 21) }; } },
   // Deliver this one to yourself." — Finn through the window, tears turn into a smile
   { at: [6, "deliver"], fn: (w, c) => { w.tableCard.visible = true; w.setGlow(1); w.openDoor(0.74); w.glow.position.set(HX + 4.1, 3.3, HF - 2.8); w.glow.intensity = 9;
     finn(w, { x: HX + 4.3, z: HF - 4.7, ry: 0, crouch: 0.1, aL: -0.6, aR: -0.6, headX: c.u > 0.55 ? 0.05 : 0.35, expr: c.u > 0.55 ? "warm" : "teary" });
