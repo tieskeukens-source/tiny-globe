@@ -1,0 +1,17 @@
+{
+ "andrew": {
+  "ref": "voices/common/narr/andrew.wav",
+  "edge": "en-US-AndrewNeural",
+  "text": "Well now, come here and sit with me for a moment. I have been waiting all winter long, and I have got a little story to tell you."
+ },
+ "ryan": {
+  "ref": "voices/common/narr/ryan.wav",
+  "edge": "en-GB-RyanNeural",
+  "text": "Well now, come here and sit with me for a moment. I have been waiting all winter long, and I have got a little story to tell you."
+ },
+ "brian": {
+  "ref": "voices/common/narr/brian.wav",
+  "edge": "en-US-BrianNeural",
+  "text": "Well now, come here and sit with me for a moment. I have been waiting all winter long, and I have got a little story to tell you."
+ }
+}
