@@ -25,6 +25,10 @@ if not os.path.exists(C["ref"]) and "edge" in C:   # new recurring character: ma
     asyncio.run(mk())
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/ref.mp3", "-ar", "24000", "-ac", "1", C["ref"]], check=True)
     shutil.copy(C["ref"], f"{OUT}/ref_{WHO}.wav")
+if not C.get("text"):   # no transcript given: transcribe the reference clip
+    from faster_whisper import WhisperModel
+    C["text"] = CAST[WHO]["text"] = " ".join(x.text.strip() for x in WhisperModel("small", device="cpu", compute_type="int8").transcribe(C["ref"], language="en")[0])
+    print("ref text:", C["text"], flush=True)
 b = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
 p = b.create_voice_clone_prompt(ref_audio=CAST[WHO]["ref"], ref_text=CAST[WHO]["text"])
 for i, (who, text) in enumerate(L):
